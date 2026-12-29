@@ -1,0 +1,84 @@
+# ==========================================
+# Sensitive files
+# ==========================================
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials.json
+secrets.json
+
+# ==========================================
+# Python environments and caches
+# ==========================================
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+.tox/
+.nox/
+.venv/
+venv/
+env/
+site-packages/
+amipo/
+
+# ==========================================
+# Other generated environments and caches
+# ==========================================
+node_modules/
+.cache/
+.parquet_cache/
+
+# ==========================================
+# IDE and operating system files
+# ==========================================
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+
+# ==========================================
+# Build artefacts
+# ==========================================
+build/
+dist/
+target/
+
+# ==========================================
+# Data that must not enter the repository
+# ==========================================
+RealWorldData/
+
+# ==========================================
+# Root-level Markdown files
+# Keep README.md, exclude other root MD files
+# ==========================================
+/*.md
+!/README.md
+
+# ==========================================
+# Version-2a specific exclusions
+# ==========================================
+Version-2a/flickr.json
+Version-2a/flickr.json.tar.gz
+Version-2a/foursquare_twitter/
+Version-2a/flickr_yelp/
+Version-2a/data/
+Version-2a/amipo/
+
+# Exclude hidden directories inside Version-2a
+Version-2a/**/.*/
+
+# Dated backup directories
+Version-2a/results/pipeline_runs/full_experiment_20261229_155012/backups/
+Version-2a/results/pipeline_runs/full_experiment_20261229_165235/backups/
+
+# Root-level generated results
+/results/
