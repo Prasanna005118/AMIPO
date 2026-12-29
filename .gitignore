@@ -82,3 +82,7 @@ Version-2a/results/pipeline_runs/full_experiment_20261229_165235/backups/
 
 # Root-level generated results
 /results/
+
+# Temporary backup files
+*.bak
+*.backup_*
