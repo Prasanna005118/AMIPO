@@ -1,0 +1,9 @@
+feature,importance
+behavior.following_count_bucket=high,1.1577442184549167
+behavior.following_count_bucket=low_medium,1.1575556980307284
+behavior.session_posts,0.9849094812116538
+interaction.replies,0.7105188441866156
+interaction.likes,0.31792766525981214
+interaction.shares,0.18810628247705363
+behavior.weekday_bias=mixed,0.0031417464610793886
+behavior.active_hour_bucket=coarse_hour,0.0031417464610793886
