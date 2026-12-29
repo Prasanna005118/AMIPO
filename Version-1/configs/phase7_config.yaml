@@ -1,0 +1,10 @@
+phase7:
+  backend: offline
+  source_language: en
+  pivot_language: de
+  source_to_pivot_model: Helsinki-NLP/opus-mt-en-de
+  pivot_to_source_model: Helsinki-NLP/opus-mt-de-en
+  max_length: 256
+  utility:
+    measure_token_overlap: true
+    measure_tfidf_cosine: true

@@ -1,0 +1,12 @@
+# Phase 11 configuration.
+# Paths are supplied by the project's main config.yaml at runtime.
+phase11:
+  seed: 42
+  score_metric: macro_f1
+  ili_strategy: mean
+  weighted_ili:
+    metadata: 0.4
+    temporal: 0.3
+    behavior: 0.3
+  privacy_weight: 0.75
+  utility_weight: 0.25

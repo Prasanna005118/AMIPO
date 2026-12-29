@@ -1,0 +1,18 @@
+phase9:
+  privacy_weight: 0.75
+  utility_weight: 0.25
+  utility_budget: 1.0
+  target_attack_score: 0.0
+  min_objective_improvement: 0.000001
+  max_iterations: 3
+
+  objective:
+    formula: "privacy_weight * attack_score + utility_weight * utility_loss"
+    direction: "minimize"
+
+  stopping:
+    reasons:
+      - target_attack_score_reached
+      - no_candidate_within_utility_budget
+      - no_objective_improvement
+      - max_iterations_reached

@@ -1,0 +1,46 @@
+phase8:
+  seed: 42
+  metadata:
+    mask_fields: []
+    remove_fields: []
+    mask_value: "masked"
+    generalize_fields:
+      location_region:
+        region_0: region_group_a
+        region_1: region_group_a
+        region_2: region_group_b
+        region_3: region_group_b
+        __default__: region_group_other
+  temporal:
+    timestamp_column: timestamp
+    round_to: "1h"
+    weekday_mode: keep
+  behavior:
+    columns: [behavior, interaction]
+    numeric_buckets:
+      session_posts: 2
+      likes: 5
+      replies: 2
+      shares: 2
+    categorical_maps:
+      following_count_bucket:
+        low: low_medium
+        medium: low_medium
+        high: high
+        __default__: other
+      active_hour_bucket:
+        __default__: coarse_hour
+      weekday_bias:
+        __default__: mixed
+    remove_fields: []
+    noise_scale: 0.0
+    seed: 42
+  candidates:
+    - name: metadata_generalization
+      modalities: [metadata]
+    - name: temporal_rounding
+      modalities: [temporal]
+    - name: behavior_coarsening
+      modalities: [behavior]
+    - name: nontext_combined
+      modalities: [metadata, temporal, behavior]

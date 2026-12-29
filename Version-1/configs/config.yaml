@@ -1,0 +1,58 @@
+project:
+  name: AMIPO
+  phase: 4
+  seed: 42
+paths:
+  project_root: ${AMIPO_ROOT}
+  data_dir: ${AMIPO_ROOT}/data
+  models_dir: ${AMIPO_ROOT}/models
+  checkpoints_dir: ${AMIPO_ROOT}/checkpoints
+  results_dir: ${AMIPO_ROOT}/results
+  logs_dir: ${AMIPO_ROOT}/logs
+  synthetic_dir: ${AMIPO_ROOT}/data/synthetic
+dataset:
+  required_columns:
+  - user_id
+  - text
+  - timestamp
+  - platform
+  - metadata
+  - interaction
+  - behavior
+synthetic:
+  enabled: true
+  users: 12
+  posts_per_user: 20
+  platforms:
+  - platform_a
+  - platform_b
+  start_timestamp: '2026-01-01T00:00:00'
+attacker:
+  name: stylometric_attacker
+  mode: hybrid
+  max_features: 5000
+  C: 2.0
+  max_iter: 2000
+  test_size: 0.25
+  top_k: 3
+phase3:
+  C: 2.0
+  max_iter: 2000
+  test_size: 0.25
+  top_k: 3
+phase4:
+  C: 2.0
+  max_iter: 2000
+  top_k: 3
+  source_platform: platform_a
+  target_platform: platform_b
+phase7:
+  backend: offline
+  source_language: en
+  pivot_language: de
+  source_to_pivot_model: Helsinki-NLP/opus-mt-en-de
+  pivot_to_source_model: Helsinki-NLP/opus-mt-de-en
+  max_length: 256
+  utility:
+    measure_token_overlap: true
+    measure_tfidf_cosine: true

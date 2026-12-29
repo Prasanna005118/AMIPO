@@ -1,0 +1,14 @@
+{
+  "timestamp_utc": "2026-09-04T15:59:49.914817+00:00",
+  "python_version": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+  "platform": "Linux-6.18.35-x86_64-with-glibc2.41",
+  "machine": "x86_64",
+  "processor": "",
+  "seed": 42,
+  "pandas": "2.2.3",
+  "numpy": "2.3.5",
+  "pyyaml": "6.0.3",
+  "scikit_learn": "1.8.0",
+  "gpu_available": false,
+  "gpu_name": null
+}
