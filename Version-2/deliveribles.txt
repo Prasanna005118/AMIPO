@@ -1,0 +1,80 @@
+1. Make ILI defensible
+1. Validate the normalization formula
+- a) Verify that baseline performance produces 0 leakage.
+- b) Verify that perfect attacker performance produces 100% leakage.
+- c) Ensure leakage increases monotonically with attacker performance.
+- d) Verify that the formula works across different datasets and class distributions.
+- e) Justify the choice of prior-only baselines for every attacker.
+2. Validate the aggregation formula
+- a) Why is α = 0.5? Compare α = 0.25, 0.5, 0.75 and 1.0.
+- b) Why use the maximum attacker score?
+- c) Why average five specialized attackers?
+- d) Why exclude the multimodal attacker from the average?
+- e) Compare against maximum-only, mean-only and all-six-attacker aggregation.
+3. Investigate attacker correlation
+- a) Calculate correlations between the six attacker scores.
+- b) Identify attackers that exploit overlapping information.
+- c) Determine whether correlated attackers cause double-counting.
+- d) Evaluate whether correlation-adjusted weighting is necessary.
+4. Validate ILI experimentally
+- a) Test ILI on unprotected datasets.
+- b) Apply individual protectors and measure ILI changes.
+- c) Test combinations of protectors.
+- d) Verify that ILI reflects changes in individual attacker capabilities.
+- e) Demonstrate scenarios where ILI reveals leakage that individual metrics miss.
+5. Establish statistical reliability
+- a) Calculate confidence intervals.
+- b) Perform repeated experiments with different identity-disjoint splits.
+- c) Test sensitivity to dataset composition.
+- d) Document limitations and assumptions.
+Final deliverable: Validated ILI methodology, mathematical justification, sensitivity analysis and experimental evidence.
+
+2. Improve research presentation
+1. Establish research motivation
+- a) Identify limitations in existing privacy evaluation approaches.
+- b) Explain why evaluating individual attackers is insufficient.
+- c) Establish the need for cumulative, attacker-centric privacy evaluation.
+- d) Define the research gap AMIPO addresses.
+2. Define research contributions
+- a) Unified multi-attacker privacy evaluation framework.
+- b) Cumulative Identity Leakage Index (ILI).
+- c) Heterogeneous identity-inference attacker implementations.
+- d) Systematic privacy protector evaluation.
+- e) Privacy–utility trade-off analysis.
+3. Formalize the methodology
+- a) Define the threat model and attacker capabilities.
+- b) Define datasets and identity representations.
+- c) Formally describe each attacker.
+- d) Define evaluation metrics and baselines.
+- e) Formally derive ILI.
+- f) Define protector effectiveness and utility degradation.
+4. Create research architecture and diagrams
+- a) Overall AMIPO architecture.
+- b) Dataset preparation and processing pipeline.
+- c) Six-attacker architecture.
+- d) ILI calculation workflow.
+- e) Protector evaluation workflow.
+5. Prepare publication-quality experimental results
+- a) Dataset characteristics and comparisons.
+- b) Attacker performance comparisons.
+- c) Baseline comparisons.
+- d) ILI comparisons across datasets.
+- e) ILI sensitivity and ablation studies.
+- f) Protector effectiveness comparisons.
+- g) Privacy–utility trade-off visualizations.
+6. Establish reproducibility
+- a) Document dataset sources, licenses and provenance.
+- b) Document preprocessing and feature extraction.
+- c) Record model configurations, hyperparameters and random seeds.
+- d) Release code and evaluation scripts where possible.
+- e) Document hardware and software environments.
+- f) Include limitations, ethical considerations and potential misuse.
+7. Prepare the paper
+- a) Abstract and introduction.
+- b) Related work and research gap.
+- c) Threat model and problem formulation.
+- d) AMIPO architecture and methodology.
+- e) Experimental setup.
+- f) Results and discussion.
+- g) Limitations and ethical considerations.
+- h) Conclusion and future work

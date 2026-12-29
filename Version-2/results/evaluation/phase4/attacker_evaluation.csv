@@ -1,0 +1,9 @@
+family,dataset,configuration,task,path,primary,status,provisional,note,query_cols,label_col,score_col
+stylometric,PAN20,LinearSVM,classification,/home/primary-user/Desktop/AMIPO/Version-2/results/attackers/predictions/stylometric_pan20_test.parquet,True,missing,,,,,
+stylometric,Discord,LinearSVM,classification,/home/primary-user/Desktop/AMIPO/Version-2/results/attackers/predictions/stylometric_discord_test.parquet,True,missing,,,,,
+metadata,MetadataV2,RandomForest,classification,/home/primary-user/Desktop/AMIPO/Version-2/results/attackers/predictions/metadata_random_forest_test.parquet,True,missing,,,,,
+temporal,XSiteTraj,GRU,classification,/home/primary-user/Desktop/AMIPO/Version-2/results/attackers/predictions/temporal_gru_test.parquet,True,missing,,,,,
+behavioural,XSiteTraj,EnrichedHMM,classification,/home/primary-user/Desktop/AMIPO/Version-2/results/attackers/predictions/behavioural_hmm_enriched_test.parquet,True,missing,True,Provisional classification proxy only. Replace with a validated behavioural retrieval metric when its full-gallery evaluation protocol is defensible.,,,
+cross_platform,XSiteTraj,Siamese,ranking,/home/primary-user/Desktop/AMIPO/Version-2/results/attackers/predictions/cross_platform_siamese_test.parquet,True,missing,,MAP is conditional on eligible queries; coverage is reported separately.,"['platform_pair', 'identity_a']",y_true,score
+cross_platform,LINKSOCIAL,CatBoost,ranking,/home/primary-user/Desktop/AMIPO/Version-2/results/attackers/linksocial/linksocial_catboost_test_predictions.parquet,True,missing,,Three candidates per query. Do not interpret as unrestricted large-gallery retrieval.,"['platform_pair', 'identity_a']",label,score
+multimodal,XSiteTraj,MultiBranchMLP,classification,/home/primary-user/Desktop/AMIPO/Version-2/results/attackers/predictions/multimodal_mlp_test.parquet,True,missing,,,,,

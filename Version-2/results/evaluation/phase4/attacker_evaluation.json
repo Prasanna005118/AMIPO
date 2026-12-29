@@ -1,0 +1,98 @@
+{
+  "manifest": "/home/primary-user/Desktop/AMIPO/Version-2/experiments/configs/attacker_evaluation.json",
+  "dataset_aggregation": "max",
+  "warnings": [],
+  "selection_note": "Only manifest entries marked primary=true contribute to ILI. Selection must be validation-only; this evaluator should consume final test artifacts for reporting.",
+  "artifacts": [
+    {
+      "family": "stylometric",
+      "dataset": "PAN20",
+      "configuration": "LinearSVM",
+      "task": "classification",
+      "path": "/home/primary-user/Desktop/AMIPO/Version-2/results/attackers/predictions/stylometric_pan20_test.parquet",
+      "primary": true,
+      "status": "missing"
+    },
+    {
+      "family": "stylometric",
+      "dataset": "Discord",
+      "configuration": "LinearSVM",
+      "task": "classification",
+      "path": "/home/primary-user/Desktop/AMIPO/Version-2/results/attackers/predictions/stylometric_discord_test.parquet",
+      "primary": true,
+      "status": "missing"
+    },
+    {
+      "family": "metadata",
+      "dataset": "MetadataV2",
+      "configuration": "RandomForest",
+      "task": "classification",
+      "path": "/home/primary-user/Desktop/AMIPO/Version-2/results/attackers/predictions/metadata_random_forest_test.parquet",
+      "primary": true,
+      "status": "missing"
+    },
+    {
+      "family": "temporal",
+      "dataset": "XSiteTraj",
+      "configuration": "GRU",
+      "task": "classification",
+      "path": "/home/primary-user/Desktop/AMIPO/Version-2/results/attackers/predictions/temporal_gru_test.parquet",
+      "primary": true,
+      "status": "missing"
+    },
+    {
+      "family": "behavioural",
+      "dataset": "XSiteTraj",
+      "configuration": "EnrichedHMM",
+      "task": "classification",
+      "path": "/home/primary-user/Desktop/AMIPO/Version-2/results/attackers/predictions/behavioural_hmm_enriched_test.parquet",
+      "primary": true,
+      "provisional": true,
+      "note": "Provisional classification proxy only. Replace with a validated behavioural retrieval metric when its full-gallery evaluation protocol is defensible.",
+      "status": "missing"
+    },
+    {
+      "family": "cross_platform",
+      "dataset": "XSiteTraj",
+      "configuration": "Siamese",
+      "task": "ranking",
+      "path": "/home/primary-user/Desktop/AMIPO/Version-2/results/attackers/predictions/cross_platform_siamese_test.parquet",
+      "query_cols": [
+        "platform_pair",
+        "identity_a"
+      ],
+      "label_col": "y_true",
+      "score_col": "score",
+      "primary": true,
+      "note": "MAP is conditional on eligible queries; coverage is reported separately.",
+      "status": "missing"
+    },
+    {
+      "family": "cross_platform",
+      "dataset": "LINKSOCIAL",
+      "configuration": "CatBoost",
+      "task": "ranking",
+      "path": "/home/primary-user/Desktop/AMIPO/Version-2/results/attackers/linksocial/linksocial_catboost_test_predictions.parquet",
+      "query_cols": [
+        "platform_pair",
+        "identity_a"
+      ],
+      "label_col": "label",
+      "score_col": "score",
+      "primary": true,
+      "note": "Three candidates per query. Do not interpret as unrestricted large-gallery retrieval.",
+      "status": "missing"
+    },
+    {
+      "family": "multimodal",
+      "dataset": "XSiteTraj",
+      "configuration": "MultiBranchMLP",
+      "task": "classification",
+      "path": "/home/primary-user/Desktop/AMIPO/Version-2/results/attackers/predictions/multimodal_mlp_test.parquet",
+      "primary": true,
+      "status": "missing"
+    }
+  ],
+  "family_scores": {},
+  "alpha_sweep": []
+}

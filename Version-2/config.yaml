@@ -1,0 +1,10 @@
+project:
+  name: AMIPO
+  version: 2.0
+
+paths:
+  data_root: data
+  results: results
+
+reproducibility:
+  random_seed: 42
