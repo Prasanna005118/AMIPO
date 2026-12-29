@@ -1,0 +1,17 @@
+feature,importance
+behavior.active_hour_bucket=21,0.9073599778524047
+behavior.active_hour_bucket=08,0.8661955039132442
+behavior.session_posts,0.7335588629104044
+behavior.weekday_bias=mixed,0.5570433995520752
+behavior.following_count_bucket=high,0.5570433995520752
+behavior.following_count_bucket=low,0.5185618588249549
+behavior.weekday_bias=weekday,0.5185618588249549
+behavior.weekday_bias=weekend,0.48868710034552204
+behavior.following_count_bucket=medium,0.48868710034552204
+interaction.replies,0.4796196951859238
+behavior.active_hour_bucket=07,0.45101334013297195
+behavior.active_hour_bucket=12,0.4093789811530997
+behavior.active_hour_bucket=18,0.39947789656879024
+behavior.active_hour_bucket=09,0.3677217369927339
+interaction.likes,0.2393056871689583
+interaction.shares,0.1260719113582786

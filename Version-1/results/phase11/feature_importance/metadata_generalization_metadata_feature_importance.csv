@@ -1,0 +1,10 @@
+feature,importance
+location_region=region_group_a,1.4782754427564002
+location_region=region_group_b,1.4782754427548088
+device_family=mobile,0.8462076779184909
+account_age_bucket=new,0.8462076779184909
+device_family=tablet,0.8462076779184747
+account_age_bucket=old,0.8462076779184747
+device_family=desktop,0.8462076779184601
+account_age_bucket=established,0.8462076779184601
+language=en,3.0908128899782916e-10

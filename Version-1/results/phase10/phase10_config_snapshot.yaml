@@ -1,0 +1,15 @@
+phase10:
+  ili:
+    strategy: mean
+    # Set to worst_case or weighted for alternative risk aggregation.
+    weights: {}
+  objective:
+    privacy_weight: 0.75
+    utility_weight: 0.25
+  utility:
+    # These are transparent experiment-level metrics, not universal utility measures.
+    text: [semantic_similarity, token_overlap, length_change]
+    metadata: [categorical_preservation]
+    temporal: [timestamp_precision]
+    behavior: [numeric_similarity, categorical_preservation]
+    cross_platform: [utility_retention]

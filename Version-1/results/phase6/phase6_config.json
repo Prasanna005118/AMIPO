@@ -1,0 +1,43 @@
+{
+  "phase": 6,
+  "name": "Adaptive Attacker Pool",
+  "dataset": {
+    "name": "amipo_synthetic",
+    "type": "TEST DATA ONLY",
+    "rows": 60,
+    "users": 12,
+    "platforms": [
+      "platform_a",
+      "platform_b"
+    ]
+  },
+  "adaptive": {
+    "score_metric": "macro_f1",
+    "registered_attackers": [
+      "stylometric_attacker",
+      "metadata_attacker",
+      "temporal_attacker",
+      "behavior_attacker",
+      "cross_platform_attacker",
+      "multimodal_attacker"
+    ],
+    "tie_handling": "explicit"
+  },
+  "models": {
+    "stylometric_attacker": "/content/drive/MyDrive/AMIPO/models/phase2/stylometric_attacker.joblib",
+    "metadata_attacker": "/content/drive/MyDrive/AMIPO/models/phase3/metadata_attacker.joblib",
+    "temporal_attacker": "/content/drive/MyDrive/AMIPO/models/phase3/temporal_attacker.joblib",
+    "behavior_attacker": "/content/drive/MyDrive/AMIPO/models/phase4/behavior_attacker.joblib",
+    "cross_platform_attacker": "/content/drive/MyDrive/AMIPO/models/phase4/cross_platform_attacker.joblib",
+    "multimodal_attacker": "/content/drive/MyDrive/AMIPO/models/phase5/multimodal_attacker.joblib"
+  },
+  "cross_platform": {
+    "source_platform": "platform_a",
+    "target_platform": "platform_b"
+  },
+  "result": {
+    "selection_status": "tied",
+    "top_attack_count": 4,
+    "top_attack_score": 1.0
+  }
+}

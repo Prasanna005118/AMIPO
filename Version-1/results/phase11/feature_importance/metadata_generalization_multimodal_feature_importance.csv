@@ -1,0 +1,1796 @@
+feature,importance
+metadata.location_region=region_group_a,0.6757893636020641
+metadata.location_region=region_group_b,0.6757893636020641
+interaction.replies,0.5083158198425112
+behavior.session_posts,0.4968672324084709
+temporal.hour_sin,0.48377676941969344
+behavior.active_hour_bucket,0.4457109977983706
+temporal.hour_cos,0.43476076922582463
+interaction.likes,0.3901134289209176
+behavior.weekday_bias=weekday,0.22870513562875328
+behavior.following_count_bucket=low,0.22870513562875328
+metadata.device_family=mobile,0.22870513562875328
+metadata.account_age_bucket=new,0.22870513562875328
+behavior.weekday_bias=mixed,0.2283031945453373
+metadata.account_age_bucket=old,0.2283031945453373
+behavior.following_count_bucket=high,0.2283031945453373
+metadata.device_family=tablet,0.2283031945453373
+metadata.device_family=desktop,0.21460031738362817
+behavior.following_count_bucket=medium,0.21460031738362817
+behavior.weekday_bias=weekend,0.21460031738362817
+metadata.account_age_bucket=established,0.21460031738362817
+temporal.weekday_cos,0.10066156424313988
+interaction.shares,0.09954513493509355
+temporal.weekday_sin,0.07889173976863958
+text.char_tfidf:ay!,0.05725801480928932
+text.char_tfidf:date,0.04748823525178806
+text.char_tfidf:ate,0.04748823525178806
+text.char_tfidf:upda,0.04748823525178806
+text.char_tfidf:upd,0.04748823525178806
+text.char_tfidf:updat,0.04748823525178806
+text.char_tfidf:pda,0.04748823525178806
+text.char_tfidf:pdate,0.04748823525178806
+text.char_tfidf:pdat,0.04748823525178806
+text.char_tfidf:ly ,0.04653812918211573
+text.char_tfidf:ed ,0.04312001871821328
+text.char_tfidf:ion,0.04278444727716096
+text.char_tfidf:oda,0.03956534074700068
+text.char_tfidf:oday,0.03956534074700068
+text.char_tfidf:toda,0.03956534074700068
+text.char_tfidf:tod,0.03956534074700068
+text.char_tfidf:today,0.03956534074700068
+text.char_tfidf:day,0.03956534074700068
+text.char_tfidf:in ,0.03900620540192024
+text.char_tfidf:ide,0.03887870840651156
+text.char_tfidf: work,0.03887870840651156
+text.char_tfidf: wor,0.03887870840651156
+text.char_tfidf:ed t,0.03887870840651156
+text.char_tfidf:worke,0.03887870840651156
+text.char_tfidf:wor,0.03887870840651156
+text.char_tfidf:day!,0.03887870840651156
+text.char_tfidf: to,0.03887870840651156
+text.char_tfidf: tod,0.03887870840651156
+text.char_tfidf:idea ,0.03887870840651156
+text.char_tfidf:idea,0.03887870840651156
+text.char_tfidf:orke,0.03887870840651156
+text.char_tfidf: idea,0.03887870840651156
+text.char_tfidf:rked ,0.03887870840651156
+text.char_tfidf: ide,0.03887870840651156
+text.char_tfidf:rked,0.03887870840651156
+text.char_tfidf:rke,0.03887870840651156
+text.char_tfidf:y! ,0.03887870840651156
+text.char_tfidf: id,0.03887870840651156
+text.char_tfidf:oday!,0.03887870840651156
+text.char_tfidf:ork,0.03887870840651156
+text.char_tfidf:ked t,0.03887870840651156
+text.char_tfidf:ked,0.03887870840651156
+text.char_tfidf:orked,0.03887870840651156
+text.char_tfidf:ked ,0.03887870840651156
+text.char_tfidf:dea w,0.03887870840651156
+text.char_tfidf:ea ,0.03887870840651156
+text.char_tfidf:ea w,0.03887870840651156
+text.char_tfidf:ea wo,0.03887870840651156
+text.char_tfidf:day! ,0.03887870840651156
+text.char_tfidf:dea,0.03887870840651156
+text.char_tfidf:d tod,0.03887870840651156
+text.char_tfidf:dea ,0.03887870840651156
+text.char_tfidf:d to,0.03887870840651156
+text.char_tfidf:d t,0.03887870840651156
+text.char_tfidf:ed to,0.03887870840651156
+text.char_tfidf:work,0.03887870840651156
+text.char_tfidf:a wor,0.03887870840651156
+text.char_tfidf: wo,0.03887870840651156
+text.char_tfidf: toda,0.03887870840651156
+text.char_tfidf:a w,0.03887870840651156
+text.char_tfidf:ay! ,0.03887870840651156
+text.char_tfidf:a wo,0.03887870840651156
+text.char_tfidf: upd,0.03617118296175705
+text.char_tfidf:ate ,0.03617118296175705
+text.char_tfidf:te ,0.03617118296175705
+text.char_tfidf: upda,0.03617118296175705
+text.char_tfidf: up,0.03617118296175705
+text.char_tfidf:date ,0.03617118296175705
+text.char_tfidf:l. ,0.03581871267599395
+text.char_tfidf:iscus,0.03581871267599395
+text.char_tfidf: di,0.03581871267599395
+text.char_tfidf:n was,0.03581871267599395
+text.char_tfidf: dis,0.03581871267599395
+text.char_tfidf: disc,0.03581871267599395
+text.char_tfidf:n wa,0.03581871267599395
+text.char_tfidf:on wa,0.03581871267599395
+text.char_tfidf:on w,0.03581871267599395
+text.char_tfidf:n w,0.03581871267599395
+text.char_tfidf:cuss,0.03581871267599395
+text.char_tfidf:sef,0.03581871267599395
+text.char_tfidf:seful,0.03581871267599395
+text.char_tfidf:sefu,0.03581871267599395
+text.char_tfidf:s us,0.03581871267599395
+text.char_tfidf:s use,0.03581871267599395
+text.char_tfidf:ion w,0.03581871267599395
+text.char_tfidf:sio,0.03581871267599395
+text.char_tfidf:scuss,0.03581871267599395
+text.char_tfidf:iscu,0.03581871267599395
+text.char_tfidf:isc,0.03581871267599395
+text.char_tfidf:uss,0.03581871267599395
+text.char_tfidf:use,0.03581871267599395
+text.char_tfidf:disc,0.03581871267599395
+text.char_tfidf:ussio,0.03581871267599395
+text.char_tfidf:ussi,0.03581871267599395
+text.char_tfidf:ful,0.03581871267599395
+text.char_tfidf:efu,0.03581871267599395
+text.char_tfidf:ssio,0.03581871267599395
+text.char_tfidf:was u,0.03581871267599395
+text.char_tfidf:was ,0.03581871267599395
+text.char_tfidf:was,0.03581871267599395
+text.char_tfidf:ful. ,0.03581871267599395
+text.char_tfidf:ful.,0.03581871267599395
+text.char_tfidf:eful,0.03581871267599395
+text.char_tfidf:eful.,0.03581871267599395
+text.char_tfidf:ssi,0.03581871267599395
+text.char_tfidf:sion ,0.03581871267599395
+text.char_tfidf:ssion,0.03581871267599395
+text.char_tfidf:sion,0.03581871267599395
+text.char_tfidf:scu,0.03581871267599395
+text.char_tfidf:scus,0.03581871267599395
+text.char_tfidf: wa,0.03581871267599395
+text.char_tfidf:as ,0.03581871267599395
+text.char_tfidf:as u,0.03581871267599395
+text.char_tfidf:as us,0.03581871267599395
+text.char_tfidf: was ,0.03581871267599395
+text.char_tfidf: was,0.03581871267599395
+text.char_tfidf:cussi,0.03581871267599395
+text.char_tfidf:usef,0.03581871267599395
+text.char_tfidf:dis,0.03581871267599395
+text.char_tfidf:discu,0.03581871267599395
+text.char_tfidf:usefu,0.03581871267599395
+text.char_tfidf: usef,0.03581871267599395
+text.char_tfidf:ul.,0.03581871267599395
+text.char_tfidf: us,0.03581871267599395
+text.char_tfidf: use,0.03581871267599395
+text.char_tfidf:ul. ,0.03581871267599395
+text.char_tfidf:cus,0.03581871267599395
+text.char_tfidf:imp,0.03517515204084431
+text.char_tfidf:on ,0.03492196622530139
+text.char_tfidf:ion ,0.03492196622530139
+text.char_tfidf:fte,0.03452369627666013
+text.char_tfidf:fter,0.03452369627666013
+text.char_tfidf:fter ,0.03452369627666013
+text.char_tfidf:er ,0.03452369627666013
+text.char_tfidf:after,0.03452369627666013
+text.char_tfidf:afte,0.03452369627666013
+text.char_tfidf:ter,0.03452369627666013
+text.char_tfidf:aft,0.03452369627666013
+text.char_tfidf: af,0.03452369627666013
+text.char_tfidf:ter ,0.03452369627666013
+text.char_tfidf: afte,0.03452369627666013
+text.char_tfidf: aft,0.03452369627666013
+text.char_tfidf:ral,0.03401743895642637
+text.char_tfidf:rall,0.03401743895642637
+text.char_tfidf:era,0.03401743895642637
+text.char_tfidf:erall,0.03401743895642637
+text.char_tfidf:eral,0.03401743895642637
+text.char_tfidf:s u,0.03292805051027723
+text.char_tfidf:ove,0.031353490852248554
+"text.char_tfidf:y, t",0.03070328764283531
+"text.char_tfidf:y, th",0.03070328764283531
+text.char_tfidf:one,0.030391364019715757
+text.char_tfidf:cti,0.03012898001735528
+text.char_tfidf:lly ,0.029234832794355972
+text.char_tfidf:ally ,0.029234832794355972
+text.char_tfidf:tly,0.02922675765290156
+"text.char_tfidf:tly, ",0.02922675765290156
+"text.char_tfidf:tly,",0.02922675765290156
+text.char_tfidf:dat,0.02895063119177252
+text.char_tfidf:ati,0.028912827422634475
+text.char_tfidf:tio,0.028912827422634475
+text.char_tfidf:atio,0.028912827422634475
+text.char_tfidf:ation,0.028912827422634475
+text.char_tfidf:tion,0.028912827422634475
+text.char_tfidf:est,0.02859968239600136
+text.char_tfidf:my ,0.028148313965260102
+text.char_tfidf: my ,0.028148313965260102
+text.char_tfidf: my,0.028148313965260102
+text.char_tfidf:ent,0.027192160069937115
+text.char_tfidf: lo,0.026879679785587612
+text.char_tfidf: lol,0.026879679785587612
+text.char_tfidf:y lol,0.026879679785587612
+text.char_tfidf:y lo,0.026879679785587612
+text.char_tfidf:lol,0.026879679785587612
+text.char_tfidf:y l,0.026879679785587612
+text.char_tfidf:ly l,0.026879679785587612
+text.char_tfidf:ly lo,0.026879679785587612
+text.char_tfidf:next.,0.02678163581178172
+text.char_tfidf:nex,0.02678163581178172
+text.char_tfidf:ly n,0.02678163581178172
+text.char_tfidf:y ne,0.02678163581178172
+text.char_tfidf:y nex,0.02678163581178172
+text.char_tfidf:y n,0.02678163581178172
+text.char_tfidf:xt.,0.02678163581178172
+text.char_tfidf:next,0.02678163581178172
+text.char_tfidf: next,0.02678163581178172
+text.char_tfidf:ext.,0.02678163581178172
+text.char_tfidf: nex,0.02678163581178172
+text.char_tfidf: ne,0.02678163581178172
+text.char_tfidf:ly ne,0.02678163581178172
+text.char_tfidf:ext,0.02678163581178172
+text.char_tfidf:! fra,0.026719795699404043
+text.char_tfidf:fran,0.026719795699404043
+text.char_tfidf: fr,0.026719795699404043
+text.char_tfidf: fran,0.026719795699404043
+text.char_tfidf: fra,0.026719795699404043
+text.char_tfidf:kly ,0.026719795699404043
+text.char_tfidf:! f,0.026719795699404043
+text.char_tfidf:! fr,0.026719795699404043
+text.char_tfidf:fra,0.026719795699404043
+text.char_tfidf:frank,0.026719795699404043
+text.char_tfidf:nkly,0.026719795699404043
+text.char_tfidf:ankly,0.026719795699404043
+text.char_tfidf:ay! f,0.026719795699404043
+text.char_tfidf:rankl,0.026719795699404043
+text.char_tfidf:y! f,0.026719795699404043
+text.char_tfidf:y! fr,0.026719795699404043
+text.char_tfidf:ank,0.026719795699404043
+text.char_tfidf:rank,0.026719795699404043
+text.char_tfidf:ankl,0.026719795699404043
+text.char_tfidf:ran,0.026719795699404043
+text.char_tfidf:nkly ,0.026719795699404043
+text.char_tfidf:nkl,0.026719795699404043
+text.char_tfidf:kly,0.026719795699404043
+text.char_tfidf:y! s,0.02547405403398331
+text.char_tfidf:ply,0.02547405403398331
+text.char_tfidf:ay! s,0.02547405403398331
+text.char_tfidf: simp,0.02547405403398331
+text.char_tfidf:sim,0.02547405403398331
+text.char_tfidf:mply ,0.02547405403398331
+text.char_tfidf:simpl,0.02547405403398331
+text.char_tfidf:simp,0.02547405403398331
+text.char_tfidf:imply,0.02547405403398331
+text.char_tfidf: sim,0.02547405403398331
+text.char_tfidf: si,0.02547405403398331
+text.char_tfidf:! s,0.02547405403398331
+text.char_tfidf:ply ,0.02547405403398331
+text.char_tfidf:! sim,0.02547405403398331
+text.char_tfidf:! si,0.02547405403398331
+text.char_tfidf:y! si,0.02547405403398331
+text.char_tfidf:mply,0.02547405403398331
+"text.char_tfidf:ly,",0.02511201203581158
+"text.char_tfidf:ly, ",0.02511201203581158
+text.char_tfidf:all,0.024970005974438002
+text.char_tfidf:impl,0.024959018627045967
+text.char_tfidf:mpl,0.024959018627045967
+text.char_tfidf:ract,0.02378281399019819
+text.char_tfidf:actic,0.02378281399019819
+text.char_tfidf:prac,0.02378281399019819
+text.char_tfidf:pract,0.02378281399019819
+text.char_tfidf:acti,0.02378281399019819
+text.char_tfidf:tic,0.02378281399019819
+text.char_tfidf:racti,0.02378281399019819
+text.char_tfidf:rac,0.02378281399019819
+text.char_tfidf:pra,0.02378281399019819
+text.char_tfidf: prac,0.02378281399019819
+text.char_tfidf: pra,0.02378281399019819
+text.char_tfidf:ctic,0.02378281399019819
+text.char_tfidf: pr,0.02378281399019819
+text.char_tfidf:e 1,0.02373883703184663
+text.char_tfidf:ate 1,0.02373883703184663
+text.char_tfidf:te 1,0.02373883703184663
+"text.char_tfidf:w, t",0.02348851995656762
+"text.char_tfidf:iew, ",0.02348851995656762
+text.char_tfidf:view,0.02348851995656762
+"text.char_tfidf:w, th",0.02348851995656762
+"text.char_tfidf:iew,",0.02348851995656762
+text.char_tfidf:in m,0.02348851995656762
+"text.char_tfidf:w, ",0.02348851995656762
+"text.char_tfidf:ew,",0.02348851995656762
+"text.char_tfidf:view,",0.02348851995656762
+text.char_tfidf:iew,0.02348851995656762
+"text.char_tfidf:ew, t",0.02348851995656762
+text.char_tfidf:vie,0.02348851995656762
+text.char_tfidf:in my,0.02348851995656762
+"text.char_tfidf:ew, ",0.02348851995656762
+text.char_tfidf:my v,0.02348851995656762
+text.char_tfidf:y vi,0.02348851995656762
+text.char_tfidf:y vie,0.02348851995656762
+text.char_tfidf:n m,0.02348851995656762
+text.char_tfidf:n my,0.02348851995656762
+text.char_tfidf:my vi,0.02348851995656762
+text.char_tfidf:n my ,0.02348851995656762
+text.char_tfidf: vi,0.02348851995656762
+text.char_tfidf:y v,0.02348851995656762
+text.char_tfidf: my v,0.02348851995656762
+text.char_tfidf: vie,0.02348851995656762
+text.char_tfidf: view,0.02348851995656762
+text.char_tfidf: ov,0.023363285318548335
+text.char_tfidf: over,0.023363285318548335
+"text.char_tfidf:y, o",0.023363285318548335
+text.char_tfidf:ver,0.023363285318548335
+"text.char_tfidf:ly, o",0.023363285318548335
+text.char_tfidf: ove,0.023363285318548335
+text.char_tfidf:veral,0.023363285318548335
+"text.char_tfidf:y, ov",0.023363285318548335
+text.char_tfidf:vera,0.023363285318548335
+"text.char_tfidf:, o",0.023363285318548335
+text.char_tfidf:overa,0.023363285318548335
+text.char_tfidf:all.,0.023363285318548335
+text.char_tfidf:over,0.023363285318548335
+text.char_tfidf:ll.,0.023363285318548335
+text.char_tfidf:rall.,0.023363285318548335
+"text.char_tfidf:, ove",0.023363285318548335
+"text.char_tfidf:, ov",0.023363285318548335
+text.char_tfidf:nestl,0.023177588165145372
+text.char_tfidf:onest,0.023177588165145372
+text.char_tfidf:ones,0.023177588165145372
+text.char_tfidf:stl,0.023177588165145372
+text.char_tfidf:hon,0.023177588165145372
+"text.char_tfidf:ly, t",0.023177588165145372
+text.char_tfidf:nest,0.023177588165145372
+text.char_tfidf:nes,0.023177588165145372
+"text.char_tfidf:stly,",0.023177588165145372
+text.char_tfidf:estl,0.023177588165145372
+text.char_tfidf:estly,0.023177588165145372
+text.char_tfidf:stly,0.023177588165145372
+text.char_tfidf:hone,0.023177588165145372
+text.char_tfidf:hones,0.023177588165145372
+text.char_tfidf:yway!,0.023108315254720426
+text.char_tfidf:way,0.023108315254720426
+text.char_tfidf: any,0.023108315254720426
+text.char_tfidf:any,0.023108315254720426
+text.char_tfidf:anyw,0.023108315254720426
+text.char_tfidf:ly a,0.023108315254720426
+text.char_tfidf:ly an,0.023108315254720426
+text.char_tfidf:nyw,0.023108315254720426
+text.char_tfidf:nyway,0.023108315254720426
+text.char_tfidf:y an,0.023108315254720426
+text.char_tfidf:y any,0.023108315254720426
+text.char_tfidf:y a,0.023108315254720426
+text.char_tfidf:way!,0.023108315254720426
+text.char_tfidf:nywa,0.023108315254720426
+text.char_tfidf: anyw,0.023108315254720426
+text.char_tfidf:ywa,0.023108315254720426
+text.char_tfidf:anywa,0.023108315254720426
+text.char_tfidf: an,0.023108315254720426
+text.char_tfidf:yway,0.023108315254720426
+text.char_tfidf:per,0.023057114766749636
+text.char_tfidf:in p,0.022660879336812906
+text.char_tfidf: in,0.022660879336812906
+text.char_tfidf: in ,0.022660879336812906
+"text.char_tfidf:y, in",0.022660879336812906
+text.char_tfidf:tice,0.022660879336812906
+"text.char_tfidf:, in ",0.022660879336812906
+text.char_tfidf:tice.,0.022660879336812906
+"text.char_tfidf:, i",0.022660879336812906
+"text.char_tfidf:, in",0.022660879336812906
+"text.char_tfidf:y, i",0.022660879336812906
+"text.char_tfidf:ly, i",0.022660879336812906
+text.char_tfidf:n pra,0.022660879336812906
+text.char_tfidf: in p,0.022660879336812906
+text.char_tfidf:ice,0.022660879336812906
+text.char_tfidf:in pr,0.022660879336812906
+text.char_tfidf:ice.,0.022660879336812906
+text.char_tfidf:n p,0.022660879336812906
+text.char_tfidf:n pr,0.022660879336812906
+text.char_tfidf:ce.,0.022660879336812906
+text.char_tfidf:ctice,0.022660879336812906
+text.char_tfidf:pipel,0.02249784168800857
+text.char_tfidf:r te,0.02249784168800857
+text.char_tfidf:r t,0.02249784168800857
+text.char_tfidf:prove,0.02249784168800857
+text.char_tfidf:ne im,0.02249784168800857
+text.char_tfidf: imp,0.02249784168800857
+text.char_tfidf:pro,0.02249784168800857
+text.char_tfidf:ne i,0.02249784168800857
+text.char_tfidf:ne ,0.02249784168800857
+text.char_tfidf:pip,0.02249784168800857
+text.char_tfidf:prov,0.02249784168800857
+text.char_tfidf: impr,0.02249784168800857
+text.char_tfidf: im,0.02249784168800857
+text.char_tfidf:roved,0.02249784168800857
+text.char_tfidf:pipe,0.02249784168800857
+text.char_tfidf:oved ,0.02249784168800857
+text.char_tfidf:oved,0.02249784168800857
+text.char_tfidf:ed a,0.02249784168800857
+text.char_tfidf:er t,0.02249784168800857
+text.char_tfidf:st ,0.02249784168800857
+text.char_tfidf:d aft,0.02249784168800857
+text.char_tfidf:impr,0.02249784168800857
+text.char_tfidf:impro,0.02249784168800857
+text.char_tfidf:ine,0.02249784168800857
+text.char_tfidf:d af,0.02249784168800857
+text.char_tfidf:ved,0.02249784168800857
+text.char_tfidf:ved a,0.02249784168800857
+text.char_tfidf:ipe,0.02249784168800857
+text.char_tfidf: pipe,0.02249784168800857
+text.char_tfidf:eli,0.02249784168800857
+text.char_tfidf:ed af,0.02249784168800857
+text.char_tfidf:eline,0.02249784168800857
+text.char_tfidf:elin,0.02249784168800857
+text.char_tfidf:peli,0.02249784168800857
+text.char_tfidf:pelin,0.02249784168800857
+text.char_tfidf:est ,0.02249784168800857
+text.char_tfidf:er te,0.02249784168800857
+text.char_tfidf:ved ,0.02249784168800857
+text.char_tfidf:: the,0.02249784168800857
+text.char_tfidf:pel,0.02249784168800857
+text.char_tfidf:: th,0.02249784168800857
+text.char_tfidf:test ,0.02249784168800857
+text.char_tfidf:test,0.02249784168800857
+text.char_tfidf:tes,0.02249784168800857
+text.char_tfidf:ter t,0.02249784168800857
+text.char_tfidf:ine i,0.02249784168800857
+text.char_tfidf: pip,0.02249784168800857
+text.char_tfidf: pi,0.02249784168800857
+text.char_tfidf:ine ,0.02249784168800857
+text.char_tfidf: test,0.02249784168800857
+text.char_tfidf:d a,0.02249784168800857
+text.char_tfidf:mpr,0.02249784168800857
+text.char_tfidf:e i,0.02249784168800857
+text.char_tfidf:ipel,0.02249784168800857
+text.char_tfidf:e imp,0.02249784168800857
+text.char_tfidf:ipeli,0.02249784168800857
+text.char_tfidf:rov,0.02249784168800857
+text.char_tfidf:lin,0.02249784168800857
+text.char_tfidf:e im,0.02249784168800857
+text.char_tfidf: tes,0.02249784168800857
+text.char_tfidf: te,0.02249784168800857
+text.char_tfidf:mpro,0.02249784168800857
+text.char_tfidf:rove,0.02249784168800857
+text.char_tfidf:r tes,0.02249784168800857
+text.char_tfidf:mprov,0.02249784168800857
+text.char_tfidf:line,0.02249784168800857
+text.char_tfidf:line ,0.02249784168800857
+text.char_tfidf:ota,0.022236414844157285
+text.char_tfidf:l. n,0.022236414844157285
+text.char_tfidf:ul. n,0.022236414844157285
+"text.char_tfidf:bly, ",0.022236414844157285
+"text.char_tfidf:bly,",0.022236414844157285
+text.char_tfidf:tab,0.022236414844157285
+text.char_tfidf:abl,0.022236414844157285
+text.char_tfidf:. no,0.022236414844157285
+text.char_tfidf: nota,0.022236414844157285
+text.char_tfidf:. n,0.022236414844157285
+text.char_tfidf:. not,0.022236414844157285
+text.char_tfidf:nota,0.022236414844157285
+text.char_tfidf:notab,0.022236414844157285
+"text.char_tfidf:ably,",0.022236414844157285
+text.char_tfidf:ably,0.022236414844157285
+text.char_tfidf:otab,0.022236414844157285
+text.char_tfidf:otabl,0.022236414844157285
+text.char_tfidf:tabl,0.022236414844157285
+text.char_tfidf:l. no,0.022236414844157285
+text.char_tfidf:bly,0.022236414844157285
+text.char_tfidf:tably,0.022236414844157285
+text.char_tfidf:. cle,0.022035218888910052
+text.char_tfidf: cle,0.022035218888910052
+text.char_tfidf: clea,0.022035218888910052
+text.char_tfidf: cl,0.022035218888910052
+text.char_tfidf:early,0.022035218888910052
+text.char_tfidf:clea,0.022035218888910052
+text.char_tfidf:cle,0.022035218888910052
+text.char_tfidf:ul. c,0.022035218888910052
+text.char_tfidf:learl,0.022035218888910052
+text.char_tfidf:. cl,0.022035218888910052
+text.char_tfidf:. c,0.022035218888910052
+text.char_tfidf:earl,0.022035218888910052
+text.char_tfidf:rly,0.022035218888910052
+text.char_tfidf:l. c,0.022035218888910052
+text.char_tfidf:lea,0.022035218888910052
+text.char_tfidf:lear,0.022035218888910052
+text.char_tfidf:clear,0.022035218888910052
+"text.char_tfidf:rly,",0.022035218888910052
+"text.char_tfidf:rly, ",0.022035218888910052
+text.char_tfidf:ear,0.022035218888910052
+text.char_tfidf:l. cl,0.022035218888910052
+text.char_tfidf:arly,0.022035218888910052
+text.char_tfidf:arl,0.022035218888910052
+"text.char_tfidf:arly,",0.022035218888910052
+text.char_tfidf:gene,0.021881117098456332
+text.char_tfidf:ene,0.021881117098456332
+text.char_tfidf:ener,0.021881117098456332
+text.char_tfidf:gen,0.021881117098456332
+text.char_tfidf:enera,0.021881117098456332
+text.char_tfidf:gener,0.021881117098456332
+text.char_tfidf:rally,0.021881117098456332
+text.char_tfidf:ner,0.021881117098456332
+text.char_tfidf:nera,0.021881117098456332
+text.char_tfidf:neral,0.021881117098456332
+text.char_tfidf: ge,0.021881117098456332
+text.char_tfidf: gen,0.021881117098456332
+text.char_tfidf: gene,0.021881117098456332
+"text.char_tfidf:lly, ",0.021572092685910874
+"text.char_tfidf:lly,",0.021572092685910874
+"text.char_tfidf:ally,",0.021572092685910874
+text.char_tfidf:act,0.021464422012946117
+text.char_tfidf:lly,0.021325418143007157
+text.char_tfidf:ally,0.021325418143007157
+text.char_tfidf:lly n,0.020404104677675207
+text.char_tfidf:day: ,0.019661295044129348
+text.char_tfidf:day:,0.019661295044129348
+text.char_tfidf:ay: ,0.019661295044129348
+text.char_tfidf:oday:,0.019661295044129348
+text.char_tfidf:y: ,0.019661295044129348
+text.char_tfidf:ay:,0.019661295044129348
+text.char_tfidf:one.,0.019333325926220345
+text.char_tfidf: do,0.019333325926220345
+text.char_tfidf:ne.,0.019333325926220345
+text.char_tfidf:done,0.019333325926220345
+text.char_tfidf: done,0.019333325926220345
+text.char_tfidf: don,0.019333325926220345
+text.char_tfidf:done.,0.019333325926220345
+text.char_tfidf:y don,0.019333325926220345
+text.char_tfidf:y do,0.019333325926220345
+text.char_tfidf:ly do,0.019333325926220345
+text.char_tfidf:ly d,0.019333325926220345
+text.char_tfidf:don,0.019333325926220345
+text.char_tfidf:y d,0.019333325926220345
+text.char_tfidf: per,0.01928216260544722
+text.char_tfidf: pers,0.01928216260544722
+text.char_tfidf:ers,0.01928216260544722
+text.char_tfidf:pers,0.01928216260544722
+text.char_tfidf: pe,0.01928216260544722
+text.char_tfidf: brie,0.018920200115090647
+text.char_tfidf: bri,0.018920200115090647
+text.char_tfidf: br,0.018920200115090647
+text.char_tfidf:brief,0.018920200115090647
+text.char_tfidf:efl,0.018920200115090647
+text.char_tfidf:efly ,0.018920200115090647
+text.char_tfidf:brie,0.018920200115090647
+text.char_tfidf:bri,0.018920200115090647
+text.char_tfidf:fly,0.018920200115090647
+text.char_tfidf:fly ,0.018920200115090647
+text.char_tfidf:iefl,0.018920200115090647
+text.char_tfidf:efly,0.018920200115090647
+text.char_tfidf:riefl,0.018920200115090647
+text.char_tfidf:iefly,0.018920200115090647
+text.char_tfidf:rie,0.018920200115090647
+text.char_tfidf:rief,0.018920200115090647
+text.char_tfidf:ief,0.018920200115090647
+text.char_tfidf:spe,0.018775441107880098
+text.char_tfidf:pec,0.018775441107880098
+text.char_tfidf:spec,0.018775441107880098
+text.char_tfidf: th,0.017915290715008067
+text.char_tfidf:eah,0.017860170469751874
+"text.char_tfidf:eah,",0.017860170469751874
+"text.char_tfidf:h, th",0.017860170469751874
+"text.char_tfidf:h, ",0.017860170469751874
+"text.char_tfidf:h, t",0.017860170469751874
+"text.char_tfidf:eah, ",0.017860170469751874
+"text.char_tfidf:ah,",0.017860170469751874
+"text.char_tfidf:ah, ",0.017860170469751874
+"text.char_tfidf:ah, t",0.017860170469751874
+text.char_tfidf:yea,0.017860170469751874
+"text.char_tfidf:yeah,",0.017860170469751874
+text.char_tfidf:yeah,0.017860170469751874
+text.char_tfidf: not,0.017822929147332012
+text.char_tfidf:not,0.017822929147332012
+text.char_tfidf: no,0.017822929147332012
+text.char_tfidf:ment,0.01777710568903887
+text.char_tfidf:men,0.01777710568903887
+text.char_tfidf:ic d,0.01770488757613635
+text.char_tfidf:c di,0.01770488757613635
+text.char_tfidf:ic di,0.01770488757613635
+text.char_tfidf:sic d,0.01770488757613635
+text.char_tfidf:c d,0.01770488757613635
+text.char_tfidf:c dis,0.01770488757613635
+"text.char_tfidf:y, ",0.017643746221587528
+text.char_tfidf:te:,0.017616256628935522
+text.char_tfidf:te: ,0.017616256628935522
+text.char_tfidf:e: ,0.017616256628935522
+text.char_tfidf:call,0.0172826421667172
+text.char_tfidf:cal,0.0172826421667172
+text.char_tfidf:icall,0.0172826421667172
+text.char_tfidf:ica,0.0172826421667172
+text.char_tfidf:cally,0.0172826421667172
+text.char_tfidf:ical,0.0172826421667172
+text.char_tfidf:ply l,0.016953989840361755
+text.char_tfidf:thin,0.016897520006094766
+"text.char_tfidf:nk, t",0.016897520006094766
+text.char_tfidf:thi,0.016897520006094766
+"text.char_tfidf:nk,",0.016897520006094766
+"text.char_tfidf:nk, ",0.016897520006094766
+"text.char_tfidf:k, t",0.016897520006094766
+"text.char_tfidf:k, th",0.016897520006094766
+"text.char_tfidf:ink,",0.016897520006094766
+"text.char_tfidf:k, ",0.016897520006094766
+text.char_tfidf:ink,0.016897520006094766
+text.char_tfidf:think,0.016897520006094766
+text.char_tfidf:hink,0.016897520006094766
+"text.char_tfidf:hink,",0.016897520006094766
+"text.char_tfidf:ink, ",0.016897520006094766
+text.char_tfidf:i thi,0.016897520006094766
+text.char_tfidf: thi,0.016897520006094766
+text.char_tfidf: thin,0.016897520006094766
+text.char_tfidf:hin,0.016897520006094766
+text.char_tfidf:i th,0.016897520006094766
+text.char_tfidf:i t,0.016897520006094766
+text.char_tfidf:kly l,0.016739934362400954
+text.char_tfidf:ate: ,0.016668344144201937
+text.char_tfidf:date:,0.016668344144201937
+text.char_tfidf:ate:,0.016668344144201937
+text.char_tfidf:: t,0.016355959733130924
+text.char_tfidf:he ,0.016260811854842232
+text.char_tfidf:the ,0.016260811854842232
+text.char_tfidf: the ,0.016260811854842232
+text.char_tfidf: the,0.016260811854842232
+text.char_tfidf:the,0.016260811854842232
+text.char_tfidf:ck ,0.016152847264997508
+text.char_tfidf:ck no,0.016152847264997508
+text.char_tfidf:ck n,0.016152847264997508
+text.char_tfidf:qui,0.016152847264997508
+text.char_tfidf:uick,0.016152847264997508
+text.char_tfidf:uic,0.016152847264997508
+text.char_tfidf:quick,0.016152847264997508
+text.char_tfidf:ick ,0.016152847264997508
+text.char_tfidf:ick,0.016152847264997508
+text.char_tfidf:ick n,0.016152847264997508
+text.char_tfidf:k n,0.016152847264997508
+text.char_tfidf:k no,0.016152847264997508
+text.char_tfidf:k not,0.016152847264997508
+text.char_tfidf:quic,0.016152847264997508
+text.char_tfidf:uick ,0.016152847264997508
+"text.char_tfidf:, th",0.01585316102303627
+"text.char_tfidf:, the",0.01585316102303627
+"text.char_tfidf:, t",0.01585316102303627
+text.char_tfidf:; p,0.015809082655765746
+text.char_tfidf:g dis,0.015744070569979386
+text.char_tfidf:ng d,0.015744070569979386
+text.char_tfidf:g d,0.015744070569979386
+text.char_tfidf:g di,0.015744070569979386
+text.char_tfidf:ng di,0.015744070569979386
+text.char_tfidf:ing d,0.015744070569979386
+text.char_tfidf:ali,0.015543236440788312
+text.char_tfidf: vali,0.015543236440788312
+text.char_tfidf:dati,0.015543236440788312
+"text.char_tfidf:, af",0.015543236440788312
+text.char_tfidf:alid,0.015543236440788312
+text.char_tfidf:datio,0.015543236440788312
+"text.char_tfidf:, a",0.015543236440788312
+text.char_tfidf: va,0.015543236440788312
+"text.char_tfidf:ly, a",0.015543236440788312
+text.char_tfidf: val,0.015543236440788312
+text.char_tfidf:r v,0.015543236440788312
+text.char_tfidf:r va,0.015543236440788312
+text.char_tfidf:ter v,0.015543236440788312
+text.char_tfidf:r val,0.015543236440788312
+"text.char_tfidf:y, af",0.015543236440788312
+"text.char_tfidf:y, a",0.015543236440788312
+text.char_tfidf:lidat,0.015543236440788312
+text.char_tfidf:er v,0.015543236440788312
+"text.char_tfidf:, aft",0.015543236440788312
+text.char_tfidf:er va,0.015543236440788312
+text.char_tfidf:tion.,0.015543236440788312
+text.char_tfidf:alida,0.015543236440788312
+text.char_tfidf:ion.,0.015543236440788312
+text.char_tfidf:on.,0.015543236440788312
+text.char_tfidf:val,0.015543236440788312
+text.char_tfidf:vali,0.015543236440788312
+text.char_tfidf:valid,0.015543236440788312
+text.char_tfidf:ida,0.015543236440788312
+text.char_tfidf:idati,0.015543236440788312
+text.char_tfidf:idat,0.015543236440788312
+text.char_tfidf:lid,0.015543236440788312
+text.char_tfidf:lida,0.015543236440788312
+text.char_tfidf:oka,0.015226979868490309
+"text.char_tfidf:okay,",0.015226979868490309
+text.char_tfidf:okay,0.015226979868490309
+"text.char_tfidf:kay,",0.015226979868490309
+text.char_tfidf:kay,0.015226979868490309
+"text.char_tfidf:kay, ",0.015226979868490309
+"text.char_tfidf:ay, t",0.015226979868490309
+"text.char_tfidf:ay, ",0.015226979868490309
+"text.char_tfidf:ay,",0.015226979868490309
+text.char_tfidf:typic,0.015201136976110646
+text.char_tfidf:pica,0.015201136976110646
+text.char_tfidf:pic,0.015201136976110646
+text.char_tfidf:typi,0.015201136976110646
+text.char_tfidf:typ,0.015201136976110646
+text.char_tfidf:ypica,0.015201136976110646
+text.char_tfidf:ypi,0.015201136976110646
+text.char_tfidf:pical,0.015201136976110646
+text.char_tfidf:ypic,0.015201136976110646
+text.char_tfidf: typi,0.015201136976110646
+text.char_tfidf: ty,0.015201136976110646
+text.char_tfidf: typ,0.015201136976110646
+text.char_tfidf:lly d,0.015023739833626107
+text.char_tfidf:kly a,0.014893182883981039
+text.char_tfidf:nsi,0.014429522084874831
+text.char_tfidf:tent,0.014429522084874831
+text.char_tfidf:nsist,0.014429522084874831
+text.char_tfidf:sten,0.014429522084874831
+text.char_tfidf:stent,0.014429522084874831
+text.char_tfidf:ently,0.014429522084874831
+text.char_tfidf:ste,0.014429522084874831
+text.char_tfidf:entl,0.014429522084874831
+"text.char_tfidf:ntly,",0.014429522084874831
+text.char_tfidf:ntly,0.014429522084874831
+text.char_tfidf:ntl,0.014429522084874831
+text.char_tfidf:cons,0.014429522084874831
+text.char_tfidf: cons,0.014429522084874831
+text.char_tfidf:onsis,0.014429522084874831
+text.char_tfidf:onsi,0.014429522084874831
+text.char_tfidf:ons,0.014429522084874831
+text.char_tfidf:con,0.014429522084874831
+text.char_tfidf:nsis,0.014429522084874831
+text.char_tfidf:tentl,0.014429522084874831
+text.char_tfidf:sist,0.014429522084874831
+text.char_tfidf:iste,0.014429522084874831
+text.char_tfidf:ten,0.014429522084874831
+text.char_tfidf:sis,0.014429522084874831
+text.char_tfidf:isten,0.014429522084874831
+text.char_tfidf:siste,0.014429522084874831
+text.char_tfidf:ist,0.014429522084874831
+text.char_tfidf:; con,0.014429522084874831
+text.char_tfidf:consi,0.014429522084874831
+text.char_tfidf:; c,0.014429522084874831
+text.char_tfidf:; co,0.014429522084874831
+text.char_tfidf: con,0.014429522084874831
+text.char_tfidf:a ide,0.01433161982282973
+text.char_tfidf:a i,0.01433161982282973
+text.char_tfidf:a id,0.01433161982282973
+text.char_tfidf:ta i,0.01433161982282973
+text.char_tfidf:ta id,0.01433161982282973
+text.char_tfidf:ata i,0.01433161982282973
+text.char_tfidf:: m,0.014102453306041244
+text.char_tfidf:: mus,0.014102453306041244
+text.char_tfidf:sic u,0.014102453306041244
+text.char_tfidf:c up,0.014102453306041244
+text.char_tfidf:ic up,0.014102453306041244
+text.char_tfidf:ic u,0.014102453306041244
+text.char_tfidf:c upd,0.014102453306041244
+text.char_tfidf:: mu,0.014102453306041244
+text.char_tfidf:c u,0.014102453306041244
+text.char_tfidf:sic i,0.013986368926397963
+text.char_tfidf:c id,0.013986368926397963
+text.char_tfidf:c ide,0.013986368926397963
+text.char_tfidf:ic i,0.013986368926397963
+text.char_tfidf:ic id,0.013986368926397963
+text.char_tfidf:c i,0.013986368926397963
+text.char_tfidf:s id,0.01376664782541126
+text.char_tfidf:ks id,0.01376664782541126
+text.char_tfidf:oks i,0.01376664782541126
+text.char_tfidf:ks i,0.01376664782541126
+text.char_tfidf:s ide,0.01376664782541126
+text.char_tfidf:s i,0.01376664782541126
+text.char_tfidf:fly n,0.013567697579929787
+text.char_tfidf:d em,0.013346822384534232
+text.char_tfidf:irica,0.013346822384534232
+text.char_tfidf:iri,0.013346822384534232
+text.char_tfidf: meas,0.013346822384534232
+text.char_tfidf:iric,0.013346822384534232
+text.char_tfidf: mea,0.013346822384534232
+text.char_tfidf:red e,0.013346822384534232
+text.char_tfidf:mpi,0.013346822384534232
+"text.char_tfidf:, m",0.013346822384534232
+text.char_tfidf:easu,0.013346822384534232
+"text.char_tfidf:, mea",0.013346822384534232
+text.char_tfidf:asu,0.013346822384534232
+text.char_tfidf:rical,0.013346822384534232
+text.char_tfidf:eas,0.013346822384534232
+text.char_tfidf:ly.,0.013346822384534232
+text.char_tfidf:mea,0.013346822384534232
+text.char_tfidf:measu,0.013346822384534232
+text.char_tfidf:ally.,0.013346822384534232
+text.char_tfidf:asure,0.013346822384534232
+text.char_tfidf:asur,0.013346822384534232
+text.char_tfidf:red,0.013346822384534232
+text.char_tfidf:ric,0.013346822384534232
+"text.char_tfidf:y, me",0.013346822384534232
+text.char_tfidf:red ,0.013346822384534232
+text.char_tfidf:ure,0.013346822384534232
+text.char_tfidf:easur,0.013346822384534232
+text.char_tfidf:rica,0.013346822384534232
+text.char_tfidf:meas,0.013346822384534232
+text.char_tfidf:mpir,0.013346822384534232
+text.char_tfidf:lly.,0.013346822384534232
+text.char_tfidf: me,0.013346822384534232
+"text.char_tfidf:y, m",0.013346822384534232
+"text.char_tfidf:ly, m",0.013346822384534232
+text.char_tfidf:d e,0.013346822384534232
+text.char_tfidf:empi,0.013346822384534232
+text.char_tfidf:emp,0.013346822384534232
+text.char_tfidf: em,0.013346822384534232
+text.char_tfidf: emp,0.013346822384534232
+text.char_tfidf:ed e,0.013346822384534232
+text.char_tfidf:ured,0.013346822384534232
+text.char_tfidf:ured ,0.013346822384534232
+text.char_tfidf:piri,0.013346822384534232
+text.char_tfidf:sure,0.013346822384534232
+text.char_tfidf:sur,0.013346822384534232
+text.char_tfidf: empi,0.013346822384534232
+text.char_tfidf:sured,0.013346822384534232
+"text.char_tfidf:, me",0.013346822384534232
+text.char_tfidf:mpiri,0.013346822384534232
+text.char_tfidf:piric,0.013346822384534232
+text.char_tfidf:empir,0.013346822384534232
+text.char_tfidf:ed em,0.013346822384534232
+text.char_tfidf:d emp,0.013346822384534232
+text.char_tfidf:pir,0.013346822384534232
+text.char_tfidf:ply a,0.01317503993406619
+text.char_tfidf:t 1,0.013020493178850864
+text.char_tfidf:st 1,0.013020493178850864
+text.char_tfidf:est 1,0.013020493178850864
+text.char_tfidf: co,0.012908670805408628
+text.char_tfidf:: da,0.012754997840978706
+text.char_tfidf:a up,0.012754997840978706
+text.char_tfidf:: dat,0.012754997840978706
+text.char_tfidf:ata u,0.012754997840978706
+text.char_tfidf:ta u,0.012754997840978706
+text.char_tfidf:ta up,0.012754997840978706
+text.char_tfidf:a upd,0.012754997840978706
+text.char_tfidf:: d,0.012754997840978706
+text.char_tfidf:a u,0.012754997840978706
+text.char_tfidf:; pe,0.012590453445343326
+text.char_tfidf:sonal,0.012590453445343326
+text.char_tfidf:; per,0.012590453445343326
+text.char_tfidf:onal,0.012590453445343326
+text.char_tfidf:ona,0.012590453445343326
+text.char_tfidf:nall,0.012590453445343326
+text.char_tfidf:perso,0.012590453445343326
+text.char_tfidf:onall,0.012590453445343326
+text.char_tfidf:erso,0.012590453445343326
+text.char_tfidf:rson,0.012590453445343326
+text.char_tfidf:rso,0.012590453445343326
+text.char_tfidf:son,0.012590453445343326
+text.char_tfidf:sona,0.012590453445343326
+text.char_tfidf:erson,0.012590453445343326
+text.char_tfidf:nally,0.012590453445343326
+text.char_tfidf:rsona,0.012590453445343326
+text.char_tfidf:nal,0.012590453445343326
+text.char_tfidf:el u,0.012054698525152991
+text.char_tfidf:el up,0.012054698525152991
+text.char_tfidf:l upd,0.012054698525152991
+text.char_tfidf:vel u,0.012054698525152991
+text.char_tfidf:l u,0.012054698525152991
+text.char_tfidf:: tr,0.012054698525152991
+text.char_tfidf:l up,0.012054698525152991
+text.char_tfidf:: tra,0.012054698525152991
+text.char_tfidf:speci,0.011836472254100838
+text.char_tfidf:pecia,0.011836472254100838
+text.char_tfidf:ciall,0.011836472254100838
+text.char_tfidf:espec,0.011836472254100838
+text.char_tfidf:esp,0.011836472254100838
+text.char_tfidf: espe,0.011836472254100838
+text.char_tfidf:cia,0.011836472254100838
+text.char_tfidf:peci,0.011836472254100838
+text.char_tfidf: esp,0.011836472254100838
+text.char_tfidf:cial,0.011836472254100838
+text.char_tfidf:ul. e,0.011836472254100838
+text.char_tfidf:. es,0.011836472254100838
+text.char_tfidf:ecia,0.011836472254100838
+text.char_tfidf:eci,0.011836472254100838
+text.char_tfidf:ially,0.011836472254100838
+text.char_tfidf:ial,0.011836472254100838
+text.char_tfidf:ecial,0.011836472254100838
+text.char_tfidf:iall,0.011836472254100838
+text.char_tfidf:l. e,0.011836472254100838
+text.char_tfidf:l. es,0.011836472254100838
+text.char_tfidf:. esp,0.011836472254100838
+text.char_tfidf:. e,0.011836472254100838
+text.char_tfidf: es,0.011836472254100838
+text.char_tfidf:espe,0.011836472254100838
+text.char_tfidf:el i,0.011828422033366528
+text.char_tfidf:el id,0.011828422033366528
+text.char_tfidf:l i,0.011828422033366528
+text.char_tfidf:l id,0.011828422033366528
+text.char_tfidf:vel i,0.011828422033366528
+text.char_tfidf:l ide,0.011828422033366528
+"text.char_tfidf:ive, ",0.011619159255940599
+"text.char_tfidf:ve, t",0.011619159255940599
+text.char_tfidf:y pe,0.011619159255940599
+"text.char_tfidf:e, th",0.011619159255940599
+"text.char_tfidf:ve, ",0.011619159255940599
+text.char_tfidf:om m,0.011619159255940599
+text.char_tfidf:om ,0.011619159255940599
+text.char_tfidf:om my,0.011619159255940599
+text.char_tfidf:spect,0.011619159255940599
+text.char_tfidf:y per,0.011619159255940599
+"text.char_tfidf:ive,",0.011619159255940599
+text.char_tfidf:ive,0.011619159255940599
+text.char_tfidf:y p,0.011619159255940599
+text.char_tfidf: my p,0.011619159255940599
+text.char_tfidf:fro,0.011619159255940599
+text.char_tfidf:from,0.011619159255940599
+"text.char_tfidf:ve,",0.011619159255940599
+text.char_tfidf:m my ,0.011619159255940599
+text.char_tfidf:m my,0.011619159255940599
+text.char_tfidf:m m,0.011619159255940599
+text.char_tfidf:rom ,0.011619159255940599
+text.char_tfidf:rom m,0.011619159255940599
+text.char_tfidf:rom,0.011619159255940599
+text.char_tfidf:ectiv,0.011619159255940599
+text.char_tfidf:ect,0.011619159255940599
+text.char_tfidf:ecti,0.011619159255940599
+text.char_tfidf:rspec,0.011619159255940599
+text.char_tfidf:rspe,0.011619159255940599
+"text.char_tfidf:e, ",0.011619159255940599
+"text.char_tfidf:e, t",0.011619159255940599
+text.char_tfidf:from ,0.011619159255940599
+text.char_tfidf:rsp,0.011619159255940599
+text.char_tfidf:tive,0.011619159255940599
+"text.char_tfidf:tive,",0.011619159255940599
+text.char_tfidf:my p,0.011619159255940599
+text.char_tfidf:my pe,0.011619159255940599
+text.char_tfidf:erspe,0.011619159255940599
+text.char_tfidf:ersp,0.011619159255940599
+text.char_tfidf:tiv,0.011619159255940599
+text.char_tfidf:persp,0.011619159255940599
+text.char_tfidf:pecti,0.011619159255940599
+text.char_tfidf:pect,0.011619159255940599
+text.char_tfidf:ctiv,0.011619159255940599
+text.char_tfidf:ctive,0.011619159255940599
+text.char_tfidf:c pi,0.011590202373461844
+text.char_tfidf:c pip,0.011590202373461844
+text.char_tfidf:ic pi,0.011590202373461844
+text.char_tfidf:ic p,0.011590202373461844
+text.char_tfidf:c p,0.011590202373461844
+text.char_tfidf:sic p,0.011590202373461844
+text.char_tfidf:erim,0.011228273104043467
+text.char_tfidf:exp,0.011228273104043467
+text.char_tfidf:eri,0.011228273104043467
+text.char_tfidf:erime,0.011228273104043467
+text.char_tfidf:nt:,0.011228273104043467
+text.char_tfidf:iment,0.011228273104043467
+text.char_tfidf:imen,0.011228273104043467
+text.char_tfidf:xperi,0.011228273104043467
+text.char_tfidf:xper,0.011228273104043467
+text.char_tfidf:xpe,0.011228273104043467
+text.char_tfidf:expe,0.011228273104043467
+text.char_tfidf:exper,0.011228273104043467
+text.char_tfidf:ent: ,0.011228273104043467
+text.char_tfidf:ent:,0.011228273104043467
+text.char_tfidf:ime,0.011228273104043467
+text.char_tfidf:rim,0.011228273104043467
+text.char_tfidf:rimen,0.011228273104043467
+text.char_tfidf:ment:,0.011228273104043467
+text.char_tfidf:perim,0.011228273104043467
+text.char_tfidf:peri,0.011228273104043467
+text.char_tfidf:t: ,0.011228273104043467
+text.char_tfidf:rime,0.011228273104043467
+text.char_tfidf:nt: t,0.011228273104043467
+text.char_tfidf:t: t,0.011228273104043467
+text.char_tfidf:nt: ,0.011228273104043467
+text.char_tfidf:t: th,0.011228273104043467
+text.char_tfidf:e m,0.010910872916649947
+text.char_tfidf:e mu,0.010910872916649947
+text.char_tfidf:he m,0.010910872916649947
+text.char_tfidf:the m,0.010910872916649947
+text.char_tfidf:e mus,0.010910872916649947
+text.char_tfidf:he mu,0.010910872916649947
+text.char_tfidf:imple,0.010858888497213483
+text.char_tfidf:entat,0.010858888497213483
+text.char_tfidf:lemen,0.010858888497213483
+text.char_tfidf:n n,0.010858888497213483
+text.char_tfidf:menta,0.010858888497213483
+text.char_tfidf:ion n,0.010858888497213483
+text.char_tfidf:e: th,0.010858888497213483
+text.char_tfidf:tion ,0.010858888497213483
+text.char_tfidf:emen,0.010858888497213483
+text.char_tfidf:on n,0.010858888497213483
+text.char_tfidf:enta,0.010858888497213483
+text.char_tfidf:on no,0.010858888497213483
+text.char_tfidf:ement,0.010858888497213483
+text.char_tfidf:eme,0.010858888497213483
+text.char_tfidf:ntat,0.010858888497213483
+text.char_tfidf:ntati,0.010858888497213483
+text.char_tfidf:nta,0.010858888497213483
+text.char_tfidf:tat,0.010858888497213483
+text.char_tfidf:n no,0.010858888497213483
+text.char_tfidf:n not,0.010858888497213483
+text.char_tfidf:mplem,0.010858888497213483
+text.char_tfidf:tatio,0.010858888497213483
+text.char_tfidf:plem,0.010858888497213483
+text.char_tfidf:mple,0.010858888497213483
+text.char_tfidf:pleme,0.010858888497213483
+text.char_tfidf:tati,0.010858888497213483
+text.char_tfidf:ple,0.010858888497213483
+text.char_tfidf:lem,0.010858888497213483
+text.char_tfidf:leme,0.010858888497213483
+text.char_tfidf:e: mu,0.010578077106946948
+text.char_tfidf:te: m,0.010578077106946948
+text.char_tfidf:e: m,0.010578077106946948
+text.char_tfidf:: bo,0.010488705862086745
+text.char_tfidf:: b,0.010488705862086745
+text.char_tfidf:: boo,0.010488705862086745
+text.char_tfidf:ks u,0.010488705862086745
+text.char_tfidf:s up,0.010488705862086745
+text.char_tfidf:s upd,0.010488705862086745
+text.char_tfidf:oks u,0.010488705862086745
+text.char_tfidf:ks up,0.010488705862086745
+text.char_tfidf:ervat,0.010430004905613126
+text.char_tfidf:erv,0.010430004905613126
+text.char_tfidf:tion:,0.010430004905613126
+text.char_tfidf:erva,0.010430004905613126
+text.char_tfidf:ion: ,0.010430004905613126
+text.char_tfidf:rvati,0.010430004905613126
+text.char_tfidf:bser,0.010430004905613126
+text.char_tfidf:bserv,0.010430004905613126
+text.char_tfidf:on: t,0.010430004905613126
+text.char_tfidf:on: ,0.010430004905613126
+text.char_tfidf:obse,0.010430004905613126
+text.char_tfidf:obser,0.010430004905613126
+text.char_tfidf:on:,0.010430004905613126
+text.char_tfidf:bse,0.010430004905613126
+text.char_tfidf:n: ,0.010430004905613126
+text.char_tfidf:obs,0.010430004905613126
+text.char_tfidf:n: t,0.010430004905613126
+text.char_tfidf:n: th,0.010430004905613126
+text.char_tfidf:rva,0.010430004905613126
+text.char_tfidf:ion:,0.010430004905613126
+text.char_tfidf:vat,0.010430004905613126
+text.char_tfidf:vati,0.010430004905613126
+text.char_tfidf:rvat,0.010430004905613126
+text.char_tfidf:vatio,0.010430004905613126
+text.char_tfidf:serv,0.010430004905613126
+text.char_tfidf:serva,0.010430004905613126
+text.char_tfidf:ser,0.010430004905613126
+text.char_tfidf:s di,0.010378258530830634
+text.char_tfidf:oks d,0.010378258530830634
+text.char_tfidf:s dis,0.010378258530830634
+text.char_tfidf:ks d,0.010378258530830634
+text.char_tfidf:ks di,0.010378258530830634
+text.char_tfidf:s d,0.010378258530830634
+text.char_tfidf:e dat,0.010178444825598258
+text.char_tfidf:e da,0.010178444825598258
+text.char_tfidf:the d,0.010178444825598258
+text.char_tfidf:he da,0.010178444825598258
+text.char_tfidf:he d,0.010178444825598258
+text.char_tfidf:e d,0.010178444825598258
+text.char_tfidf:ng id,0.010039663571616243
+text.char_tfidf:ng i,0.010039663571616243
+text.char_tfidf:g i,0.010039663571616243
+text.char_tfidf:g ide,0.010039663571616243
+text.char_tfidf:g id,0.010039663571616243
+text.char_tfidf:ing i,0.010039663571616243
+text.char_tfidf:g up,0.010006189047374247
+text.char_tfidf:g upd,0.010006189047374247
+text.char_tfidf:g u,0.010006189047374247
+text.char_tfidf:: cod,0.010006189047374247
+text.char_tfidf:: co,0.010006189047374247
+text.char_tfidf:: c,0.010006189047374247
+text.char_tfidf:ng u,0.010006189047374247
+text.char_tfidf:ng up,0.010006189047374247
+text.char_tfidf:ing u,0.010006189047374247
+text.char_tfidf:e co,0.009259720613021724
+text.char_tfidf:e c,0.009259720613021724
+text.char_tfidf:e cod,0.009259720613021724
+text.char_tfidf:the c,0.009259720613021724
+text.char_tfidf:he c,0.009259720613021724
+text.char_tfidf:he co,0.009259720613021724
+text.char_tfidf:ta p,0.009238210292850072
+text.char_tfidf:ta pi,0.009238210292850072
+text.char_tfidf:a p,0.009238210292850072
+text.char_tfidf:a pi,0.009238210292850072
+text.char_tfidf:a pip,0.009238210292850072
+text.char_tfidf:ata p,0.009238210292850072
+text.char_tfidf:ata d,0.009013297089754723
+text.char_tfidf:a dis,0.009013297089754723
+text.char_tfidf:ta di,0.009013297089754723
+text.char_tfidf:ta d,0.009013297089754723
+text.char_tfidf:a di,0.009013297089754723
+text.char_tfidf:a d,0.009013297089754723
+text.char_tfidf:fly d,0.008782600556578835
+text.char_tfidf:y! a,0.008770590002429805
+text.char_tfidf:uall,0.008770590002429805
+text.char_tfidf:y! ac,0.008770590002429805
+text.char_tfidf: actu,0.008770590002429805
+text.char_tfidf: act,0.008770590002429805
+text.char_tfidf:! act,0.008770590002429805
+text.char_tfidf:ually,0.008770590002429805
+text.char_tfidf:tual,0.008770590002429805
+text.char_tfidf:tuall,0.008770590002429805
+text.char_tfidf:ual,0.008770590002429805
+text.char_tfidf:! ac,0.008770590002429805
+text.char_tfidf:! a,0.008770590002429805
+text.char_tfidf:tua,0.008770590002429805
+text.char_tfidf:ctua,0.008770590002429805
+text.char_tfidf:ctu,0.008770590002429805
+text.char_tfidf:ctual,0.008770590002429805
+text.char_tfidf:actua,0.008770590002429805
+text.char_tfidf: ac,0.008770590002429805
+text.char_tfidf:ay! a,0.008770590002429805
+text.char_tfidf:actu,0.008770590002429805
+text.char_tfidf:e: da,0.008755125448135295
+text.char_tfidf:e: d,0.008755125448135295
+text.char_tfidf:te: d,0.008755125448135295
+text.char_tfidf:he bo,0.00858976575646311
+text.char_tfidf:he b,0.00858976575646311
+text.char_tfidf:the b,0.00858976575646311
+text.char_tfidf:e b,0.00858976575646311
+text.char_tfidf:e bo,0.00858976575646311
+text.char_tfidf:e boo,0.00858976575646311
+text.char_tfidf: musi,0.008515864266024294
+text.char_tfidf: mus,0.008515864266024294
+text.char_tfidf:ic ,0.008515864266024294
+text.char_tfidf:usi,0.008515864266024294
+text.char_tfidf:usic ,0.008515864266024294
+text.char_tfidf:usic,0.008515864266024294
+text.char_tfidf:sic,0.008515864266024294
+text.char_tfidf:sic ,0.008515864266024294
+text.char_tfidf:music,0.008515864266024294
+text.char_tfidf:musi,0.008515864266024294
+text.char_tfidf: mu,0.008515864266024294
+text.char_tfidf:mus,0.008515864266024294
+text.char_tfidf:ote:,0.008501830611293499
+text.char_tfidf:ote,0.008501830611293499
+text.char_tfidf:note,0.008501830611293499
+text.char_tfidf:note:,0.008501830611293499
+text.char_tfidf: note,0.008501830611293499
+text.char_tfidf:ote: ,0.008501830611293499
+text.char_tfidf:e 8 ,0.008379026464096722
+text.char_tfidf:e 8,0.008379026464096722
+text.char_tfidf:te 8 ,0.008379026464096722
+text.char_tfidf:ate 8,0.008379026464096722
+text.char_tfidf: 8 ,0.008379026464096722
+text.char_tfidf:te 8,0.008379026464096722
+text.char_tfidf:e t,0.008275680487243127
+text.char_tfidf:he t,0.008275680487243127
+text.char_tfidf:he tr,0.008275680487243127
+text.char_tfidf:e tr,0.008275680487243127
+text.char_tfidf:e tra,0.008275680487243127
+text.char_tfidf:the t,0.008275680487243127
+text.char_tfidf:te: c,0.008273980450994476
+text.char_tfidf:e: c,0.008273980450994476
+text.char_tfidf:e: co,0.008273980450994476
+text.char_tfidf:8 bri,0.007974528878391786
+text.char_tfidf:8 br,0.007974528878391786
+text.char_tfidf:8 b,0.007974528878391786
+text.char_tfidf:el ,0.00785186001941778
+text.char_tfidf:ave,0.00785186001941778
+text.char_tfidf:vel ,0.00785186001941778
+text.char_tfidf:ravel,0.00785186001941778
+text.char_tfidf:trave,0.00785186001941778
+text.char_tfidf:trav,0.00785186001941778
+text.char_tfidf:avel,0.00785186001941778
+text.char_tfidf:avel ,0.00785186001941778
+text.char_tfidf:vel,0.00785186001941778
+text.char_tfidf: trav,0.00785186001941778
+text.char_tfidf: tr,0.00785186001941778
+text.char_tfidf: tra,0.00785186001941778
+text.char_tfidf:rav,0.00785186001941778
+text.char_tfidf:rave,0.00785186001941778
+text.char_tfidf:tra,0.00785186001941778
+text.char_tfidf: 8 br,0.007838952401559088
+text.char_tfidf: 8 b,0.007838952401559088
+text.char_tfidf:e 8 b,0.007838952401559088
+text.char_tfidf:3; ,0.007808889077241262
+text.char_tfidf:oks,0.007724720453815407
+text.char_tfidf:ooks,0.007724720453815407
+text.char_tfidf:ooks ,0.007724720453815407
+text.char_tfidf:ook,0.007724720453815407
+text.char_tfidf: bo,0.007724720453815407
+text.char_tfidf: boo,0.007724720453815407
+text.char_tfidf: book,0.007724720453815407
+text.char_tfidf:oks ,0.007724720453815407
+text.char_tfidf:books,0.007724720453815407
+text.char_tfidf:boo,0.007724720453815407
+text.char_tfidf:ks ,0.007724720453815407
+text.char_tfidf:book,0.007724720453815407
+text.char_tfidf:6; ,0.00767738677406941
+text.char_tfidf:te: t,0.007599251016173957
+text.char_tfidf:e: t,0.007599251016173957
+text.char_tfidf:ay: t,0.007332392176752345
+text.char_tfidf:y: t,0.007332392176752345
+text.char_tfidf:y: tr,0.007332392176752345
+text.char_tfidf:12 ,0.007332392176752345
+text.char_tfidf:e 12,0.007332392176752345
+text.char_tfidf:e 12 ,0.007332392176752345
+text.char_tfidf:te 12,0.007332392176752345
+text.char_tfidf: 12 ,0.007332392176752345
+text.char_tfidf:ctica,0.007279461081347728
+text.char_tfidf:; pra,0.007279461081347728
+text.char_tfidf:tica,0.007279461081347728
+text.char_tfidf:; pr,0.007279461081347728
+text.char_tfidf:tical,0.007279461081347728
+text.char_tfidf:6; co,0.006760258887681978
+text.char_tfidf:6; c,0.006760258887681978
+text.char_tfidf:odi,0.0067072924085752215
+text.char_tfidf:cod,0.0067072924085752215
+text.char_tfidf:codi,0.0067072924085752215
+text.char_tfidf:odin,0.0067072924085752215
+text.char_tfidf:oding,0.0067072924085752215
+text.char_tfidf:codin,0.0067072924085752215
+text.char_tfidf: cod,0.0067072924085752215
+text.char_tfidf:din,0.0067072924085752215
+text.char_tfidf:ng ,0.0067072924085752215
+text.char_tfidf:ing,0.0067072924085752215
+text.char_tfidf:ing ,0.0067072924085752215
+text.char_tfidf: codi,0.0067072924085752215
+text.char_tfidf:ding,0.0067072924085752215
+text.char_tfidf:ding ,0.0067072924085752215
+text.char_tfidf:e: tr,0.00667861812025124
+text.char_tfidf:te: b,0.006579485001632014
+text.char_tfidf:e: bo,0.006579485001632014
+text.char_tfidf:e: b,0.006579485001632014
+text.char_tfidf:te 2,0.006517385803701667
+text.char_tfidf:ate 2,0.006517385803701667
+text.char_tfidf:e 2,0.006517385803701667
+text.char_tfidf: 12,0.006490676213685404
+text.char_tfidf:data,0.006408530476020514
+text.char_tfidf: dat,0.006408530476020514
+text.char_tfidf: da,0.006408530476020514
+text.char_tfidf:data ,0.006408530476020514
+text.char_tfidf: data,0.006408530476020514
+text.char_tfidf:ata ,0.006408530476020514
+text.char_tfidf:ata,0.006408530476020514
+text.char_tfidf:ta ,0.006408530476020514
+text.char_tfidf:12 ge,0.006365340755648555
+text.char_tfidf:2 ge,0.006365340755648555
+text.char_tfidf:2 g,0.006365340755648555
+text.char_tfidf:12 g,0.006365340755648555
+text.char_tfidf:2 gen,0.006365340755648555
+text.char_tfidf: 12 g,0.006365340755648555
+text.char_tfidf:l d,0.0063504210978639975
+text.char_tfidf:l di,0.0063504210978639975
+text.char_tfidf:vel d,0.0063504210978639975
+text.char_tfidf:el di,0.0063504210978639975
+text.char_tfidf:el d,0.0063504210978639975
+text.char_tfidf:l dis,0.0063504210978639975
+text.char_tfidf:g p,0.006346364970100487
+text.char_tfidf:ng p,0.006346364970100487
+text.char_tfidf:ng pi,0.006346364970100487
+text.char_tfidf:g pip,0.006346364970100487
+text.char_tfidf:ing p,0.006346364970100487
+text.char_tfidf:g pi,0.006346364970100487
+text.char_tfidf:st 3,0.006285170626133117
+text.char_tfidf:t 3;,0.006285170626133117
+text.char_tfidf:t 3,0.006285170626133117
+text.char_tfidf:st 3;,0.006285170626133117
+text.char_tfidf:est 3,0.006285170626133117
+text.char_tfidf: 3;,0.006285170626133117
+text.char_tfidf:t 3; ,0.006285170626133117
+text.char_tfidf: 3; ,0.006285170626133117
+text.char_tfidf:lly a,0.005965040471602473
+text.char_tfidf:8 ty,0.005938979427688393
+text.char_tfidf:8 typ,0.005938979427688393
+text.char_tfidf:8 t,0.005938979427688393
+text.char_tfidf:ay: d,0.005921555903398393
+text.char_tfidf:te 6,0.005921555903398393
+text.char_tfidf:e 6 ,0.005921555903398393
+text.char_tfidf:y: d,0.005921555903398393
+text.char_tfidf:e 6,0.005921555903398393
+text.char_tfidf:te 6 ,0.005921555903398393
+text.char_tfidf:y: da,0.005921555903398393
+text.char_tfidf: 6 ,0.005921555903398393
+text.char_tfidf:ate 6,0.005921555903398393
+text.char_tfidf:3; co,0.0055918292762710065
+text.char_tfidf:3; c,0.0055918292762710065
+text.char_tfidf:e 20 ,0.005520208023685378
+text.char_tfidf:e 20,0.005520208023685378
+text.char_tfidf: 20 ,0.005520208023685378
+text.char_tfidf:te 20,0.005520208023685378
+text.char_tfidf:20 ,0.005520208023685378
+text.char_tfidf:te 9 ,0.0055102676585858795
+text.char_tfidf:te 9,0.0055102676585858795
+text.char_tfidf:ay: b,0.0055102676585858795
+text.char_tfidf:e 9,0.0055102676585858795
+text.char_tfidf:e 9 ,0.0055102676585858795
+text.char_tfidf:ate 9,0.0055102676585858795
+text.char_tfidf:y: bo,0.0055102676585858795
+text.char_tfidf:y: b,0.0055102676585858795
+text.char_tfidf: 9 ,0.0055102676585858795
+text.char_tfidf:8; ,0.005479641774964365
+text.char_tfidf: 18 ,0.005449159102970411
+text.char_tfidf:e 18,0.005449159102970411
+text.char_tfidf:te 18,0.005449159102970411
+text.char_tfidf:y: m,0.005449159102970411
+text.char_tfidf:y: mu,0.005449159102970411
+text.char_tfidf:ay: m,0.005449159102970411
+text.char_tfidf:18 ,0.005449159102970411
+text.char_tfidf:e 18 ,0.005449159102970411
+text.char_tfidf:el pi,0.005408808767111947
+text.char_tfidf:l p,0.005408808767111947
+text.char_tfidf:l pi,0.005408808767111947
+text.char_tfidf:l pip,0.005408808767111947
+text.char_tfidf:vel p,0.005408808767111947
+text.char_tfidf:el p,0.005408808767111947
+text.char_tfidf: 18,0.0053808412325047445
+text.char_tfidf: 3; c,0.005267442500798824
+text.char_tfidf:9 gen,0.005149809764876334
+text.char_tfidf:9 g,0.005149809764876334
+text.char_tfidf:9 ge,0.005149809764876334
+text.char_tfidf: 18 t,0.005095029862137947
+text.char_tfidf:18 ty,0.005095029862137947
+text.char_tfidf:18 t,0.005095029862137947
+text.char_tfidf:t 16,0.005080797687832945
+text.char_tfidf:t 16;,0.005080797687832945
+text.char_tfidf:16;,0.005080797687832945
+text.char_tfidf: 16; ,0.005080797687832945
+text.char_tfidf: 16;,0.005080797687832945
+text.char_tfidf:16; ,0.005080797687832945
+text.char_tfidf:st 16,0.005080797687832945
+text.char_tfidf: 20,0.0050641131937557765
+text.char_tfidf:ate 7,0.005056417349139774
+text.char_tfidf: 7 ,0.005056417349139774
+text.char_tfidf:te 7 ,0.005056417349139774
+text.char_tfidf:te 7,0.005056417349139774
+text.char_tfidf:e 7 ,0.005056417349139774
+text.char_tfidf:e 7,0.005056417349139774
+text.char_tfidf:6 ty,0.004999067066239211
+text.char_tfidf:6 typ,0.004999067066239211
+text.char_tfidf:6 t,0.004999067066239211
+text.char_tfidf: 16,0.004856590084236761
+text.char_tfidf:16; c,0.004840832461148087
+text.char_tfidf:5; ,0.004750423824156065
+text.char_tfidf: 9 g,0.004423503571652154
+text.char_tfidf:e 9 g,0.004423503571652154
+text.char_tfidf: 9 ge,0.004423503571652154
+text.char_tfidf:4; p,0.004389421954600536
+text.char_tfidf:lly l,0.004368524890883556
+text.char_tfidf:ks pi,0.0043229143091344175
+text.char_tfidf:ks p,0.0043229143091344175
+text.char_tfidf:s p,0.0043229143091344175
+text.char_tfidf:oks p,0.0043229143091344175
+text.char_tfidf:s pi,0.0043229143091344175
+text.char_tfidf:s pip,0.0043229143091344175
+text.char_tfidf:4; ,0.004211634393923536
+text.char_tfidf:11 ,0.004203199918641882
+text.char_tfidf:e 11,0.004203199918641882
+text.char_tfidf:e 11 ,0.004203199918641882
+text.char_tfidf: 11 ,0.004203199918641882
+text.char_tfidf:te 11,0.004203199918641882
+text.char_tfidf:1 br,0.0041336897879645255
+text.char_tfidf:1 b,0.0041336897879645255
+text.char_tfidf:1 bri,0.0041336897879645255
+text.char_tfidf: 6 t,0.004121304110427948
+text.char_tfidf: 6 ty,0.004121304110427948
+text.char_tfidf:e 6 t,0.004121304110427948
+text.char_tfidf: 19 ,0.003976222945180809
+text.char_tfidf:e 19 ,0.003976222945180809
+text.char_tfidf:e 19,0.003976222945180809
+text.char_tfidf:19 ,0.003976222945180809
+text.char_tfidf:te 19,0.003976222945180809
+text.char_tfidf:t 5; ,0.0038803394678739605
+text.char_tfidf:st 5,0.0038803394678739605
+text.char_tfidf:st 5;,0.0038803394678739605
+text.char_tfidf: 5; ,0.0038803394678739605
+text.char_tfidf: 5;,0.0038803394678739605
+text.char_tfidf:t 5;,0.0038803394678739605
+text.char_tfidf:t 5,0.0038803394678739605
+text.char_tfidf:est 5,0.0038803394678739605
+text.char_tfidf: 19,0.0037749884781929904
+text.char_tfidf: 8; ,0.003770576458835386
+text.char_tfidf:est 8,0.003770576458835386
+text.char_tfidf:t 8,0.003770576458835386
+text.char_tfidf:8; c,0.003770576458835386
+text.char_tfidf:st 8;,0.003770576458835386
+text.char_tfidf: 8;,0.003770576458835386
+text.char_tfidf: 8; c,0.003770576458835386
+text.char_tfidf:t 8; ,0.003770576458835386
+text.char_tfidf:t 8;,0.003770576458835386
+text.char_tfidf:st 8,0.003770576458835386
+text.char_tfidf:8; co,0.003770576458835386
+text.char_tfidf:0 bri,0.003764136679264575
+text.char_tfidf:0 b,0.003764136679264575
+text.char_tfidf:0 br,0.003764136679264575
+text.char_tfidf:3; p,0.0036666136940730677
+text.char_tfidf: 14,0.0036657163733504936
+text.char_tfidf:est 6,0.0036068886915963413
+text.char_tfidf:t 6; ,0.0036068886915963413
+text.char_tfidf:t 6,0.0036068886915963413
+text.char_tfidf:st 6;,0.0036068886915963413
+text.char_tfidf:t 6;,0.0036068886915963413
+text.char_tfidf: 6;,0.0036068886915963413
+text.char_tfidf:st 6,0.0036068886915963413
+text.char_tfidf: 6; ,0.0036068886915963413
+text.char_tfidf:13 ,0.003591064285136756
+text.char_tfidf:e 13 ,0.003591064285136756
+text.char_tfidf:e 13,0.003591064285136756
+text.char_tfidf: 13 ,0.003591064285136756
+text.char_tfidf:te 13,0.003591064285136756
+text.char_tfidf: 11,0.003506603718501368
+text.char_tfidf: 7 ge,0.0034853603744824367
+text.char_tfidf:7 gen,0.0034853603744824367
+text.char_tfidf:e 7 g,0.0034853603744824367
+text.char_tfidf: 7 g,0.0034853603744824367
+text.char_tfidf:7 g,0.0034853603744824367
+text.char_tfidf:7 ge,0.0034853603744824367
+text.char_tfidf:4 g,0.0034619449066814064
+text.char_tfidf:4 gen,0.0034619449066814064
+text.char_tfidf:4 ge,0.0034619449066814064
+text.char_tfidf:6 br,0.0034456030590344854
+text.char_tfidf:6 bri,0.0034456030590344854
+text.char_tfidf:6 b,0.0034456030590344854
+text.char_tfidf:5; co,0.0034338406637396002
+text.char_tfidf:5; c,0.0034338406637396002
+text.char_tfidf:e 10,0.003385274245040825
+text.char_tfidf:10 ,0.003385274245040825
+text.char_tfidf: 10 ,0.003385274245040825
+text.char_tfidf:e 10 ,0.003385274245040825
+text.char_tfidf:te 10,0.003385274245040825
+text.char_tfidf:16 ,0.0033466445337601166
+text.char_tfidf:e 16,0.0033466445337601166
+text.char_tfidf: 16 ,0.0033466445337601166
+text.char_tfidf:te 16,0.0033466445337601166
+text.char_tfidf:e 16 ,0.0033466445337601166
+text.char_tfidf:0 ge,0.003306700402900767
+text.char_tfidf:0 g,0.003306700402900767
+text.char_tfidf:0 gen,0.003306700402900767
+text.char_tfidf:1; p,0.003305505081556373
+text.char_tfidf: 5; c,0.0032945991014086975
+text.char_tfidf:4; pe,0.0032589644250334386
+text.char_tfidf:1 ge,0.003157191020849624
+text.char_tfidf:1 g,0.003157191020849624
+text.char_tfidf:1 gen,0.003157191020849624
+text.char_tfidf:11 ge,0.003157191020849624
+text.char_tfidf: 11 g,0.003157191020849624
+text.char_tfidf:11 g,0.003157191020849624
+text.char_tfidf:est 2,0.0031560937624285842
+text.char_tfidf:t 2,0.0031560937624285842
+text.char_tfidf:st 2,0.0031560937624285842
+text.char_tfidf: 1 ,0.0031367881486989
+text.char_tfidf: 1 br,0.0031367881486989
+text.char_tfidf:e 1 b,0.0031367881486989
+text.char_tfidf:e 1 ,0.0031367881486989
+text.char_tfidf: 1 b,0.0031367881486989
+text.char_tfidf:te 1 ,0.0031367881486989
+text.char_tfidf:7; ,0.003134220811693795
+text.char_tfidf:2; ,0.0031083035350989116
+text.char_tfidf:1; ,0.003006854071079912
+text.char_tfidf: 15,0.0029796725038818625
+text.char_tfidf: 10,0.0029542931647112435
+text.char_tfidf:3; pe,0.0029472559607198663
+text.char_tfidf:2; p,0.002907978618600029
+text.char_tfidf:0 typ,0.002888780460661761
+text.char_tfidf:0 t,0.002888780460661761
+text.char_tfidf:0 ty,0.002888780460661761
+text.char_tfidf:5 g,0.0028737807690121767
+text.char_tfidf:5 ge,0.0028737807690121767
+text.char_tfidf:e 15,0.0028737807690121767
+text.char_tfidf: 15 g,0.0028737807690121767
+text.char_tfidf:5 gen,0.0028737807690121767
+text.char_tfidf:te 15,0.0028737807690121767
+text.char_tfidf:ay: c,0.0028737807690121767
+text.char_tfidf:y: c,0.0028737807690121767
+text.char_tfidf:e 15 ,0.0028737807690121767
+text.char_tfidf:y: co,0.0028737807690121767
+text.char_tfidf:15 ,0.0028737807690121767
+text.char_tfidf:15 ge,0.0028737807690121767
+text.char_tfidf:15 g,0.0028737807690121767
+text.char_tfidf: 15 ,0.0028737807690121767
+text.char_tfidf:7; p,0.0028529524679192816
+text.char_tfidf:9 typ,0.0028107645493071986
+text.char_tfidf:9 ty,0.0028107645493071986
+text.char_tfidf:9 t,0.0028107645493071986
+text.char_tfidf:1; pe,0.002799985397576598
+text.char_tfidf:8 ge,0.002791477409452131
+text.char_tfidf:8 g,0.002791477409452131
+text.char_tfidf:8 gen,0.002791477409452131
+text.char_tfidf:20 br,0.0027657673622615148
+text.char_tfidf:20 b,0.0027657673622615148
+text.char_tfidf: 20 b,0.0027657673622615148
+text.char_tfidf:9 bri,0.002759991268370541
+text.char_tfidf:9 br,0.002759991268370541
+text.char_tfidf:9 b,0.002759991268370541
+text.char_tfidf:6; p,0.002678737091268441
+text.char_tfidf:st 2;,0.0025858039591884698
+text.char_tfidf:t 2; ,0.0025858039591884698
+text.char_tfidf:t 2;,0.0025858039591884698
+text.char_tfidf: 2;,0.0025858039591884698
+text.char_tfidf: 2; ,0.0025858039591884698
+text.char_tfidf:13; ,0.002551322997447042
+text.char_tfidf:13;,0.002551322997447042
+text.char_tfidf:t 13,0.002551322997447042
+text.char_tfidf: 13; ,0.002551322997447042
+text.char_tfidf: 13;,0.002551322997447042
+text.char_tfidf:t 13;,0.002551322997447042
+text.char_tfidf:st 13,0.002551322997447042
+text.char_tfidf: 18; ,0.002534804755503092
+text.char_tfidf: 18;,0.002534804755503092
+text.char_tfidf:8; p,0.002534804755503092
+text.char_tfidf:st 18,0.002534804755503092
+text.char_tfidf:t 18;,0.002534804755503092
+text.char_tfidf:18;,0.002534804755503092
+text.char_tfidf:t 18,0.002534804755503092
+text.char_tfidf:18; ,0.002534804755503092
+text.char_tfidf:18; p,0.002534804755503092
+text.char_tfidf:20 g,0.0025241710020548753
+text.char_tfidf:20 ge,0.0025241710020548753
+text.char_tfidf: 20 g,0.0025241710020548753
+text.char_tfidf:0; ,0.002463432728620886
+text.char_tfidf: 6; c,0.0024569878702304
+text.char_tfidf: 4;,0.0024399149947178828
+text.char_tfidf: 4; p,0.0024399149947178828
+text.char_tfidf:t 4;,0.0024399149947178828
+text.char_tfidf:t 4,0.0024399149947178828
+text.char_tfidf: 4; ,0.0024399149947178828
+text.char_tfidf:st 4;,0.0024399149947178828
+text.char_tfidf:t 4; ,0.0024399149947178828
+text.char_tfidf:st 4,0.0024399149947178828
+text.char_tfidf:est 4,0.0024399149947178828
+text.char_tfidf:14; p,0.0024381260631939627
+text.char_tfidf: 17,0.0023620751857686625
+text.char_tfidf: 13,0.0023506841503797686
+text.char_tfidf:2; pe,0.0023457246701894543
+text.char_tfidf:5; p,0.0023311612502931933
+text.char_tfidf:st 14,0.0022968824139829847
+text.char_tfidf:t 14;,0.0022968824139829847
+text.char_tfidf:t 14,0.0022968824139829847
+text.char_tfidf:14; ,0.0022968824139829847
+text.char_tfidf: 14;,0.0022968824139829847
+text.char_tfidf:14;,0.0022968824139829847
+text.char_tfidf: 14; ,0.0022968824139829847
+text.char_tfidf:st 17,0.0022481870852241953
+text.char_tfidf:17;,0.0022481870852241953
+text.char_tfidf:17; ,0.0022481870852241953
+text.char_tfidf:t 17;,0.0022481870852241953
+text.char_tfidf:t 17,0.0022481870852241953
+text.char_tfidf: 17;,0.0022481870852241953
+text.char_tfidf: 17; ,0.0022481870852241953
+text.char_tfidf: 2; p,0.0022269192463078673
+text.char_tfidf:7; pr,0.002225570371154458
+text.char_tfidf:19 t,0.002212763810895035
+text.char_tfidf:19 ty,0.002212763810895035
+text.char_tfidf: 19 t,0.002212763810895035
+text.char_tfidf:2 b,0.002114296511633493
+text.char_tfidf:2 br,0.002114296511633493
+text.char_tfidf:2 bri,0.002114296511633493
+text.char_tfidf: 8 ge,0.0021100298435081833
+text.char_tfidf: 8 g,0.0021100298435081833
+text.char_tfidf:e 8 g,0.0021100298435081833
+text.char_tfidf: 6 b,0.0020930051653074906
+text.char_tfidf:e 6 b,0.0020930051653074906
+text.char_tfidf: 6 br,0.0020930051653074906
+text.char_tfidf:8; pe,0.0020923523523856823
+text.char_tfidf:13; p,0.0020585562424498684
+text.char_tfidf: 3; p,0.002016202166886884
+text.char_tfidf:0; p,0.002012685980692082
+text.char_tfidf:te 4,0.0019883961686733877
+text.char_tfidf:e 4 ,0.0019883961686733877
+text.char_tfidf:e 4,0.0019883961686733877
+text.char_tfidf: 4 ,0.0019883961686733877
+text.char_tfidf:ate 4,0.0019883961686733877
+text.char_tfidf:te 4 ,0.0019883961686733877
+text.char_tfidf: 14 g,0.0019718182128084663
+text.char_tfidf:14 ,0.0019718182128084663
+text.char_tfidf:14 g,0.0019718182128084663
+text.char_tfidf:14 ge,0.0019718182128084663
+text.char_tfidf:e 14,0.0019718182128084663
+text.char_tfidf:te 14,0.0019718182128084663
+text.char_tfidf: 14 ,0.0019718182128084663
+text.char_tfidf:e 14 ,0.0019718182128084663
+text.char_tfidf: 1; p,0.001951380579755981
+text.char_tfidf: 1;,0.0019372460661493238
+text.char_tfidf:st 1;,0.0019372460661493238
+text.char_tfidf: 1; ,0.0019372460661493238
+text.char_tfidf:t 1; ,0.0019372460661493238
+text.char_tfidf:t 1;,0.0019372460661493238
+text.char_tfidf: 10 t,0.0018975138469590168
+text.char_tfidf:10 ty,0.0018975138469590168
+text.char_tfidf:10 t,0.0018975138469590168
+text.char_tfidf:17; p,0.001887745190944105
+text.char_tfidf: 6; p,0.001881750079496188
+text.char_tfidf:t 10;,0.0018814823378216338
+text.char_tfidf:st 10,0.0018814823378216338
+text.char_tfidf:t 10,0.0018814823378216338
+text.char_tfidf:10;,0.0018814823378216338
+text.char_tfidf: 10;,0.0018814823378216338
+text.char_tfidf: 10; ,0.0018814823378216338
+text.char_tfidf:10; ,0.0018814823378216338
+text.char_tfidf:7 t,0.0018810338496345043
+text.char_tfidf:7 ty,0.0018810338496345043
+text.char_tfidf:7 typ,0.0018810338496345043
+text.char_tfidf:6 ge,0.0018453221920996523
+text.char_tfidf:6 gen,0.0018453221920996523
+text.char_tfidf:6 g,0.0018453221920996523
+text.char_tfidf:6; pe,0.0018280973243981783
+text.char_tfidf:e 4 g,0.0017653677898387856
+text.char_tfidf: 4 ge,0.0017653677898387856
+text.char_tfidf: 4 g,0.0017653677898387856
+text.char_tfidf:te 2 ,0.001745814867725114
+text.char_tfidf:e 2 ,0.001745814867725114
+text.char_tfidf: 2 ,0.001745814867725114
+text.char_tfidf:2 typ,0.0017380063051043422
+text.char_tfidf:2 t,0.0017380063051043422
+text.char_tfidf:2 ty,0.0017380063051043422
+text.char_tfidf:11; p,0.001732097446714407
+text.char_tfidf:7 bri,0.0017152507894996382
+text.char_tfidf:7 br,0.0017152507894996382
+text.char_tfidf:e 7 b,0.0017152507894996382
+text.char_tfidf:7 b,0.0017152507894996382
+text.char_tfidf: 7 br,0.0017152507894996382
+text.char_tfidf: 7 b,0.0017152507894996382
+text.char_tfidf:3 bri,0.0017070771846086623
+text.char_tfidf: 13 b,0.0017070771846086623
+text.char_tfidf:3 br,0.0017070771846086623
+text.char_tfidf:3 b,0.0017070771846086623
+text.char_tfidf:13 br,0.0017070771846086623
+text.char_tfidf:13 b,0.0017070771846086623
+text.char_tfidf:4; pr,0.0017040180043739657
+text.char_tfidf:16 b,0.0016273092474305931
+text.char_tfidf: 16 b,0.0016273092474305931
+text.char_tfidf:16 br,0.0016273092474305931
+text.char_tfidf:t 11,0.0016141958792532305
+text.char_tfidf: 11;,0.0016141958792532305
+text.char_tfidf:11;,0.0016141958792532305
+text.char_tfidf:t 11;,0.0016141958792532305
+text.char_tfidf:11; ,0.0016141958792532305
+text.char_tfidf:st 11,0.0016141958792532305
+text.char_tfidf: 11; ,0.0016141958792532305
+text.char_tfidf: 19 b,0.0015880463450617822
+text.char_tfidf:19 b,0.0015880463450617822
+text.char_tfidf:19 br,0.0015880463450617822
+text.char_tfidf:5; pe,0.0015143853394789198
+text.char_tfidf:t 15;,0.001495212600575715
+text.char_tfidf:t 15,0.001495212600575715
+text.char_tfidf:15; ,0.001495212600575715
+text.char_tfidf:15;,0.001495212600575715
+text.char_tfidf: 15;,0.001495212600575715
+text.char_tfidf:st 15,0.001495212600575715
+text.char_tfidf: 15; ,0.001495212600575715
+text.char_tfidf: 12 b,0.0014252137400298012
+text.char_tfidf:12 b,0.0014252137400298012
+text.char_tfidf:12 br,0.0014252137400298012
+text.char_tfidf:3 g,0.0014193275709996802
+text.char_tfidf:13 g,0.0014193275709996802
+text.char_tfidf:13 ge,0.0014193275709996802
+text.char_tfidf:3 ge,0.0014193275709996802
+text.char_tfidf: 13 g,0.0014193275709996802
+text.char_tfidf:3 gen,0.0014193275709996802
+text.char_tfidf:e 9 b,0.0013914321901121616
+text.char_tfidf: 9 b,0.0013914321901121616
+text.char_tfidf: 9 br,0.0013914321901121616
+text.char_tfidf:0; pe,0.0013452050549305494
+text.char_tfidf:10; p,0.0013452050549305494
+text.char_tfidf: 5; p,0.0013355271921604093
+text.char_tfidf: 11 b,0.0013259240291734978
+text.char_tfidf:11 br,0.0013259240291734978
+text.char_tfidf:11 b,0.0013259240291734978
+text.char_tfidf: 8 ty,0.0013161266944934126
+text.char_tfidf: 8 t,0.0013161266944934126
+text.char_tfidf:e 8 t,0.0013161266944934126
+text.char_tfidf:10 br,0.001298330498156017
+text.char_tfidf: 10 b,0.001298330498156017
+text.char_tfidf:10 b,0.001298330498156017
+text.char_tfidf:16 ty,0.001275212578843366
+text.char_tfidf: 16 t,0.001275212578843366
+text.char_tfidf:16 t,0.001275212578843366
+text.char_tfidf:t 7; ,0.0012749823603244168
+text.char_tfidf:st 7;,0.0012749823603244168
+text.char_tfidf:est 7,0.0012749823603244168
+text.char_tfidf:st 7,0.0012749823603244168
+text.char_tfidf:t 7;,0.0012749823603244168
+text.char_tfidf:t 7,0.0012749823603244168
+text.char_tfidf: 7; p,0.0012749823603244168
+text.char_tfidf: 7;,0.0012749823603244168
+text.char_tfidf: 7; ,0.0012749823603244168
+text.char_tfidf:15; p,0.0012554949360044688
+text.char_tfidf: 13 t,0.0012358218436152439
+text.char_tfidf:3 ty,0.0012358218436152439
+text.char_tfidf:3 typ,0.0012358218436152439
+text.char_tfidf:13 t,0.0012358218436152439
+text.char_tfidf:13 ty,0.0012358218436152439
+text.char_tfidf:3 t,0.0012358218436152439
+text.char_tfidf: 20 t,0.0012209384084394938
+text.char_tfidf:20 ty,0.0012209384084394938
+text.char_tfidf:20 t,0.0012209384084394938
+text.char_tfidf:3; pr,0.0011853798116568462
+text.char_tfidf:6; pr,0.0011730562363392715
+text.char_tfidf:19 g,0.0011389922681292047
+text.char_tfidf:19 ge,0.0011389922681292047
+text.char_tfidf: 19 g,0.0011389922681292047
+text.char_tfidf:5; pr,0.0011068622879840452
+text.char_tfidf:16; p,0.0010951674252554983
+text.char_tfidf:17 ty,0.0010501902622239276
+text.char_tfidf: 17 t,0.0010501902622239276
+text.char_tfidf: 17 ,0.0010501902622239276
+text.char_tfidf:te 17,0.0010501902622239276
+text.char_tfidf:e 17 ,0.0010501902622239276
+text.char_tfidf:e 17,0.0010501902622239276
+text.char_tfidf:17 ,0.0010501902622239276
+text.char_tfidf:17 t,0.0010501902622239276
+text.char_tfidf:16 g,0.0010481163962702067
+text.char_tfidf:16 ge,0.0010481163962702067
+text.char_tfidf: 16 g,0.0010481163962702067
+text.char_tfidf: 10 g,0.0010464783056813411
+text.char_tfidf:10 g,0.0010464783056813411
+text.char_tfidf:10 ge,0.0010464783056813411
+text.char_tfidf:e 2 t,0.0010303788460229804
+text.char_tfidf: 2 ty,0.0010303788460229804
+text.char_tfidf: 2 t,0.0010303788460229804
+text.char_tfidf: 7 t,0.0009803947305622306
+text.char_tfidf: 7 ty,0.0009803947305622306
+text.char_tfidf:e 7 t,0.0009803947305622306
+text.char_tfidf: 6 g,0.0009439176922502597
+text.char_tfidf:e 6 g,0.0009439176922502597
+text.char_tfidf: 6 ge,0.0009439176922502597
+text.char_tfidf:7; pe,0.0009352479643301811
+text.char_tfidf:12; p,0.0009341206158668169
+text.char_tfidf:18 ge,0.0009033833050305678
+text.char_tfidf:18 g,0.0009033833050305678
+text.char_tfidf: 18 g,0.0009033833050305678
+text.char_tfidf: 5 ,0.0008788159050483295
+text.char_tfidf:e 5 ,0.0008788159050483295
+text.char_tfidf:te 5 ,0.0008788159050483295
+text.char_tfidf:te 5,0.0008788159050483295
+text.char_tfidf:ate 5,0.0008788159050483295
+text.char_tfidf:5 b,0.0008788159050483295
+text.char_tfidf:5 br,0.0008788159050483295
+text.char_tfidf:5 bri,0.0008788159050483295
+text.char_tfidf: 5 br,0.0008788159050483295
+text.char_tfidf:e 5,0.0008788159050483295
+text.char_tfidf:e 5 b,0.0008788159050483295
+text.char_tfidf: 5 b,0.0008788159050483295
+text.char_tfidf:t 12,0.000866244121622077
+text.char_tfidf:12; ,0.000866244121622077
+text.char_tfidf:12;,0.000866244121622077
+text.char_tfidf: 12;,0.000866244121622077
+text.char_tfidf: 12; ,0.000866244121622077
+text.char_tfidf:st 12,0.000866244121622077
+text.char_tfidf:t 12;,0.000866244121622077
+text.char_tfidf: 2 br,0.0008649533032143268
+text.char_tfidf:e 2 b,0.0008649533032143268
+text.char_tfidf: 2 b,0.0008649533032143268
+text.char_tfidf:20; ,0.0008604651753592239
+text.char_tfidf:t 20,0.0008604651753592239
+text.char_tfidf:t 20;,0.0008604651753592239
+text.char_tfidf:st 20,0.0008604651753592239
+text.char_tfidf:0; pr,0.0008604651753592239
+text.char_tfidf: 20; ,0.0008604651753592239
+text.char_tfidf: 20;,0.0008604651753592239
+text.char_tfidf:20;,0.0008604651753592239
+text.char_tfidf:20; p,0.0008604651753592239
+text.char_tfidf:12 t,0.0008458072317545878
+text.char_tfidf:12 ty,0.0008458072317545878
+text.char_tfidf: 12 t,0.0008458072317545878
+text.char_tfidf:2; pr,0.0008384620242529233
+text.char_tfidf: 9 t,0.0008219746705857592
+text.char_tfidf:e 9 t,0.0008219746705857592
+text.char_tfidf: 9 ty,0.0008219746705857592
+text.char_tfidf:1; pr,0.0008113722388065197
+text.char_tfidf:18 br,0.0007750277914660691
+text.char_tfidf:18 b,0.0007750277914660691
+text.char_tfidf: 18 b,0.0007750277914660691
+text.char_tfidf:13; c,0.0007702483516595554
+text.char_tfidf:0; c,0.0007119686574461894
+text.char_tfidf:0; co,0.0007119686574461894
+text.char_tfidf:10; c,0.0007119686574461894
+text.char_tfidf:8; pr,0.0006794235451279843
+text.char_tfidf:1 t,0.000670066644794575
+text.char_tfidf:1 typ,0.000670066644794575
+text.char_tfidf:1 ty,0.000670066644794575
+text.char_tfidf: 11 t,0.000670066644794575
+text.char_tfidf:11 ty,0.000670066644794575
+text.char_tfidf:11 t,0.000670066644794575
+text.char_tfidf: 4 t,0.0006577944836957902
+text.char_tfidf:4 typ,0.0006577944836957902
+text.char_tfidf: 4 ty,0.0006577944836957902
+text.char_tfidf:4 ty,0.0006577944836957902
+text.char_tfidf:e 4 t,0.0006577944836957902
+text.char_tfidf:4 t,0.0006577944836957902
+text.char_tfidf:7; c,0.000620774726894009
+text.char_tfidf:17; c,0.000620774726894009
+text.char_tfidf:7; co,0.000620774726894009
+text.char_tfidf: 2; c,0.00059614678699238
+text.char_tfidf:2; co,0.0005691881548978256
+text.char_tfidf:2; c,0.0005691881548978256
+text.char_tfidf: 9;,0.0005317192956475932
+text.char_tfidf: 9; p,0.0005317192956475932
+text.char_tfidf:t 9,0.0005317192956475932
+text.char_tfidf: 9; ,0.0005317192956475932
+text.char_tfidf:t 9;,0.0005317192956475932
+text.char_tfidf:9; p,0.0005317192956475932
+text.char_tfidf:9; pr,0.0005317192956475932
+text.char_tfidf:t 9; ,0.0005317192956475932
+text.char_tfidf:est 9,0.0005317192956475932
+text.char_tfidf:st 9;,0.0005317192956475932
+text.char_tfidf:st 9,0.0005317192956475932
+text.char_tfidf:9; ,0.0005240181250510421
+text.char_tfidf:15; c,0.00041224823723081403
+text.char_tfidf:1; c,0.0003268075617932058
+text.char_tfidf:1; co,0.0003268075617932058
+text.char_tfidf:11; c,0.000191967896379162
+text.char_tfidf: 1; c,0.0001608224218999387
+text.char_tfidf:st 19,7.005631388719276e-05
+text.char_tfidf:t 19;,7.005631388719276e-05
+text.char_tfidf:t 19,7.005631388719276e-05
+text.char_tfidf: 19; ,7.005631388719276e-05
+text.char_tfidf:19; ,7.005631388719276e-05
+text.char_tfidf:19;,7.005631388719276e-05
+text.char_tfidf:9; c,7.005631388719276e-05
+text.char_tfidf:19; c,7.005631388719276e-05
+text.char_tfidf:9; co,7.005631388719276e-05
+text.char_tfidf: 19;,7.005631388719276e-05
+text.char_tfidf:14; c,2.3372854132406207e-05
+text.char_tfidf:4; co,2.3372854132406207e-05
+text.char_tfidf:4; c,2.3372854132406207e-05
+text.char_tfidf:12; c,2.0139899889364575e-05
+metadata.language=en,0.0
