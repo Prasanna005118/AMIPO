@@ -74,20 +74,111 @@ def leakage(macro, y):
     prior = float(f1_score(y, np.full(len(y), majority), average="macro", zero_division=0))
     return prior, float((macro-prior)/(1-prior)) if prior < 1 else float("nan")
 
-def paired_bootstrap(by, bp, py, pp, nboot, rng):
-    if len(by) != len(py) or not np.array_equal(by, py):
-        return {"status":"unmatched_test_labels_or_order"}
-    groups = [np.flatnonzero(by == c) for c in np.unique(by)]
-    vals=[]
+def paired_two_way_cluster_bootstrap(
+    by, bp, py, pp,
+    github_ids, mastodon_ids,
+    nboot, rng,
+):
+    """
+    Paired two-way pigeonhole bootstrap.
+
+    Independently resamples GitHub and Mastodon account clusters.
+    Each pair receives the product of its two endpoint multiplicities.
+    The same pair weights are applied to baseline and protected predictions.
+    """
+
+    arrays = [by, bp, py, pp, github_ids, mastodon_ids]
+
+    if len({len(x) for x in arrays}) != 1:
+        return {"status": "length_mismatch"}
+
+    if not np.array_equal(by, py):
+        return {"status": "unmatched_test_labels"}
+
+    if pd.isna(github_ids).any() or pd.isna(mastodon_ids).any():
+        return {"status": "missing_account_ids"}
+
+    if len(np.unique(github_ids)) < 2 or len(np.unique(mastodon_ids)) < 2:
+        return {"status": "insufficient_account_clusters"}
+
+    g_codes, g_values = pd.factorize(github_ids, sort=True)
+    m_codes, m_values = pd.factorize(mastodon_ids, sort=True)
+
+    n_g = len(g_values)
+    n_m = len(m_values)
+
+    vals = []
+    skipped = 0
+
     for _ in range(nboot):
-        ix=np.concatenate([rng.choice(g,size=len(g),replace=True) for g in groups])
-        b=f1_score(by[ix],bp[ix],average="macro",zero_division=0)
-        p=f1_score(py[ix],pp[ix],average="macro",zero_division=0)
-        maj=int(np.argmax(np.bincount(by[ix],minlength=2)))
-        prior=f1_score(by[ix],np.full(len(ix),maj),average="macro",zero_division=0)
-        if prior < 1: vals.append((p-prior)/(1-prior)-(b-prior)/(1-prior))
-    return {"status":"ok","delta_leakage_ci95":[float(np.quantile(vals,.025)),float(np.quantile(vals,.975))],
-            "bootstrap_replicates":len(vals)} if vals else {"status":"no_valid_replicates"}
+        g_draw = rng.integers(0, n_g, size=n_g)
+        m_draw = rng.integers(0, n_m, size=n_m)
+
+        g_mult = np.bincount(g_draw, minlength=n_g)
+        m_mult = np.bincount(m_draw, minlength=n_m)
+
+        weights = g_mult[g_codes] * m_mult[m_codes]
+
+        active = weights > 0
+
+        if not active.any() or len(np.unique(by[active])) < 2:
+            skipped += 1
+            continue
+
+        sample_weights = weights[active]
+
+        b = f1_score(
+            by[active], bp[active],
+            average="macro",
+            zero_division=0,
+            sample_weight=sample_weights,
+        )
+
+        p = f1_score(
+            py[active], pp[active],
+            average="macro",
+            zero_division=0,
+            sample_weight=sample_weights,
+        )
+
+        class_weights = np.bincount(
+            by[active],
+            weights=sample_weights,
+            minlength=2,
+        )
+
+        majority = int(np.argmax(class_weights))
+
+        prior = f1_score(
+            by[active],
+            np.full(active.sum(), majority),
+            average="macro",
+            zero_division=0,
+            sample_weight=sample_weights,
+        )
+
+        if prior < 1:
+            baseline_leakage = (b - prior) / (1 - prior)
+            protected_leakage = (p - prior) / (1 - prior)
+            vals.append(protected_leakage - baseline_leakage)
+        else:
+            skipped += 1
+
+    if not vals:
+        return {"status": "no_valid_replicates"}
+
+    return {
+        "status": "ok",
+        "bootstrap_type": "two_way_pigeonhole_account_cluster",
+        "github_clusters": int(n_g),
+        "mastodon_clusters": int(n_m),
+        "delta_leakage_ci95": [
+            float(np.quantile(vals, 0.025)),
+            float(np.quantile(vals, 0.975)),
+        ],
+        "bootstrap_replicates": len(vals),
+        "skipped_replicates": skipped,
+    }
 
 def main():
     ap=argparse.ArgumentParser()
@@ -98,6 +189,30 @@ def main():
     out=project/"results/evaluation/phase8/metadata_fa_ldp_adaptive"
     out.mkdir(parents=True,exist_ok=True)
     rng=np.random.default_rng(20261226)
+    manifest_path = (
+        project.parent
+        / "RealWorldData/account_metadata/evidence/"
+        / "metadata_pair_dataset_v2_manifest.csv"
+    )
+
+    manifest = pd.read_csv(manifest_path)
+
+    required_manifest_columns = {
+        "pair_id",
+        "github_user_id",
+        "mastodon_account_id",
+        "split",
+        "label",
+    }
+
+    if not required_manifest_columns.issubset(manifest.columns):
+        raise ValueError("Metadata evidence manifest is missing required columns.")
+
+    if manifest["pair_id"].duplicated().any():
+        raise ValueError("Duplicate pair IDs in metadata evidence manifest.")
+
+    manifest["pair_id"] = manifest["pair_id"].astype(str)
+    manifest = manifest.set_index("pair_id")
     cache={}
     rows=[]
     for seed in SEEDS:
@@ -126,6 +241,29 @@ def main():
                     raise ValueError(f"Identity/split/label alignment failed for {data_path}")
             val=df[df.split=="validation"].reset_index(drop=True)
             test=df[df.split=="test"].reset_index(drop=True)
+            test_pair_ids = test["pair_id"].astype(str).to_numpy()
+
+            cluster_rows = manifest.reindex(test_pair_ids)
+
+            if cluster_rows[
+                ["github_user_id", "mastodon_account_id", "split", "label"]
+            ].isna().any().any():
+                raise ValueError(
+                    f"Missing identity evidence for test pairs in {data_path}"
+                )
+
+            if not (cluster_rows["split"].astype(str) == "test").all():
+                raise ValueError("Manifest/test split mismatch.")
+
+            if not np.array_equal(
+                cluster_rows["label"].astype(int).to_numpy(),
+                test["label"].astype(int).to_numpy(),
+            ):
+                raise ValueError("Manifest/test label mismatch.")
+
+            github_ids = cluster_rows["github_user_id"].astype(str).to_numpy()
+            mastodon_ids = cluster_rows["mastodon_account_id"].astype(str).to_numpy()
+
             for name in MODELS:
                 mp,_=paths(project,seed,arm,name)
                 model=load_model(mp,name)
@@ -134,7 +272,14 @@ def main():
             selected=max(MODELS,key=lambda n:model_scores[n][0]["macro_f1"])
             v,t=model_scores[selected]
             prior,leak=leakage(t["macro_f1"],t["y"])
-            cache[(seed,arm)]=(t["y"],t["pred"],leak)
+            cache[(seed,arm)] = (
+                t["y"],
+                t["pred"],
+                leak,
+                test_pair_ids,
+                github_ids,
+                mastodon_ids,
+            )
             rows.append({"seed":seed,"arm":arm,
                 "epsilon":None if arm=="original_baseline" else arm.rsplit("_",1)[1],
                 "selected_attacker":selected,"validation_macro_f1":v["macro_f1"],
@@ -148,11 +293,31 @@ def main():
     detail.to_csv(out/"metadata_adaptive_per_seed.csv",index=False)
     paired=[]
     for seed in SEEDS:
-        by,bp,bl=cache[(seed,"original_baseline")]
+        by, bp, bl, base_pairs, github_ids, mastodon_ids = cache[
+            (seed, "original_baseline")
+        ]
+
         for eps in EPS:
-            arm=f"fa_ldp_eps_{eps}"
-            py,pp,pl=cache[(seed,arm)]
-            boot=paired_bootstrap(by,bp,py,pp,args.bootstrap,rng)
+            arm = f"fa_ldp_eps_{eps}"
+
+            py, pp, pl, protected_pairs, protected_github, protected_mastodon = (
+                cache[(seed, arm)]
+            )
+
+            if not np.array_equal(base_pairs, protected_pairs):
+                raise ValueError(f"Pair ID mismatch for {seed}, {eps}")
+
+            if not np.array_equal(github_ids, protected_github):
+                raise ValueError(f"GitHub identity mismatch for {seed}, {eps}")
+
+            if not np.array_equal(mastodon_ids, protected_mastodon):
+                raise ValueError(f"Mastodon identity mismatch for {seed}, {eps}")
+
+            boot = paired_two_way_cluster_bootstrap(
+                by, bp, py, pp,
+                github_ids, mastodon_ids,
+                args.bootstrap, rng,
+            )
             paired.append({"seed":seed,"epsilon":eps,"baseline_leakage":bl,
                 "protected_leakage":pl,"delta_protected_minus_baseline":pl-bl,
                 "paired_bootstrap":json.dumps(boot)})

@@ -1,0 +1,133 @@
+{
+  "protocol": {
+    "id": "AMIPO-ACEP",
+    "version": "0.1",
+    "mode": "read_only",
+    "prohibit_training_or_protector_reruns": true,
+    "require_identity_disjoint_claim_verification": true
+  },
+  "experiment_count": 6,
+  "experiments": [
+    {
+      "experiment": "temporal_matp_v3_gru",
+      "track": "A1_temporal_pair_verification",
+      "script": "scripts/evaluate_temporal_matp_v3_gru.py",
+      "script_exists": true,
+      "seeds": 5,
+      "identity_disjointness": "verified",
+      "utility_status": "not_evaluated",
+      "protocols": [
+        "original_baseline",
+        "adaptive"
+      ]
+    },
+    {
+      "experiment": "metadata_fa_ldp",
+      "track": "C_metadata_classification",
+      "script": "scripts/evaluate_metadata_fa_ldp.py",
+      "script_exists": true,
+      "seeds": 5,
+      "identity_disjointness": "verified",
+      "utility_status": "not_evaluated",
+      "protocols": [
+        "original_baseline",
+        "protected_adaptive"
+      ]
+    },
+    {
+      "experiment": "behavioural_phase8",
+      "track": "A2_behavioural_pair_classification",
+      "script": "scripts/run_phase8_attackers.py",
+      "script_exists": true,
+      "seeds": 1,
+      "identity_disjointness": "unverified",
+      "utility_status": "not_evaluated",
+      "protocols": [
+        "original_baseline",
+        "protected_adaptive"
+      ]
+    },
+    {
+      "experiment": "multimodal_phase8",
+      "track": "D_multimodal_classification",
+      "script": "scripts/run_phase8_attackers.py",
+      "script_exists": true,
+      "seeds": 1,
+      "identity_disjointness": "unverified",
+      "utility_status": "not_evaluated",
+      "protocols": [
+        "original_baseline",
+        "protected_adaptive"
+      ]
+    },
+    {
+      "experiment": "linksocial_ic",
+      "track": "B_linksocial_ic_pair_and_ranking",
+      "script": "scripts/run_phase8_attackers.py",
+      "script_exists": true,
+      "seeds": 1,
+      "identity_disjointness": "unverified",
+      "utility_status": "not_evaluated",
+      "protocols": [
+        "original_baseline",
+        "protected_adaptive"
+      ]
+    },
+    {
+      "experiment": "stylometric_linksocial_bio_v2",
+      "track": "A3_stylometric_bio_pair_classification",
+      "script": "scripts/evaluate_stylometric_linkability_v2.py",
+      "script_exists": true,
+      "seeds": 1,
+      "identity_disjointness": "unverified",
+      "utility_status": "not_evaluated",
+      "protocols": [
+        "original_baseline",
+        "frozen",
+        "adaptive"
+      ]
+    }
+  ],
+  "issues": [
+    {
+      "experiment": "behavioural_phase8",
+      "severity": "warning",
+      "issue": "Identity-disjointness is not verified."
+    },
+    {
+      "experiment": "behavioural_phase8",
+      "severity": "warning",
+      "issue": "Single-seed evidence; treat as exploratory."
+    },
+    {
+      "experiment": "multimodal_phase8",
+      "severity": "warning",
+      "issue": "Identity-disjointness is not verified."
+    },
+    {
+      "experiment": "multimodal_phase8",
+      "severity": "warning",
+      "issue": "Single-seed evidence; treat as exploratory."
+    },
+    {
+      "experiment": "linksocial_ic",
+      "severity": "warning",
+      "issue": "Identity-disjointness is not verified."
+    },
+    {
+      "experiment": "linksocial_ic",
+      "severity": "warning",
+      "issue": "Single-seed evidence; treat as exploratory."
+    },
+    {
+      "experiment": "stylometric_linksocial_bio_v2",
+      "severity": "warning",
+      "issue": "Identity-disjointness is not verified."
+    },
+    {
+      "experiment": "stylometric_linksocial_bio_v2",
+      "severity": "warning",
+      "issue": "Single-seed evidence; treat as exploratory."
+    }
+  ]
+}
