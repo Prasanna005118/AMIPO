@@ -1,0 +1,502 @@
+==============================================================================
+AMIPO COMPLETE ATTACKER RUN
+Run ID: 20261226_224119
+Full run: True
+Jobs: 10
+Run records: /home/primary-user/Desktop/AMIPO/Version-2a/results/evaluation/attacker_runs/20261226_224119
+==============================================================================
+
+==============================================================================
+[1/10] RUNNING: STYLOMETRIC_LINKSOCIAL
+==============================================================================
+{
+  "dataset": "LINKSOCIAL",
+  "task": "biography-only cross-platform same-identity verification",
+  "text_field": "bio",
+  "excluded_fields": [
+    "username",
+    "full_name",
+    "external_url",
+    "location",
+    "picture_url",
+    "bigrams",
+    "all precomputed 38 cross-platform features"
+  ],
+  "protocols": {
+    "baseline": {
+      "train": "original train bios",
+      "metrics": {
+        "validation": {
+          "n": 10431,
+          "threshold": -0.087452293528549,
+          "accuracy": 0.7153676541079474,
+          "balanced_accuracy": 0.7041990221455278,
+          "precision": 0.5611164581328201,
+          "recall": 0.6706931262582686,
+          "f1": 0.6110310493908031,
+          "confusion_matrix_tn_fp_fn_tp": [
+            5130,
+            1824,
+            1145,
+            2332
+          ],
+          "roc_auc": 0.7911988341315861,
+          "pr_auc_average_precision": 0.7286080015827919
+        },
+        "test": {
+          "n": 10440,
+          "threshold": -0.087452293528549,
+          "accuracy": 0.7306513409961686,
+          "balanced_accuracy": 0.7173850574712644,
+          "precision": 0.5825098814229249,
+          "recall": 0.6775862068965517,
+          "f1": 0.626461211477152,
+          "confusion_matrix_tn_fp_fn_tp": [
+            5270,
+            1690,
+            1122,
+            2358
+          ],
+          "roc_auc": 0.8006658326727442,
+          "pr_auc_average_precision": 0.7402355965573665
+        },
+        "threshold_selected_on": "validation"
+      }
+    },
+    "frozen": {
+      "model": "original-trained attacker",
+      "threshold": "original validation",
+      "metrics": {
+        "validation": {
+          "n": 10431,
+          "threshold": -0.087452293528549,
+          "accuracy": 0.7155593902789761,
+          "balanced_accuracy": 0.7045585274662065,
+          "precision": 0.5612980769230769,
+          "recall": 0.6715559390278976,
+          "f1": 0.6114966609925363,
+          "confusion_matrix_tn_fp_fn_tp": [
+            5129,
+            1825,
+            1142,
+            2335
+          ],
+          "roc_auc": 0.7909449780880629,
+          "pr_auc_average_precision": 0.728592873289331
+        },
+        "test": {
+          "n": 10440,
+          "threshold": -0.087452293528549,
+          "accuracy": 0.7303639846743295,
+          "balanced_accuracy": 0.717169540229885,
+          "precision": 0.5820784991360158,
+          "recall": 0.6775862068965517,
+          "f1": 0.6262116584782897,
+          "confusion_matrix_tn_fp_fn_tp": [
+            5267,
+            1693,
+            1122,
+            2358
+          ],
+          "roc_auc": 0.8005900713436385,
+          "pr_auc_average_precision": 0.740099941499784
+        }
+      }
+    },
+    "adaptive": {
+      "train": "protected train bios",
+      "metrics": {
+        "validation": {
+          "n": 10431,
+          "threshold": -0.0883537380282767,
+          "accuracy": 0.7146007094238328,
+          "balanced_accuracy": 0.7036957146965775,
+          "precision": 0.5600096015362458,
+          "recall": 0.6709807305148117,
+          "f1": 0.6104932618081905,
+          "confusion_matrix_tn_fp_fn_tp": [
+            5121,
+            1833,
+            1144,
+            2333
+          ],
+          "roc_auc": 0.7909001872612241,
+          "pr_auc_average_precision": 0.728553591274028
+        },
+        "test": {
+          "n": 10440,
+          "threshold": -0.0883537380282767,
+          "accuracy": 0.7300766283524904,
+          "balanced_accuracy": 0.7175287356321839,
+          "precision": 0.5813267813267813,
+          "recall": 0.6798850574712644,
+          "f1": 0.6267549668874172,
+          "confusion_matrix_tn_fp_fn_tp": [
+            5256,
+            1704,
+            1114,
+            2366
+          ],
+          "roc_auc": 0.8006813978068437,
+          "pr_auc_average_precision": 0.7400832688716394
+        },
+        "threshold_selected_on": "validation"
+      }
+    }
+  },
+  "alignment": {
+    "pair_count": 69561,
+    "pairs_by_split": {
+      "train": 48690,
+      "test": 10440,
+      "validation": 10431
+    },
+    "labels": {
+      "0": 46374,
+      "1": 23187
+    },
+    "exact_pair_manifest_verified": true,
+    "profile_population_and_order_verified": true
+  },
+  "attacker": {
+    "model": "StandardScaler + LinearSVC",
+    "features": "character/word TF-IDF cosine plus paired stylometric surface statistics",
+    "seed": 42,
+    "C": 1.0
+  }
+}
+
+COMPLETED: stylometric_linksocial (77.2s) | artifacts changed: 10
+
+==============================================================================
+[2/10] RUNNING: METADATA
+==============================================================================
+metadata_catboost  validation accuracy=0.9500 | precision=0.8889 | recall=0.8000 | f1=0.8421 | roc_auc=0.9880
+metadata_catboost  test       accuracy=0.9074 | precision=0.7500 | recall=0.6667 | f1=0.7059 | roc_auc=0.9605
+metadata_logistic  validation accuracy=0.9500 | precision=0.8182 | recall=0.9000 | f1=0.8571 | roc_auc=0.9760
+metadata_logistic  test       accuracy=0.9074 | precision=0.6667 | recall=0.8889 | f1=0.7619 | roc_auc=0.9531
+metadata_random_forest validation accuracy=0.9667 | precision=0.9000 | recall=0.9000 | f1=0.9000 | roc_auc=0.9900
+metadata_random_forest test       accuracy=0.9074 | precision=0.7500 | recall=0.6667 | f1=0.7059 | roc_auc=0.9630
+
+COMPLETED: metadata (0.9s) | artifacts changed: 15
+
+==============================================================================
+[3/10] RUNNING: TEMPORAL_GRU
+==============================================================================
+Temporal GRU epoch 1/12: val_loss=0.5102
+Temporal GRU epoch 2/12: val_loss=0.4847
+Temporal GRU epoch 3/12: val_loss=0.4662
+Temporal GRU epoch 4/12: val_loss=0.4519
+Temporal GRU epoch 5/12: val_loss=0.4418
+Temporal GRU epoch 6/12: val_loss=0.4538
+Temporal GRU epoch 7/12: val_loss=0.4271
+Temporal GRU epoch 8/12: val_loss=0.4191
+Temporal GRU epoch 9/12: val_loss=0.4046
+Temporal GRU epoch 10/12: val_loss=0.4021
+Temporal GRU epoch 11/12: val_loss=0.3930
+Temporal GRU epoch 12/12: val_loss=0.3905
+temporal_gru       validation accuracy=0.8325 | precision=0.8085 | recall=0.8713 | f1=0.8387 | roc_auc=0.9084
+temporal_gru       test       accuracy=0.8421 | precision=0.8186 | recall=0.8791 | f1=0.8477 | roc_auc=0.9132
+
+COMPLETED: temporal_gru (96.0s) | artifacts changed: 5
+
+==============================================================================
+[4/10] RUNNING: BEHAVIOURAL_XSITETRAJ_HMM
+==============================================================================
+HMM initialization 1/5: log_likelihood=-1274429.90, converged=True
+HMM initialization 2/5: log_likelihood=-1295182.01, converged=True
+HMM initialization 3/5: log_likelihood=-1310471.90, converged=True
+HMM initialization 4/5: log_likelihood=-1331443.68, converged=True
+HMM initialization 5/5: log_likelihood=-1290949.01, converged=True
+Selected HMM log-likelihood: -1274429.90
+Enriched signature dimensions: 188
+train: 5995 positive, 5995 negative pairs
+validation: 1352 positive, 1352 negative pairs
+test: 1232 positive, 1232 negative pairs
+behavioural_hmm_enriched validation accuracy=0.5680 | precision=0.5693 | recall=0.5592 | f1=0.5642 | roc_auc=0.6007
+behavioural_hmm_enriched test       accuracy=0.5743 | precision=0.5757 | recall=0.5649 | f1=0.5703 | roc_auc=0.5909
+
+COMPLETED: behavioural_xsitetraj_hmm (137.2s) | artifacts changed: 5
+
+==============================================================================
+[5/10] RUNNING: BEHAVIOURAL_CELINK_HMM
+==============================================================================
+
+========================================================================
+CELINK BEHAVIOURAL: flickr_yelp
+========================================================================
+Pairs: fit=940, validation=236, test=294
+Timeline accounts: first=2987, second=6404
+  HMM init 1/3: log_likelihood=-249789.67, converged=True
+  HMM init 2/3: log_likelihood=-253302.08, converged=True
+  HMM init 3/3: log_likelihood=-272933.03, converged=True
+  Selected HMM training log-likelihood: -249789.67
+Account signatures: 1469; missing/empty timelines: 0
+validation threshold=0.0000 | accuracy=0.5042 | balanced_accuracy=0.5042 | precision=0.5021 | recall=1.0000 | f1=0.6686 | roc_auc=0.3745 | pr_auc_average_precision=0.4459
+test       threshold=0.0000 | accuracy=0.5000 | balanced_accuracy=0.5000 | precision=0.5000 | recall=1.0000 | f1=0.6667 | roc_auc=0.4422 | pr_auc_average_precision=0.4620
+Saved model: /home/primary-user/Desktop/AMIPO/Version-2a/results/models/celink/celink_behavioural_flickr_yelp.joblib
+Saved metrics and predictions under: /home/primary-user/Desktop/AMIPO/Version-2a/results/attackers/celink
+
+========================================================================
+CELINK BEHAVIOURAL: foursquare_twitter
+========================================================================
+Pairs: fit=1945, validation=487, test=610
+Timeline accounts: first=1521, second=1521
+  HMM init 1/3: log_likelihood=-2319779.28, converged=True
+  HMM init 2/3: log_likelihood=-2350617.03, converged=True
+  HMM init 3/3: log_likelihood=-2298436.20, converged=True
+  Selected HMM training log-likelihood: -2298436.20
+Account signatures: 3042; missing/empty timelines: 0
+validation threshold=0.0004 | accuracy=0.5010 | balanced_accuracy=0.5020 | precision=0.5000 | recall=1.0000 | f1=0.6667 | roc_auc=0.5328 | pr_auc_average_precision=0.5178
+test       threshold=0.0004 | accuracy=0.5000 | balanced_accuracy=0.5000 | precision=0.5000 | recall=0.9967 | f1=0.6659 | roc_auc=0.6080 | pr_auc_average_precision=0.5823
+Saved model: /home/primary-user/Desktop/AMIPO/Version-2a/results/models/celink/celink_behavioural_foursquare_twitter.joblib
+Saved metrics and predictions under: /home/primary-user/Desktop/AMIPO/Version-2a/results/attackers/celink
+
+COMPLETED: behavioural_celink_hmm (130.9s) | artifacts changed: 12
+
+==============================================================================
+[6/10] RUNNING: BEHAVIOURAL_CELINK_TEMPORAL_FINGERPRINTS
+==============================================================================
+
+==============================================================================
+CELINK TEMPORAL EXPERIMENTS: flickr_yelp
+==============================================================================
+Test pairs: 294 | first accounts: 2987 | second accounts: 6404
+
+----------------------------------------------------------------------
+COHORT: min_2_events (minimum 2 events)
+----------------------------------------------------------------------
+
+  EXPERIMENT A: LABELLED-PAIR MATCHING
+
+FAILED: behavioural_celink_temporal_fingerprints
+Traceback (most recent call last):
+  File "/home/primary-user/Desktop/AMIPO/Version-2a/scripts/run_attackers.py", line 398, in main
+    job()
+    ~~~^^
+  File "/home/primary-user/Desktop/AMIPO/Version-2a/attackers/behavioural/celink_temporal_experiments.py", line 913, in main
+    all_results.extend(run_variant(name))
+                       ~~~~~~~~~~~^^^^^^
+  File "/home/primary-user/Desktop/AMIPO/Version-2a/attackers/behavioural/celink_temporal_experiments.py", line 878, in run_variant
+    experiment_a(data, cohort_name, min_events)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/primary-user/Desktop/AMIPO/Version-2a/attackers/behavioural/celink_temporal_experiments.py", line 446, in experiment_a
+    account_id: temporal_profile(account)
+                ~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "/home/primary-user/Desktop/AMIPO/Version-2a/attackers/behavioural/celink_temporal_experiments.py", line 282, in temporal_profile
+    hours = hours.astype(np.float64)
+            ^^^^^
+UnboundLocalError: cannot access local variable 'hours' where it is not associated with a value
+
+
+FAILED: behavioural_celink_temporal_fingerprints (0.6s) | artifacts changed: 1
+
+==============================================================================
+[7/10] RUNNING: CROSS_PLATFORM_XSITETRAJ_SIAMESE
+==============================================================================
+Cross-platform Siamese epoch 1/20: val_loss=0.3922
+Cross-platform Siamese epoch 2/20: val_loss=0.3364
+Cross-platform Siamese epoch 3/20: val_loss=0.3123
+Cross-platform Siamese epoch 4/20: val_loss=0.3016
+Cross-platform Siamese epoch 5/20: val_loss=0.2906
+Cross-platform Siamese epoch 6/20: val_loss=0.2871
+Cross-platform Siamese epoch 7/20: val_loss=0.2792
+Cross-platform Siamese epoch 8/20: val_loss=0.2801
+Cross-platform Siamese epoch 9/20: val_loss=0.2786
+Cross-platform Siamese epoch 10/20: val_loss=0.2756
+Cross-platform Siamese epoch 11/20: val_loss=0.2810
+Cross-platform Siamese epoch 12/20: val_loss=0.2705
+Cross-platform Siamese epoch 13/20: val_loss=0.2673
+Cross-platform Siamese epoch 14/20: val_loss=0.2708
+Cross-platform Siamese epoch 15/20: val_loss=0.2690
+Cross-platform Siamese epoch 16/20: val_loss=0.2686
+Cross-platform Siamese epoch 17/20: val_loss=0.2674
+Cross-platform Siamese epoch 18/20: val_loss=0.2718
+Cross-platform Siamese epoch 19/20: val_loss=0.2647
+Cross-platform Siamese epoch 20/20: val_loss=0.2693
+cross_platform_siamese validation accuracy=0.8867 | precision=0.7014 | recall=0.5577 | f1=0.6213 | roc_auc=0.9127
+cross_platform_siamese test       accuracy=0.8815 | precision=0.6780 | recall=0.5503 | f1=0.6075 | roc_auc=0.9133
+
+COMPLETED: cross_platform_xsitetraj_siamese (7.0s) | artifacts changed: 5
+
+==============================================================================
+[8/10] RUNNING: CROSS_PLATFORM_LINKSOCIAL
+==============================================================================
+LINKSOCIAL model comparison
+Rows: 69561 | Features: 38
+Split sizes: {'train': 48690, 'validation': 10431, 'test': 10440}
+Class counts (train): {0: 32460, 1: 16230}
+
+linksocial_logistic_regression
+validation threshold=0.5837 | accuracy=0.9421 | balanced_accuracy=0.9208 | precision=0.9656 | recall=0.8568 | f1=0.9080 | roc_auc=0.9632 | pr_auc_average_precision=0.9585
+test threshold=0.5837 | accuracy=0.9431 | balanced_accuracy=0.9229 | precision=0.9631 | recall=0.8624 | f1=0.9099 | roc_auc=0.9683 | pr_auc_average_precision=0.9624
+
+linksocial_catboost
+validation threshold=0.5960 | accuracy=0.9541 | balanced_accuracy=0.9369 | precision=0.9744 | recall=0.8855 | f1=0.9278 | roc_auc=0.9749 | pr_auc_average_precision=0.9700
+test threshold=0.5960 | accuracy=0.9562 | balanced_accuracy=0.9402 | precision=0.9746 | recall=0.8920 | f1=0.9314 | roc_auc=0.9784 | pr_auc_average_precision=0.9737
+
+linksocial_profile_hmm_forward
+validation threshold=-0.2485 | accuracy=0.9123 | balanced_accuracy=0.8868 | precision=0.9167 | recall=0.8105 | f1=0.8603 | roc_auc=0.9330 | pr_auc_average_precision=0.9235
+test threshold=-0.2485 | accuracy=0.9125 | balanced_accuracy=0.8894 | precision=0.9081 | recall=0.8204 | f1=0.8620 | roc_auc=0.9402 | pr_auc_average_precision=0.9288
+
+linksocial_profile_hmm_reverse
+validation threshold=-0.2603 | accuracy=0.9121 | balanced_accuracy=0.8872 | precision=0.9142 | recall=0.8125 | f1=0.8604 | roc_auc=0.9329 | pr_auc_average_precision=0.9234
+test threshold=-0.2603 | accuracy=0.9120 | balanced_accuracy=0.8897 | precision=0.9046 | recall=0.8227 | f1=0.8617 | roc_auc=0.9401 | pr_auc_average_precision=0.9287
+
+Summary: /home/primary-user/Desktop/AMIPO/Version-2a/results/attackers/linksocial/comparison_summary.json
+HMM is an experimental profile-evidence model, not a temporal model.
+
+COMPLETED: cross_platform_linksocial (101.9s) | artifacts changed: 19
+
+==============================================================================
+[9/10] RUNNING: XSITETRAJ_TEMPORAL_FINGERPRINTS
+==============================================================================
+=================================================================
+XSITETRAJ TEMPORAL FINGERPRINT ATTACKER
+=================================================================
+
+Input: data/sequences/xsitetraj_gru.parquet
+Output: results/attackers/temporal_fingerprints_xsitetraj
+
+Loaded 26,913 sequence records.
+
+PROFILE CONSTRUCTION
+--------------------
+Input sequence rows: 26,913
+Eligible profiles: 26,843
+Skipped (too few valid events): 70
+Skipped (invalid/missing timestamps): 0
+
+Eligible profiles by split and platform:
+platform    facebook  foursquare  twitter
+split                                    
+test            1017        1229     1721
+train           4998        5753     8050
+validation      1070        1248     1757
+
+=================================================================
+RETRIEVAL EVALUATION
+=================================================================
+
+Evaluating split: validation
+  facebook     -> foursquare   | queries= 262 | candidates= 1248
+  facebook     -> twitter      | queries= 601 | candidates= 1757
+  foursquare   -> facebook     | queries= 262 | candidates= 1070
+  foursquare   -> twitter      | queries= 479 | candidates= 1757
+  twitter      -> facebook     | queries= 601 | candidates= 1070
+  twitter      -> foursquare   | queries= 479 | candidates= 1248
+
+Evaluating split: test
+  facebook     -> foursquare   | queries= 225 | candidates= 1229
+  facebook     -> twitter      | queries= 549 | candidates= 1721
+  foursquare   -> facebook     | queries= 225 | candidates= 1017
+  foursquare   -> twitter      | queries= 455 | candidates= 1721
+  twitter      -> facebook     | queries= 549 | candidates= 1017
+  twitter      -> foursquare   | queries= 455 | candidates= 1229
+
+=================================================================
+VALIDATION MODEL SELECTION
+=================================================================
+     method  validation_p_at_1  validation_p_at_5  validation_map  validation_mrr  validation_queries
+         ks             0.0024             0.0034          0.0073          0.0073                2684
+     energy             0.0019             0.0010          0.0068          0.0068                2684
+wasserstein             0.0015             0.0009          0.0069          0.0069                2684
+rank_fusion             0.0010             0.0013          0.0070          0.0070                2684
+ weekday_js             0.0008             0.0013          0.0070          0.0070                2684
+    hour_js             0.0008             0.0009          0.0061          0.0061                2684
+
+Selected method: ks
+
+=================================================================
+OVERALL RESULTS
+=================================================================
+     split      method  p_at_1  p_at_5    map    mrr  total_queries  directions_evaluated  selected_on_validation
+validation          ks  0.0024  0.0034 0.0073 0.0073           2684                     6                    True
+validation wasserstein  0.0015  0.0009 0.0069 0.0069           2684                     6                   False
+validation      energy  0.0019  0.0010 0.0068 0.0068           2684                     6                   False
+validation     hour_js  0.0008  0.0009 0.0061 0.0061           2684                     6                   False
+validation  weekday_js  0.0008  0.0013 0.0070 0.0070           2684                     6                   False
+validation rank_fusion  0.0010  0.0013 0.0070 0.0070           2684                     6                   False
+      test          ks  0.0007  0.0025 0.0056 0.0056           2458                     6                    True
+      test wasserstein  0.0000  0.0002 0.0047 0.0047           2458                     6                   False
+      test      energy  0.0003  0.0003 0.0049 0.0049           2458                     6                   False
+      test     hour_js  0.0003  0.0010 0.0064 0.0064           2458                     6                   False
+      test  weekday_js  0.0014  0.0010 0.0074 0.0074           2458                     6                   False
+      test rank_fusion  0.0009  0.0009 0.0066 0.0066           2458                     6                   False
+
+=================================================================
+SELECTED METHOD — PER-DIRECTION RESULTS
+=================================================================
+source_platform target_platform  queries  p_at_1  p_at_5    map
+       facebook      foursquare      225  0.0000  0.0000 0.0042
+       facebook         twitter      549  0.0018  0.0007 0.0063
+     foursquare        facebook      225  0.0001  0.0116 0.0064
+     foursquare         twitter      455  0.0000  0.0000 0.0025
+        twitter        facebook      549  0.0024  0.0022 0.0102
+        twitter      foursquare      455  0.0000  0.0004 0.0041
+
+Selected method test performance:
+  P@1:  0.0007
+  P@5:  0.0025
+  MAP:  0.0056
+  MRR:  0.0056
+
+Saved outputs:
+  results/attackers/temporal_fingerprints_xsitetraj/metrics_by_direction.csv
+  results/attackers/temporal_fingerprints_xsitetraj/overall_metrics.csv
+  results/attackers/temporal_fingerprints_xsitetraj/query_results.csv
+  results/attackers/temporal_fingerprints_xsitetraj/selection.json
+
+Experiment completed.
+
+COMPLETED: xsitetraj_temporal_fingerprints (15.7s) | artifacts changed: 5
+
+==============================================================================
+[10/10] RUNNING: MULTIMODAL_MLP
+==============================================================================
+Multimodal MLP epoch 1/20: val_loss=0.6039
+Multimodal MLP epoch 2/20: val_loss=0.5046
+Multimodal MLP epoch 3/20: val_loss=0.4817
+Multimodal MLP epoch 4/20: val_loss=0.4702
+Multimodal MLP epoch 5/20: val_loss=0.4638
+Multimodal MLP epoch 6/20: val_loss=0.4537
+Multimodal MLP epoch 7/20: val_loss=0.4504
+Multimodal MLP epoch 8/20: val_loss=0.4493
+Multimodal MLP epoch 9/20: val_loss=0.4421
+Multimodal MLP epoch 10/20: val_loss=0.4398
+Multimodal MLP epoch 11/20: val_loss=0.4369
+Multimodal MLP epoch 12/20: val_loss=0.4342
+Multimodal MLP epoch 13/20: val_loss=0.4384
+Multimodal MLP epoch 14/20: val_loss=0.4358
+Multimodal MLP epoch 15/20: val_loss=0.4369
+Multimodal MLP epoch 16/20: val_loss=0.4343
+Multimodal MLP epoch 17/20: val_loss=0.4374
+Multimodal MLP epoch 18/20: val_loss=0.4352
+Multimodal MLP epoch 19/20: val_loss=0.4390
+Multimodal MLP epoch 20/20: val_loss=0.4436
+multimodal_mlp     validation accuracy=0.8003 | precision=0.7900 | recall=0.8180 | f1=0.8038 | roc_auc=0.8802
+multimodal_mlp     test       accuracy=0.7995 | precision=0.7865 | recall=0.8222 | f1=0.8040 | roc_auc=0.8827
+
+COMPLETED: multimodal_mlp (8.1s) | artifacts changed: 5
+
+==============================================================================
+AMIPO ATTACKER RUN SUMMARY
+==============================================================================
+stylometric_linksocial                           completed      77.2s artifacts=10
+metadata                                         completed       0.9s artifacts=15
+temporal_gru                                     completed      96.0s artifacts=5
+behavioural_xsitetraj_hmm                        completed     137.2s artifacts=5
+behavioural_celink_hmm                           completed     130.9s artifacts=12
+behavioural_celink_temporal_fingerprints         failed          0.6s artifacts=1
+cross_platform_xsitetraj_siamese                 completed       7.0s artifacts=5
+cross_platform_linksocial                        completed     101.9s artifacts=19
+xsitetraj_temporal_fingerprints                  completed      15.7s artifacts=5
+multimodal_mlp                                   completed       8.1s artifacts=5
+
+Completed: 9/10
+Failed: 1
+Run directory: /home/primary-user/Desktop/AMIPO/Version-2a/results/evaluation/attacker_runs/20261226_224119
+Artifact inventory: /home/primary-user/Desktop/AMIPO/Version-2a/results/evaluation/attacker_runs/20261226_224119/artifact_inventory.csv
+Artifact audit: /home/primary-user/Desktop/AMIPO/Version-2a/results/evaluation/attacker_runs/20261226_224119/artifact_audit.json
+
+WARNING: One or more jobs failed. The remaining jobs were still attempted.

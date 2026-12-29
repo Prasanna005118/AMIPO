@@ -1,0 +1,101 @@
+{
+  "protector": "MATP-v3-recipient-conditioned-bounded-log-gap",
+  "profile": "strong",
+  "seed": 20261228,
+  "source": "/home/primary-user/Desktop/AMIPO/Version-2a/data/sequences/xsitetraj_gru.parquet",
+  "output": "/home/primary-user/Desktop/AMIPO/Version-2a/results/protectors/research/temporal/matp_v3/strong/xsitetraj_matp_features.parquet",
+  "configuration": {
+    "log_noise_sigma": 0.28,
+    "min_gap_multiplier": 0.5,
+    "max_gap_multiplier": 2.0,
+    "phase_days": 14.0
+  },
+  "fit_protocol": "No donor pools are fitted. Each positive recipient gap is multiplied by exp(clipped Gaussian noise) in log space. Per-gap multipliers are hard-bounded by profile limits; zero gaps are retained exactly. Sequence duration ratios are bounded by the same limits.",
+  "sequence_count": 26913,
+  "event_count": 2012556,
+  "changed_sequences": 26913,
+  "max_spatial_feature_delta": 0.0,
+  "timestamp_order_violations": 0,
+  "duration_ratio_hard_bounds": [
+    0.5,
+    2.0
+  ],
+  "utility_mean": {
+    "gap_wasserstein_seconds": 669106.8012938892,
+    "hour_js_divergence": 0.5172014326258103,
+    "weekday_js_divergence": 0.26826827470878584,
+    "duration_ratio": 1.0398142880605215,
+    "min_gap_multiplier": 0.575927406400141,
+    "max_gap_multiplier": 1.7684167499622627
+  },
+  "utility_median": {
+    "gap_wasserstein_seconds": 295066.221809213,
+    "hour_js_divergence": 0.5172474033025175,
+    "weekday_js_divergence": 0.23943531548935656,
+    "duration_ratio": 1.0337557778467596,
+    "min_gap_multiplier": 0.5509440738737605,
+    "max_gap_multiplier": 1.8150256003198373
+  },
+  "duration_ratio_diagnostics": {
+    "quantiles": {
+      "0.01": 0.7637919390459501,
+      "0.25": 0.9724999815285668,
+      "0.5": 1.0337557778467596,
+      "0.75": 1.0964711907279368,
+      "0.95": 1.2420732568420887,
+      "0.99": 1.4011852733842303
+    },
+    "fraction_within_0_5_to_2": 1.0,
+    "fraction_above_10": 0.0,
+    "by_platform": {
+      "facebook": {
+        "mean": 1.0397244758494313,
+        "median": 1.032769211937229,
+        "q95": 1.2483351093788362,
+        "fraction_within_0_5_to_2": 1.0,
+        "fraction_above_10": 0.0
+      },
+      "foursquare": {
+        "mean": 1.040781114213756,
+        "median": 1.032784778696488,
+        "q95": 1.2733163021283023,
+        "fraction_within_0_5_to_2": 1.0,
+        "fraction_above_10": 0.0
+      },
+      "twitter": {
+        "mean": 1.0391766229315935,
+        "median": 1.0347525477913893,
+        "q95": 1.2109312850559113,
+        "fraction_within_0_5_to_2": 1.0,
+        "fraction_above_10": 0.0
+      }
+    }
+  },
+  "utility_by_split": {
+    "validation": {
+      "gap_wasserstein_seconds": 664132.9508092974,
+      "hour_js_divergence": 0.5202493366961728,
+      "weekday_js_divergence": 0.27450716610785,
+      "duration_ratio": 1.037503227566595,
+      "min_gap_multiplier": 0.5777196956663809,
+      "max_gap_multiplier": 1.765588389159744
+    },
+    "train": {
+      "gap_wasserstein_seconds": 670509.6928360616,
+      "hour_js_divergence": 0.5162392627968126,
+      "weekday_js_divergence": 0.26677689298000057,
+      "duration_ratio": 1.0406256447411006,
+      "min_gap_multiplier": 0.575131078212046,
+      "max_gap_multiplier": 1.769133065226632
+    },
+    "test": {
+      "gap_wasserstein_seconds": 667571.8103033439,
+      "hour_js_divergence": 0.5186282095405036,
+      "weekday_js_divergence": 0.2689210146140956,
+      "duration_ratio": 1.0383444781329723,
+      "min_gap_multiplier": 0.5778598490067038,
+      "max_gap_multiplier": 1.7679301292436442
+    }
+  },
+  "warning": "MATP-v3 is an experimental stochastic perturbation heuristic. It has no formal differential-privacy guarantee."
+}

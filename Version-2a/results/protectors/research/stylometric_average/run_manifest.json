@@ -1,0 +1,26 @@
+{
+  "status": "success",
+  "method": "feature_guided_stylometric_average_conservative",
+  "input": "/home/primary-user/Desktop/AMIPO/Version-2a/data/cross_platform/linksocial/profiles.parquet",
+  "split_map": "/home/primary-user/Desktop/AMIPO/Version-2a/data/cross_platform/linksocial/identity_splits.parquet",
+  "output": "/home/primary-user/Desktop/AMIPO/Version-2a/results/protectors/research/stylometric_average/linksocial_profiles_protected.parquet",
+  "audit": "/home/primary-user/Desktop/AMIPO/Version-2a/results/protectors/research/stylometric_average/transformation_audit.csv",
+  "training_style_profile": "/home/primary-user/Desktop/AMIPO/Version-2a/results/protectors/research/stylometric_average/training_style_profile.json",
+  "rows": 23187,
+  "training_rows": 16230,
+  "training_identities": 5410,
+  "split_counts": {
+    "train": 16230,
+    "test": 3480,
+    "validation": 3477
+  },
+  "changed_profiles": 6073,
+  "unchanged_profiles": 17114,
+  "changed_profile_rate": 0.2619140035364644,
+  "edit_count": 6492,
+  "non_text_columns_unchanged": true,
+  "training_only_fit": true,
+  "llm_used": false,
+  "note": "Conservative non-LLM adaptation. It only uses repeated-punctuation normalization and unambiguous contraction changes when they reduce training-referenced stylometric distance. It is not a formal DP method and is not a faithful reproduction of the full Karadzhov system.",
+  "created_at_utc": "2026-12-25T08:18:22.124055+00:00"
+}

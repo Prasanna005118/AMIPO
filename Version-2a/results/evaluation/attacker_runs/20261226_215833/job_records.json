@@ -1,0 +1,589 @@
+[
+  {
+    "job": "stylometric_linksocial",
+    "index": 1,
+    "started_at": "2026-12-26T16:28:33.983157+00:00",
+    "status": "completed",
+    "seconds": 77.21,
+    "error": null,
+    "traceback": null,
+    "artifacts": [
+      {
+        "path": "evaluation/stylometric_linksocial/adaptive/model.joblib",
+        "size_bytes": 567583,
+        "modified_time_ns": 1798302591023669991,
+        "sha256": "bc81d03c8428707d8d17a1846467600143e62807c10b7c5a806c1479fc4215f8",
+        "change": "modified"
+      },
+      {
+        "path": "evaluation/stylometric_linksocial/adaptive/test_predictions.parquet",
+        "size_bytes": 330950,
+        "modified_time_ns": 1798302591039670259,
+        "sha256": "c1b39575a3a77b61bd440ee53e2cd6d63d23244097cb5f17174ddcdbd7f53e98",
+        "change": "modified"
+      },
+      {
+        "path": "evaluation/stylometric_linksocial/adaptive/validation_predictions.parquet",
+        "size_bytes": 340005,
+        "modified_time_ns": 1798302591032670142,
+        "sha256": "4541b057d783502057affe0fe375ca7990e19a63a09ae37da0b146dd729834d7",
+        "change": "modified"
+      },
+      {
+        "path": "evaluation/stylometric_linksocial/baseline/model.joblib",
+        "size_bytes": 567470,
+        "modified_time_ns": 1798302549011964887,
+        "sha256": "3d84a3f6349a704e11147bfed7d97faaeb90cfb32ac4c059ada285b3451ac19f",
+        "change": "modified"
+      },
+      {
+        "path": "evaluation/stylometric_linksocial/baseline/test_predictions.parquet",
+        "size_bytes": 330946,
+        "modified_time_ns": 1798302549028965172,
+        "sha256": "64ee518fa91f314fb0e533395a50c9d30220790bae260793ddb04d2d70ffbaea",
+        "change": "modified"
+      },
+      {
+        "path": "evaluation/stylometric_linksocial/baseline/validation_predictions.parquet",
+        "size_bytes": 340002,
+        "modified_time_ns": 1798302549021965055,
+        "sha256": "d9f5c47e9db650f8b5923e5642f0ae6546d04e517af1cd3dbf7a8d908c25147b",
+        "change": "modified"
+      },
+      {
+        "path": "evaluation/stylometric_linksocial/frozen/test_predictions.parquet",
+        "size_bytes": 330950,
+        "modified_time_ns": 1798302554758061469,
+        "sha256": "47057415c6cc579d20f27bc7eaa727ae72c8292d7b30cbab9a7131ac2041ca21",
+        "change": "modified"
+      },
+      {
+        "path": "evaluation/stylometric_linksocial/frozen/validation_predictions.parquet",
+        "size_bytes": 340002,
+        "modified_time_ns": 1798302551818012057,
+        "sha256": "e1befd976a997b5a65d3dd0e1f1a54256ca8e243cad7818986fef1a48c7de640",
+        "change": "modified"
+      },
+      {
+        "path": "evaluation/stylometric_linksocial/stylometric_linksocial_report.json",
+        "size_bytes": 4419,
+        "modified_time_ns": 1798302591062997442,
+        "sha256": "f630438a3b95a80166fa6dfb2630063704d86182cd0c3c670b83bf9ae87bfaa4",
+        "change": "modified"
+      }
+    ],
+    "finished_at": "2026-12-26T16:29:51.194728+00:00"
+  },
+  {
+    "job": "metadata",
+    "index": 2,
+    "started_at": "2026-12-26T16:29:51.240342+00:00",
+    "status": "completed",
+    "seconds": 0.85,
+    "error": null,
+    "traceback": null,
+    "artifacts": [
+      {
+        "path": "attackers/metrics/metadata_catboost_test.json",
+        "size_bytes": 150,
+        "modified_time_ns": 1798302591579595639,
+        "sha256": "a27b405d1d23264e0135341e71845ce4c501f824597bf3f7ad5bfa329461c1b7",
+        "change": "modified"
+      },
+      {
+        "path": "attackers/metrics/metadata_catboost_validation.json",
+        "size_bytes": 122,
+        "modified_time_ns": 1798302591567589103,
+        "sha256": "51e2f3063a887eb827b0d166bbaafb7a0b6d24c08e57b5828ce78cb9b9b96551",
+        "change": "modified"
+      },
+      {
+        "path": "attackers/metrics/metadata_logistic_test.json",
+        "size_bytes": 164,
+        "modified_time_ns": 1798302591606476820,
+        "sha256": "3c895bb373dbb49ffa511574ad4577c1340546d8f1a190ff568bd1b9c287c5de",
+        "change": "modified"
+      },
+      {
+        "path": "attackers/metrics/metadata_logistic_validation.json",
+        "size_bytes": 122,
+        "modified_time_ns": 1798302591600507315,
+        "sha256": "e997e3d85cdfffa3a25c19a387d811c7c292d31e5e8b5a3064a15e43aa1d79ad",
+        "change": "modified"
+      },
+      {
+        "path": "attackers/metrics/metadata_random_forest_test.json",
+        "size_bytes": 149,
+        "modified_time_ns": 1798302592089174676,
+        "sha256": "aae5da1c58103c0cd94825ec5951ddc61d2b017a0a58a4e30c64d37a1bb95100",
+        "change": "modified"
+      },
+      {
+        "path": "attackers/metrics/metadata_random_forest_validation.json",
+        "size_bytes": 105,
+        "modified_time_ns": 1798302592051577247,
+        "sha256": "457eaccfd080f520d8f08c2de6ed4fd3b8135dd5ed807a2d1669fd8118a03973",
+        "change": "modified"
+      },
+      {
+        "path": "attackers/predictions/metadata_catboost_test.parquet",
+        "size_bytes": 4350,
+        "modified_time_ns": 1798302591579679307,
+        "sha256": "2b793c5721726c174f4105499c7226084f5abc0a1e7064f15abb7b2792d529c0",
+        "change": "modified"
+      },
+      {
+        "path": "attackers/predictions/metadata_catboost_validation.parquet",
+        "size_bytes": 4519,
+        "modified_time_ns": 1798302591574679223,
+        "sha256": "0879112c3b637cd806e423d509f1be118ae92bb6a9aebf13caaa3b9fc3110cce",
+        "change": "modified"
+      },
+      {
+        "path": "attackers/predictions/metadata_logistic_test.parquet",
+        "size_bytes": 4351,
+        "modified_time_ns": 1798302591606679759,
+        "sha256": "1cc269ecd974d1ed2c1de8d180cc5597d0ed2bcf5eb3a2c66653081ea1e74627",
+        "change": "modified"
+      },
+      {
+        "path": "attackers/predictions/metadata_logistic_validation.parquet",
+        "size_bytes": 4519,
+        "modified_time_ns": 1798302591601679675,
+        "sha256": "c0b3f5b9d25afadc526e273a3336da1fe695e5e3bdb6ed91b31199679e8d78e2",
+        "change": "modified"
+      },
+      {
+        "path": "attackers/predictions/metadata_random_forest_test.parquet",
+        "size_bytes": 4350,
+        "modified_time_ns": 1798302592089687852,
+        "sha256": "8ccf2266d50bf3dafb6f6cf7a687ad322e9cad9f9ad074d43998f5f6d3e365b3",
+        "change": "modified"
+      },
+      {
+        "path": "attackers/predictions/metadata_random_forest_validation.parquet",
+        "size_bytes": 4519,
+        "modified_time_ns": 1798302592051687215,
+        "sha256": "7c9e30ad4359cd05432c75a2ad97763f4fef19d14dcee7f56a5a1520876be03d",
+        "change": "modified"
+      },
+      {
+        "path": "models/metadata_catboost.joblib",
+        "size_bytes": 573436,
+        "modified_time_ns": 1798302591559678972,
+        "sha256": "8288a687cdbee22a72496adfc475fed3c3b171d0255aa7b44cbf8097bad93f0c",
+        "change": "modified"
+      },
+      {
+        "path": "models/metadata_logistic.joblib",
+        "size_bytes": 4186,
+        "modified_time_ns": 1798302591594679558,
+        "sha256": "0fcc32db915a6c31fc8f08356d1d4d3d6a56c72250f4f37213359df37c5198ea",
+        "change": "modified"
+      },
+      {
+        "path": "models/metadata_random_forest.joblib",
+        "size_bytes": 1591691,
+        "modified_time_ns": 1798302592002686394,
+        "sha256": "30a02706df39e5e834a96b805c8b93d814090ddf18fec5d7774c3b23815c5af7",
+        "change": "modified"
+      }
+    ],
+    "finished_at": "2026-12-26T16:29:52.091005+00:00"
+  },
+  {
+    "job": "temporal_gru",
+    "index": 3,
+    "started_at": "2026-12-26T16:29:52.144631+00:00",
+    "status": "completed",
+    "seconds": 95.52,
+    "error": null,
+    "traceback": null,
+    "artifacts": [
+      {
+        "path": "attackers/metrics/temporal_gru_test.json",
+        "size_bytes": 161,
+        "modified_time_ns": 1798302687572606878,
+        "sha256": "82963cfd5d71f3348e824f4261dfdc3d4b760640e610ebdecaa638a6d0367de0",
+        "change": "modified"
+      },
+      {
+        "path": "attackers/metrics/temporal_gru_validation.json",
+        "size_bytes": 163,
+        "modified_time_ns": 1798302687342878446,
+        "sha256": "3a26b1a364aae430c97ee04c9ff9045bad649a27a6e7f9d004388514115a3244",
+        "change": "modified"
+      },
+      {
+        "path": "attackers/predictions/temporal_gru_test.parquet",
+        "size_bytes": 16489,
+        "modified_time_ns": 1798302687573281993,
+        "sha256": "ab01d56d23bb146ab5cee76bf5dabfd5cf6dbfb1e136888b0dbb3ca191551fe8",
+        "change": "modified"
+      },
+      {
+        "path": "attackers/predictions/temporal_gru_validation.parquet",
+        "size_bytes": 17873,
+        "modified_time_ns": 1798302687344278182,
+        "sha256": "a3e9d6a305943afe3acfa87e36e3cccd7f52f09c517a1279d944bcb80ed50189",
+        "change": "modified"
+      },
+      {
+        "path": "models/temporal_gru.pt",
+        "size_bytes": 62163,
+        "modified_time_ns": 1798302687096274055,
+        "sha256": "6dcbbc76eb852e4c64d1fcc781519d5492666bad85582eb07e711d7ac625b986",
+        "change": "modified"
+      }
+    ],
+    "finished_at": "2026-12-26T16:31:27.661332+00:00"
+  },
+  {
+    "job": "behavioural_xsitetraj_hmm",
+    "index": 4,
+    "started_at": "2026-12-26T16:31:27.710406+00:00",
+    "status": "completed",
+    "seconds": 136.61,
+    "error": null,
+    "traceback": null,
+    "artifacts": [
+      {
+        "path": "attackers/metrics/behavioural_hmm_enriched_test.json",
+        "size_bytes": 162,
+        "modified_time_ns": 1798302824251757696,
+        "sha256": "6172b648da736cff28a35a0d074c400913e1e214c228c49c567611da268fc10a",
+        "change": "modified"
+      },
+      {
+        "path": "attackers/metrics/behavioural_hmm_enriched_validation.json",
+        "size_bytes": 162,
+        "modified_time_ns": 1798302824208546419,
+        "sha256": "5cd4adec9b047a1f61e3c66f49853f552103a7e643cf451e54b80a74f1dcce77",
+        "change": "modified"
+      },
+      {
+        "path": "attackers/predictions/behavioural_hmm_enriched_test.parquet",
+        "size_bytes": 16491,
+        "modified_time_ns": 1798302824256547212,
+        "sha256": "4a645a4b20a3c9af07878a69a47c601deb20fec82a2ed09b5f96e8b99264f560",
+        "change": "modified"
+      },
+      {
+        "path": "attackers/predictions/behavioural_hmm_enriched_validation.parquet",
+        "size_bytes": 17872,
+        "modified_time_ns": 1798302824212546485,
+        "sha256": "d24038d49aadee561dc92f6580d0c97fd0259188f6ea0083ec0561fd29ba02fb",
+        "change": "modified"
+      },
+      {
+        "path": "models/behavioural_hmm_enriched.joblib",
+        "size_bytes": 22901,
+        "modified_time_ns": 1798302824186546056,
+        "sha256": "d54e5be1fe8f234c936026346a469331c7fb3d0ab6f630441e0e31f7793fd241",
+        "change": "modified"
+      }
+    ],
+    "finished_at": "2026-12-26T16:33:44.318361+00:00"
+  },
+  {
+    "job": "behavioural_celink_hmm",
+    "index": 5,
+    "started_at": "2026-12-26T16:33:44.379063+00:00",
+    "status": "failed",
+    "seconds": 0.0,
+    "error": "FileNotFoundError('CELink dataset folder not found: /home/primary-user/Desktop/AMIPO/Version-2a/flickr_yelp')",
+    "traceback": "Traceback (most recent call last):\n  File \"/home/primary-user/Desktop/AMIPO/Version-2a/scripts/run_attackers.py\", line 398, in main\n    job()\n    ~~~^^\n  File \"/home/primary-user/Desktop/AMIPO/Version-2a/scripts/run_attackers.py\", line 287, in <lambda>\n    ).run(),\n      ~~~^^\n  File \"/home/primary-user/Desktop/AMIPO/Version-2a/attackers/behavioural/celink_attacker.py\", line 673, in run\n    summaries[variant] = self.run_variant(variant)\n                         ~~~~~~~~~~~~~~~~^^^^^^^^^\n  File \"/home/primary-user/Desktop/AMIPO/Version-2a/attackers/behavioural/celink_attacker.py\", line 467, in run_variant\n    dataset = load_variant(variant)\n  File \"/home/primary-user/Desktop/AMIPO/Version-2a/attackers/behavioural/celink_attacker.py\", line 175, in load_variant\n    raise FileNotFoundError(f\"CELink dataset folder not found: {folder}\")\nFileNotFoundError: CELink dataset folder not found: /home/primary-user/Desktop/AMIPO/Version-2a/flickr_yelp\n",
+    "artifacts": [],
+    "finished_at": "2026-12-26T16:33:44.379800+00:00"
+  },
+  {
+    "job": "behavioural_celink_temporal_fingerprints",
+    "index": 6,
+    "started_at": "2026-12-26T16:33:44.428372+00:00",
+    "status": "failed",
+    "seconds": 0.0,
+    "error": "FileNotFoundError(PosixPath('/home/primary-user/Desktop/AMIPO/Version-2a/flickr_yelp'))",
+    "traceback": "Traceback (most recent call last):\n  File \"/home/primary-user/Desktop/AMIPO/Version-2a/scripts/run_attackers.py\", line 398, in main\n    job()\n    ~~~^^\n  File \"/home/primary-user/Desktop/AMIPO/Version-2a/attackers/behavioural/celink_temporal_experiments.py\", line 895, in main\n    all_results.extend(run_variant(name))\n                       ~~~~~~~~~~~^^^^^^\n  File \"/home/primary-user/Desktop/AMIPO/Version-2a/attackers/behavioural/celink_temporal_experiments.py\", line 841, in run_variant\n    data = load_dataset(name)\n  File \"/home/primary-user/Desktop/AMIPO/Version-2a/attackers/behavioural/celink_temporal_experiments.py\", line 203, in load_dataset\n    raise FileNotFoundError(folder)\nFileNotFoundError: /home/primary-user/Desktop/AMIPO/Version-2a/flickr_yelp\n",
+    "artifacts": [],
+    "finished_at": "2026-12-26T16:33:44.429009+00:00"
+  },
+  {
+    "job": "cross_platform_xsitetraj_siamese",
+    "index": 7,
+    "started_at": "2026-12-26T16:33:44.477996+00:00",
+    "status": "completed",
+    "seconds": 6.95,
+    "error": null,
+    "traceback": null,
+    "artifacts": [
+      {
+        "path": "attackers/metrics/cross_platform_siamese_test.json",
+        "size_bytes": 151,
+        "modified_time_ns": 1798302831425665559,
+        "sha256": "94aa8afac420c0b83d266412a16e8140cbfc7313eb62ad116f8bf782545c5b84",
+        "change": "modified"
+      },
+      {
+        "path": "attackers/metrics/cross_platform_siamese_validation.json",
+        "size_bytes": 164,
+        "modified_time_ns": 1798302831403895853,
+        "sha256": "2d5a403199b8ea8d2691698008590d0d5de29917f1d87bcc13292d98bb2593a6",
+        "change": "modified"
+      },
+      {
+        "path": "attackers/predictions/cross_platform_siamese_test.parquet",
+        "size_bytes": 95648,
+        "modified_time_ns": 1798302831429665624,
+        "sha256": "c370199d36c06ea87db84953a375724ff72e2f4ff6e13d8dedc3cc0aff3f8c26",
+        "change": "modified"
+      },
+      {
+        "path": "attackers/predictions/cross_platform_siamese_validation.parquet",
+        "size_bytes": 102711,
+        "modified_time_ns": 1798302831408665278,
+        "sha256": "eddaa8ba3fe065ee387e51e39a436f91fb149ad8e7298901f8f726cbc5d96acf",
+        "change": "modified"
+      },
+      {
+        "path": "models/cross_platform_siamese.pt",
+        "size_bytes": 98783,
+        "modified_time_ns": 1798302831383664865,
+        "sha256": "f89f1c1c8ecfacd0222362ec11a436c12b0cbd51a6bd9d39a431d81b60e8d4f0",
+        "change": "modified"
+      }
+    ],
+    "finished_at": "2026-12-26T16:33:51.431207+00:00"
+  },
+  {
+    "job": "cross_platform_linksocial",
+    "index": 8,
+    "started_at": "2026-12-26T16:33:51.482506+00:00",
+    "status": "completed",
+    "seconds": 100.81,
+    "error": null,
+    "traceback": null,
+    "artifacts": [
+      {
+        "path": "attackers/linksocial/catboost_feature_importance.csv",
+        "size_bytes": 1442,
+        "modified_time_ns": 1798302863111296152,
+        "sha256": "7b295f8603d52419f5b31398e98feca735be520301848cfde8d11882dd5bccd6",
+        "change": "modified"
+      },
+      {
+        "path": "attackers/linksocial/comparison_summary.json",
+        "size_bytes": 3208,
+        "modified_time_ns": 1798302932292285852,
+        "sha256": "9813b6f7606a4fc12981ad087345421a92af9604ae2c699d80e6d7c724c136ce",
+        "change": "modified"
+      },
+      {
+        "path": "attackers/linksocial/linksocial_catboost_metrics.json",
+        "size_bytes": 726,
+        "modified_time_ns": 1798302863104678778,
+        "sha256": "18e60e4c021482ff59e9dda4e308172226a2900ad543db15547babede5cdefbe",
+        "change": "modified"
+      },
+      {
+        "path": "attackers/linksocial/linksocial_catboost_test_predictions.parquet",
+        "size_bytes": 222605,
+        "modified_time_ns": 1798302863103187992,
+        "sha256": "e9a7e58511ad07d42c205f3c3c3e86e90dc6e4d2db24a117da42c57d9ecf1434",
+        "change": "modified"
+      },
+      {
+        "path": "attackers/linksocial/linksocial_catboost_validation_predictions.parquet",
+        "size_bytes": 230071,
+        "modified_time_ns": 1798302863086187712,
+        "sha256": "118d6b19ab210073b31d29a1b743facf2c2f9abb776c57bd99bb8a419fa4c568",
+        "change": "modified"
+      },
+      {
+        "path": "attackers/linksocial/linksocial_logistic_regression_metrics.json",
+        "size_bytes": 738,
+        "modified_time_ns": 1798302845804109465,
+        "sha256": "2e30bbbcd0c03858c45317330ac2586b741cc3ed72a7792539bd3297e6ad48d6",
+        "change": "modified"
+      },
+      {
+        "path": "attackers/linksocial/linksocial_logistic_regression_test_predictions.parquet",
+        "size_bytes": 223589,
+        "modified_time_ns": 1798302845802902770,
+        "sha256": "3e9da878494fbcec8a9ffdb9ae49b84fcbcf316dfefc81c7f67422fabb325799",
+        "change": "modified"
+      },
+      {
+        "path": "attackers/linksocial/linksocial_logistic_regression_validation_predictions.parquet",
+        "size_bytes": 231337,
+        "modified_time_ns": 1798302845785902490,
+        "sha256": "79ee1978382e73f9652dbc9512836091404d3761f0b995df4ead063956f047d5",
+        "change": "modified"
+      },
+      {
+        "path": "attackers/linksocial/linksocial_profile_hmm_forward_metrics.json",
+        "size_bytes": 740,
+        "modified_time_ns": 1798302899486977532,
+        "sha256": "6f4f01cf5960280925c6d9675733ae481887aaab2683678e136ec812cbcd195d",
+        "change": "modified"
+      },
+      {
+        "path": "attackers/linksocial/linksocial_profile_hmm_forward_test_predictions.parquet",
+        "size_bytes": 222925,
+        "modified_time_ns": 1798302899485787077,
+        "sha256": "f87bb6fdea5d0d9c00094ded1f1062e80c336b1f4a5720d427236a06df6d4ca5",
+        "change": "modified"
+      },
+      {
+        "path": "attackers/linksocial/linksocial_profile_hmm_forward_validation_predictions.parquet",
+        "size_bytes": 230566,
+        "modified_time_ns": 1798302899468786797,
+        "sha256": "66c709be94b47a58da1e0e2085f28ad5cf10c0cb5b01e14217f6c82680905840",
+        "change": "modified"
+      },
+      {
+        "path": "attackers/linksocial/linksocial_profile_hmm_reverse_metrics.json",
+        "size_bytes": 737,
+        "modified_time_ns": 1798302932292068650,
+        "sha256": "4a8d7330d148cf044b5b0007ae8202d8d486987d4f8ecfd1ba11052f985ba276",
+        "change": "modified"
+      },
+      {
+        "path": "attackers/linksocial/linksocial_profile_hmm_reverse_test_predictions.parquet",
+        "size_bytes": 223022,
+        "modified_time_ns": 1798302932290326431,
+        "sha256": "90f059ac390dc272a7ec116f045b3b04207bc06c4c7021f8c344d102385fe551",
+        "change": "modified"
+      },
+      {
+        "path": "attackers/linksocial/linksocial_profile_hmm_reverse_validation_predictions.parquet",
+        "size_bytes": 230597,
+        "modified_time_ns": 1798302932274326168,
+        "sha256": "fd1b252722f19fe5a70dfe8557f1747f1361d93aa43b7550d30f07bd34dd4aa2",
+        "change": "modified"
+      },
+      {
+        "path": "models/linksocial/linksocial_catboost.cbm",
+        "size_bytes": 1420176,
+        "modified_time_ns": 1798302863104678778,
+        "sha256": "6308fe850df08fa2fc5dd709bdf6a8f410f40c7ee9a7a7123f478a1ca7dda80c",
+        "change": "modified"
+      },
+      {
+        "path": "models/linksocial/linksocial_catboost.joblib",
+        "size_bytes": 1515228,
+        "modified_time_ns": 1798302863068187416,
+        "sha256": "86ee6a10585ac641a4dbd9b652ff79a5b73f5b3e9dd6eea6a2825cdcc76654a6",
+        "change": "modified"
+      },
+      {
+        "path": "models/linksocial/linksocial_logistic_regression.joblib",
+        "size_bytes": 4298,
+        "modified_time_ns": 1798302845766566287,
+        "sha256": "0e982033f5febff5f80c5bd95cfc950425c841a38761b42a0886d0e070398f8f",
+        "change": "modified"
+      },
+      {
+        "path": "models/linksocial/linksocial_profile_hmm_forward.joblib",
+        "size_bytes": 1693,
+        "modified_time_ns": 1798302899451327924,
+        "sha256": "172a114c4fa707d5d2325b5a806a7664a41a73c795a886fff5c71a38b4f61d3e",
+        "change": "modified"
+      },
+      {
+        "path": "models/linksocial/linksocial_profile_hmm_reverse.joblib",
+        "size_bytes": 1661,
+        "modified_time_ns": 1798302932256325873,
+        "sha256": "adcfb66f420c9e74d45ba62b69eba68e2b79c12f963dab2575da79b536107979",
+        "change": "modified"
+      }
+    ],
+    "finished_at": "2026-12-26T16:35:32.292841+00:00"
+  },
+  {
+    "job": "xsitetraj_temporal_fingerprints",
+    "index": 9,
+    "started_at": "2026-12-26T16:35:32.340076+00:00",
+    "status": "completed",
+    "seconds": 15.33,
+    "error": null,
+    "traceback": null,
+    "artifacts": [
+      {
+        "path": "attackers/temporal_fingerprints_xsitetraj/metrics_by_direction.csv",
+        "size_bytes": 7995,
+        "modified_time_ns": 1798302947402710584,
+        "sha256": "40e284ef911ef88b6ccc33ee6622ace43ba0042832553b1b34758849e79f7e0b",
+        "change": "modified"
+      },
+      {
+        "path": "attackers/temporal_fingerprints_xsitetraj/overall_metrics.csv",
+        "size_bytes": 1461,
+        "modified_time_ns": 1798302947403196992,
+        "sha256": "730ee5eae0126b9dadbac81138defb11ff6053d60a077b4a42e72f514012b0f1",
+        "change": "modified"
+      },
+      {
+        "path": "attackers/temporal_fingerprints_xsitetraj/query_results.csv",
+        "size_bytes": 3909486,
+        "modified_time_ns": 1798302947485576016,
+        "sha256": "41073399705b3e23d40f41dcd5351d1feea2e83155f6e54069ebbb11bebf0fe2",
+        "change": "modified"
+      },
+      {
+        "path": "attackers/temporal_fingerprints_xsitetraj/selection.json",
+        "size_bytes": 2323,
+        "modified_time_ns": 1798302947489208734,
+        "sha256": "e12474447bb954b8f1295642a9ae3d9432b8f4e8f75bb6b3ed39d50d1085e1f9",
+        "change": "modified"
+      }
+    ],
+    "finished_at": "2026-12-26T16:35:47.670935+00:00"
+  },
+  {
+    "job": "multimodal_mlp",
+    "index": 10,
+    "started_at": "2026-12-26T16:35:47.716126+00:00",
+    "status": "completed",
+    "seconds": 7.75,
+    "error": null,
+    "traceback": null,
+    "artifacts": [
+      {
+        "path": "attackers/metrics/multimodal_mlp_test.json",
+        "size_bytes": 162,
+        "modified_time_ns": 1798302955466707047,
+        "sha256": "2ddbd72370de68abeacf6e7f9110b5a5563d24fedc75c15ee917d92dc6f20d7a",
+        "change": "modified"
+      },
+      {
+        "path": "attackers/metrics/multimodal_mlp_validation.json",
+        "size_bytes": 150,
+        "modified_time_ns": 1798302955425823088,
+        "sha256": "ce96d00b4ed416cab410f175fc1be16ccd5e557c0435d9078dd1d27cbb0e6f61",
+        "change": "modified"
+      },
+      {
+        "path": "attackers/predictions/multimodal_mlp_test.parquet",
+        "size_bytes": 16459,
+        "modified_time_ns": 1798302955468707080,
+        "sha256": "a66ec5dcca114c38b1788839eec659f08a56cf8de746e6ca7c6b69fa3e28227a",
+        "change": "modified"
+      },
+      {
+        "path": "attackers/predictions/multimodal_mlp_validation.parquet",
+        "size_bytes": 17839,
+        "modified_time_ns": 1798302955427706407,
+        "sha256": "9de33d3b8fc7d286b74b14870bfafb3d8f74a58b32913fba5087633cd24aa0af",
+        "change": "modified"
+      },
+      {
+        "path": "models/multimodal_mlp.pt",
+        "size_bytes": 60557,
+        "modified_time_ns": 1798302955392705832,
+        "sha256": "8c85db20c5d89aa8f376756ecbd935e93bf55a3ef266045cf0d666ff63bb8d4e",
+        "change": "modified"
+      }
+    ],
+    "finished_at": "2026-12-26T16:35:55.470973+00:00"
+  }
+]

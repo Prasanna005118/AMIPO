@@ -1,0 +1,33 @@
+{
+  "method": "Conservative EN-DE-EN back-translation with phrase/entity/anchor masking and multilingual embedding gate",
+  "semantic_model": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+  "thresholds": {
+    "semantic_cosine": 0.95,
+    "content_recall": 0.85,
+    "content_precision": 0.8,
+    "length_ratio": [
+      0.85,
+      1.15
+    ],
+    "repetition_ratio_max": 0.1
+  },
+  "seed": 42,
+  "sampled_training_identities": 100,
+  "sampled_profiles": 262,
+  "english_candidates": 112,
+  "skipped_profiles": 150,
+  "accepted_transformations": 48,
+  "rejected_candidates": 64,
+  "mean_semantic_similarity_all_candidates": 0.9562975764274597,
+  "integrity": {
+    "non_bio_columns_unchanged": true,
+    "validation_test_unchanged": true,
+    "empty_bios_unchanged": true
+  },
+  "limitations": [
+    "Language detection and protected-span detection are conservative heuristics, not complete language identification or NER.",
+    "Embedding cosine is a semantic proxy, not proof of factual equivalence; every accepted candidate is flagged for manual review.",
+    "Only sampled training identities are transformed; this pilot does not establish test privacy improvement.",
+    "No formal differential-privacy guarantee is provided."
+  ]
+}

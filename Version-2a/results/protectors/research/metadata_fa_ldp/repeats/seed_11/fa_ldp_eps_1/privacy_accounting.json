@@ -1,0 +1,11 @@
+{
+  "mechanism": "bounded Laplace for numeric; binary randomized response",
+  "epsilon_per_numeric_feature": 1.0,
+  "epsilon_per_binary_feature": 1.0,
+  "numeric_feature_count": 29,
+  "binary_feature_count": 8,
+  "basic_sequential_composition_epsilon_per_pair_row": 37.0,
+  "privacy_unit_scope": "one metadata pair-row feature vector; not user-level",
+  "bounds_source": "training split only",
+  "caveat": "Experimental accounting only. Train-derived bounds and retained identifiers/labels require a separate release/threat-model review; do not claim certified end-to-end DP."
+}

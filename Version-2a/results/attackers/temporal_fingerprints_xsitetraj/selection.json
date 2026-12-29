@@ -1,0 +1,73 @@
+{
+    "selected_method": "ks",
+    "selection_metric": "validation_p_at_1",
+    "tie_breaker": "validation_map",
+    "grid_bins": 64,
+    "minimum_events": 10,
+    "distance_methods": [
+        "ks",
+        "wasserstein",
+        "energy",
+        "hour_js",
+        "weekday_js"
+    ],
+    "platforms": [
+        "facebook",
+        "foursquare",
+        "twitter"
+    ],
+    "splits": [
+        "validation",
+        "test"
+    ],
+    "validation_ranking": [
+        {
+            "method": "ks",
+            "validation_p_at_1": 0.0023860385584083925,
+            "validation_p_at_5": 0.0033775181219894597,
+            "validation_map": 0.007258134594968072,
+            "validation_mrr": 0.007258134594968072,
+            "validation_queries": 2684
+        },
+        {
+            "method": "energy",
+            "validation_p_at_1": 0.001875788091524564,
+            "validation_p_at_5": 0.0010298047454150652,
+            "validation_map": 0.006808506501154281,
+            "validation_mrr": 0.006808506501154281,
+            "validation_queries": 2684
+        },
+        {
+            "method": "wasserstein",
+            "validation_p_at_1": 0.0015278409794855941,
+            "validation_p_at_5": 0.0008906259005994772,
+            "validation_map": 0.00692972091485481,
+            "validation_mrr": 0.00692972091485481,
+            "validation_queries": 2684
+        },
+        {
+            "method": "rank_fusion",
+            "validation_p_at_1": 0.0009732098092138248,
+            "validation_p_at_5": 0.001326636587765568,
+            "validation_map": 0.007033680342537342,
+            "validation_mrr": 0.007033680342537342,
+            "validation_queries": 2684
+        },
+        {
+            "method": "weekday_js",
+            "validation_p_at_1": 0.000831946755407654,
+            "validation_p_at_5": 0.0012516572135237729,
+            "validation_map": 0.006975325760022511,
+            "validation_mrr": 0.006975325760022511,
+            "validation_queries": 2684
+        },
+        {
+            "method": "hour_js",
+            "validation_p_at_1": 0.000831946755407654,
+            "validation_p_at_5": 0.0009482629412960088,
+            "validation_map": 0.0061286341926575965,
+            "validation_mrr": 0.0061286341926575965,
+            "validation_queries": 2684
+        }
+    ]
+}

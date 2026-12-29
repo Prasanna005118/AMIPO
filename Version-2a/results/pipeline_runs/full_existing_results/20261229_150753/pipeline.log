@@ -1,0 +1,34 @@
+
+===== phase8_diagnostics (rc=0) =====
+Phase 8 diagnostics written to: /home/primary-user/Desktop/AMIPO/Version-2a/results/evaluation/phase8
+  - /home/primary-user/Desktop/AMIPO/Version-2a/results/evaluation/phase8/PHASE8_REPORT.md
+  - /home/primary-user/Desktop/AMIPO/Version-2a/results/evaluation/phase8/phase8_report.json
+  - /home/primary-user/Desktop/AMIPO/Version-2a/results/evaluation/phase8/phase8_utility_summary.csv
+No protector was rerun. No baseline artifact was overwritten.
+
+
+===== full_six_family_ili (rc=0) =====
+epsilon=0.5: baseline ILI=67.4687 | protected ILI=57.9791 | delta=-9.4896
+epsilon=1: baseline ILI=67.4687 | protected ILI=60.8049 | delta=-6.6638
+epsilon=2: baseline ILI=67.4687 | protected ILI=62.0919 | delta=-5.3768
+
+Wrote revised six-family ILI reports to: /home/primary-user/Desktop/AMIPO/Version-2a/results/evaluation/phase8/ili_full_custom_min
+No attackers or protectors were trained or rerun.
+Coverage is explicitly marked partial; inspect each ili_report.json.
+
+
+===== phase8_evidence_report (rc=0) =====
+Evidence-driven Phase 8 report written to /home/primary-user/Desktop/AMIPO/Version-2a/results/evaluation/phase8/final
+No protector was rerun and no attacker was trained.
+
+
+===== final_amipo_report (rc=0) =====
+Consolidated AMIPO results written to: results/evaluation/final_amipo
+ - FINAL_AMIPO_RESULTS.md
+ - final_amipo_results.json
+ - overall_ili_comparison.csv
+ - family_protection_comparison.csv
+ - utility_diagnostics.csv
+ - protector_privacy_evidence.csv
+No attackers trained. No protectors rerun. No ILI recomputed.
+

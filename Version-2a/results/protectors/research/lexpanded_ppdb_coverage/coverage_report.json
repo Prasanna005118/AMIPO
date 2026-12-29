@@ -1,0 +1,48 @@
+{
+  "unique_directed_pairs": 14696,
+  "unique_source_words": 13350,
+  "unique_target_words": 13350,
+  "unique_bio_tokens": 51504,
+  "source_word_coverage_in_bio_vocabulary": 3020,
+  "either_side_word_coverage_in_bio_vocabulary": 3020,
+  "profiles_total": 23187,
+  "profiles_with_nonempty_bio": 19156,
+  "nonempty_profiles_with_source_word": 15970,
+  "nonempty_profiles_with_either_side_word": 15970,
+  "source_word_profile_coverage_pct": 83.37,
+  "either_side_profile_coverage_pct": 83.37,
+  "platform_breakdown": {
+    "googleplus": {
+      "nonempty_profiles": 5572,
+      "profiles_with_candidate_word": 5237,
+      "coverage_pct": 93.99
+    },
+    "instagram": {
+      "nonempty_profiles": 6110,
+      "profiles_with_candidate_word": 4801,
+      "coverage_pct": 78.58
+    },
+    "twitter": {
+      "nonempty_profiles": 7264,
+      "profiles_with_candidate_word": 5932,
+      "coverage_pct": 81.66
+    }
+  },
+  "split_breakdown": {
+    "test": {
+      "nonempty_profiles": 2867,
+      "profiles_with_candidate_word": 2379,
+      "coverage_pct": 82.98
+    },
+    "train": {
+      "nonempty_profiles": 13243,
+      "profiles_with_candidate_word": 11187,
+      "coverage_pct": 84.47
+    },
+    "validation": {
+      "nonempty_profiles": 2836,
+      "profiles_with_candidate_word": 2404,
+      "coverage_pct": 84.77
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "model": "linksocial_catboost",
+  "threshold_selected_on": "validation",
+  "validation": {
+    "threshold": 0.5960365759232883,
+    "accuracy": 0.9540791870386348,
+    "balanced_accuracy": 0.936942766752948,
+    "precision": 0.9743670886075949,
+    "recall": 0.8855335058958873,
+    "f1": 0.9278288383305711,
+    "roc_auc": 0.9748619652593579,
+    "pr_auc_average_precision": 0.9700484621686263
+  },
+  "test": {
+    "threshold": 0.5960365759232883,
+    "accuracy": 0.9562260536398467,
+    "balanced_accuracy": 0.9401580459770116,
+    "precision": 0.9745682888540032,
+    "recall": 0.8919540229885058,
+    "f1": 0.9314328582145537,
+    "roc_auc": 0.9783923528537455,
+    "pr_auc_average_precision": 0.9736716090431167
+  }
+}

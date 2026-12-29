@@ -1,0 +1,1153 @@
+[
+  {
+    "job": "stylometric_pan20_and_discord",
+    "index": 1,
+    "started_at": "2026-12-08T09:34:54.040896+00:00",
+    "status": "completed",
+    "seconds": 132.72,
+    "error": null,
+    "traceback": null,
+    "artifacts": [
+      {
+        "path": "attackers/metrics/stylometric_discord_test.json",
+        "size_bytes": 164,
+        "modified_time_ns": 1796722626354049026,
+        "sha256": "fbed1131d439437ddbad2dfbb90d2125be13cdc723b98f0d14664318a9d1f2b9",
+        "change": "created"
+      },
+      {
+        "path": "attackers/metrics/stylometric_discord_validation.json",
+        "size_bytes": 163,
+        "modified_time_ns": 1796722608336238398,
+        "sha256": "083247b5a49c608355427845232449d6ecd1c865f668e9350c40bf2c8142d99f",
+        "change": "created"
+      },
+      {
+        "path": "attackers/metrics/stylometric_pan20_test.json",
+        "size_bytes": 164,
+        "modified_time_ns": 1796722497799136007,
+        "sha256": "00660014a9628a0953fa155e456c14a08d1e7e4811506ac6a012473b1b2077b4",
+        "change": "created"
+      },
+      {
+        "path": "attackers/metrics/stylometric_pan20_validation.json",
+        "size_bytes": 164,
+        "modified_time_ns": 1796722497306317419,
+        "sha256": "0708d052fa60142887a36ad62cab29768779f4ec5f32db58cf1dcf49257c33d4",
+        "change": "created"
+      },
+      {
+        "path": "attackers/predictions/stylometric_discord_test.parquet",
+        "size_bytes": 1807828,
+        "modified_time_ns": 1796722626375049819,
+        "sha256": "e40f2fce8b4dcda6f5bdb951c6d502fdddfe03a20825d2861573de18daa904bb",
+        "change": "created"
+      },
+      {
+        "path": "attackers/predictions/stylometric_discord_validation.parquet",
+        "size_bytes": 1810601,
+        "modified_time_ns": 1796722608359759963,
+        "sha256": "4a62b076cb38f82db6a2b2d8aa9b65c7365e46807a3803ebf60390579aff282a",
+        "change": "created"
+      },
+      {
+        "path": "attackers/predictions/stylometric_pan20_test.parquet",
+        "size_bytes": 27736,
+        "modified_time_ns": 1796722497799975478,
+        "sha256": "4c81d7aa20541aa62116c63ea9dd149ef9779b7d4ece040b538691c8e5c94294",
+        "change": "created"
+      },
+      {
+        "path": "attackers/predictions/stylometric_pan20_validation.parquet",
+        "size_bytes": 29476,
+        "modified_time_ns": 1796722497307967513,
+        "sha256": "e4ca07cbe5fa2131fe7b490b88627b00b7100972b7fbdf5e14595d172faacdd1",
+        "change": "created"
+      },
+      {
+        "path": "models/stylometric_discord.joblib",
+        "size_bytes": 42636,
+        "modified_time_ns": 1796722590523472749,
+        "sha256": "ed9de8dc8c416f50228e4174cd9b90a284e4a7a2dec9c46f89205cdc919a7b07",
+        "change": "created"
+      },
+      {
+        "path": "models/stylometric_pan20.joblib",
+        "size_bytes": 38792,
+        "modified_time_ns": 1796722496795959224,
+        "sha256": "bc59adc2d36ae7c0fd72760a7e53f61b00d53bfdb8e6eba3e6aec52490631792",
+        "change": "created"
+      }
+    ],
+    "finished_at": "2026-12-08T09:37:06.757644+00:00"
+  },
+  {
+    "job": "metadata",
+    "index": 2,
+    "started_at": "2026-12-08T09:37:06.772681+00:00",
+    "status": "completed",
+    "seconds": 0.97,
+    "error": null,
+    "traceback": null,
+    "artifacts": [
+      {
+        "path": "attackers/metrics/metadata_catboost_test.json",
+        "size_bytes": 150,
+        "modified_time_ns": 1796722627182319391,
+        "sha256": "a27b405d1d23264e0135341e71845ce4c501f824597bf3f7ad5bfa329461c1b7",
+        "change": "created"
+      },
+      {
+        "path": "attackers/metrics/metadata_catboost_validation.json",
+        "size_bytes": 122,
+        "modified_time_ns": 1796722627170145363,
+        "sha256": "51e2f3063a887eb827b0d166bbaafb7a0b6d24c08e57b5828ce78cb9b9b96551",
+        "change": "created"
+      },
+      {
+        "path": "attackers/metrics/metadata_logistic_test.json",
+        "size_bytes": 164,
+        "modified_time_ns": 1796722627218313834,
+        "sha256": "3c895bb373dbb49ffa511574ad4577c1340546d8f1a190ff568bd1b9c287c5de",
+        "change": "created"
+      },
+      {
+        "path": "attackers/metrics/metadata_logistic_validation.json",
+        "size_bytes": 122,
+        "modified_time_ns": 1796722627212523768,
+        "sha256": "e997e3d85cdfffa3a25c19a387d811c7c292d31e5e8b5a3064a15e43aa1d79ad",
+        "change": "created"
+      },
+      {
+        "path": "attackers/metrics/metadata_random_forest_test.json",
+        "size_bytes": 149,
+        "modified_time_ns": 1796722627736055057,
+        "sha256": "aae5da1c58103c0cd94825ec5951ddc61d2b017a0a58a4e30c64d37a1bb95100",
+        "change": "created"
+      },
+      {
+        "path": "attackers/metrics/metadata_random_forest_validation.json",
+        "size_bytes": 105,
+        "modified_time_ns": 1796722627698208754,
+        "sha256": "457eaccfd080f520d8f08c2de6ed4fd3b8135dd5ed807a2d1669fd8118a03973",
+        "change": "created"
+      },
+      {
+        "path": "attackers/predictions/metadata_catboost_test.parquet",
+        "size_bytes": 4354,
+        "modified_time_ns": 1796722627183062814,
+        "sha256": "1c6ef45f6d81a35dc9a08f89f10d144bb29e363d82d2c107a6ecc0ad51a7e1be",
+        "change": "created"
+      },
+      {
+        "path": "attackers/predictions/metadata_catboost_validation.parquet",
+        "size_bytes": 4523,
+        "modified_time_ns": 1796722627177062717,
+        "sha256": "ad061db230eb2762d6a427e8a50014c4120b10fa4654dac76ee6a95ea212f7d0",
+        "change": "created"
+      },
+      {
+        "path": "attackers/predictions/metadata_logistic_test.parquet",
+        "size_bytes": 4355,
+        "modified_time_ns": 1796722627219063393,
+        "sha256": "76dc9f7889ce862145bdcfaa0de72bd56cb0125375c05ac6fc984e7ac5891f34",
+        "change": "created"
+      },
+      {
+        "path": "attackers/predictions/metadata_logistic_validation.parquet",
+        "size_bytes": 4523,
+        "modified_time_ns": 1796722627213063296,
+        "sha256": "5d538cb0c92ee694a70d906486c4622fe90fb2615f8f8b8de69c7db7c0d54220",
+        "change": "created"
+      },
+      {
+        "path": "attackers/predictions/metadata_random_forest_test.parquet",
+        "size_bytes": 4354,
+        "modified_time_ns": 1796722627736071708,
+        "sha256": "22cf7a6045d0466fec692456fa490a79cb5d9a5d249cc3df750d4da42e45a9b2",
+        "change": "created"
+      },
+      {
+        "path": "attackers/predictions/metadata_random_forest_validation.parquet",
+        "size_bytes": 4523,
+        "modified_time_ns": 1796722627698208754,
+        "sha256": "c964e9fce4eafb57e1a4247dc61538b69cb7894d4814fc0033012b789d810fb0",
+        "change": "created"
+      },
+      {
+        "path": "models/metadata_catboost.joblib",
+        "size_bytes": 573436,
+        "modified_time_ns": 1796722627155062364,
+        "sha256": "ff7e533c83d92db44f9e181b1ca3dee0a9392dd2139365fc12f8141fe8fd62b0",
+        "change": "created"
+      },
+      {
+        "path": "models/metadata_logistic.joblib",
+        "size_bytes": 4177,
+        "modified_time_ns": 1796722627207063200,
+        "sha256": "7f6ca95b609f1bbdc50cba01fce9d6c36f3186cf76d196333ce2b95d2beb79cc",
+        "change": "created"
+      },
+      {
+        "path": "models/metadata_random_forest.joblib",
+        "size_bytes": 1096530,
+        "modified_time_ns": 1796722627661070501,
+        "sha256": "037fc90f3aeea383bb367381cb02f93b9a9f41a2c5943d6888d6ae58bf433352",
+        "change": "created"
+      }
+    ],
+    "finished_at": "2026-12-08T09:37:07.737844+00:00"
+  },
+  {
+    "job": "temporal_gru",
+    "index": 3,
+    "started_at": "2026-12-08T09:37:07.741195+00:00",
+    "status": "completed",
+    "seconds": 97.24,
+    "error": null,
+    "traceback": null,
+    "artifacts": [
+      {
+        "path": "attackers/metrics/temporal_gru_test.json",
+        "size_bytes": 161,
+        "modified_time_ns": 1796722724900757497,
+        "sha256": "82963cfd5d71f3348e824f4261dfdc3d4b760640e610ebdecaa638a6d0367de0",
+        "change": "created"
+      },
+      {
+        "path": "attackers/metrics/temporal_gru_validation.json",
+        "size_bytes": 163,
+        "modified_time_ns": 1796722724668352785,
+        "sha256": "3a26b1a364aae430c97ee04c9ff9045bad649a27a6e7f9d004388514115a3244",
+        "change": "created"
+      },
+      {
+        "path": "attackers/predictions/temporal_gru_test.parquet",
+        "size_bytes": 16498,
+        "modified_time_ns": 1796722724901461796,
+        "sha256": "0bf0b56490894d72da8d786f0b7bbb5455400f02e13293dd485eaf53c1b61afd",
+        "change": "created"
+      },
+      {
+        "path": "attackers/predictions/temporal_gru_validation.parquet",
+        "size_bytes": 17882,
+        "modified_time_ns": 1796722724669458662,
+        "sha256": "3b9ad796f1d2540cf7eef585aa3d2b2691edb9b6a1cfdae53e8d28ef8c3b50c0",
+        "change": "created"
+      },
+      {
+        "path": "models/temporal_gru.pt",
+        "size_bytes": 62163,
+        "modified_time_ns": 1796722724423455337,
+        "sha256": "6dcbbc76eb852e4c64d1fcc781519d5492666bad85582eb07e711d7ac625b986",
+        "change": "created"
+      }
+    ],
+    "finished_at": "2026-12-08T09:38:44.985147+00:00"
+  },
+  {
+    "job": "behavioural_xsitetraj_hmm",
+    "index": 4,
+    "started_at": "2026-12-08T09:38:44.988989+00:00",
+    "status": "completed",
+    "seconds": 135.89,
+    "error": null,
+    "traceback": null,
+    "artifacts": [
+      {
+        "path": "attackers/metrics/behavioural_hmm_enriched_test.json",
+        "size_bytes": 162,
+        "modified_time_ns": 1796722860818361549,
+        "sha256": "6172b648da736cff28a35a0d074c400913e1e214c228c49c567611da268fc10a",
+        "change": "created"
+      },
+      {
+        "path": "attackers/metrics/behavioural_hmm_enriched_validation.json",
+        "size_bytes": 162,
+        "modified_time_ns": 1796722860775793103,
+        "sha256": "5cd4adec9b047a1f61e3c66f49853f552103a7e643cf451e54b80a74f1dcce77",
+        "change": "created"
+      },
+      {
+        "path": "attackers/predictions/behavioural_hmm_enriched_test.parquet",
+        "size_bytes": 16500,
+        "modified_time_ns": 1796722860823330562,
+        "sha256": "6c49df9c5fe4cd9333404c059f130578591a0566affa103fcbac00803fc7827d",
+        "change": "created"
+      },
+      {
+        "path": "attackers/predictions/behavioural_hmm_enriched_validation.parquet",
+        "size_bytes": 17881,
+        "modified_time_ns": 1796722860779329948,
+        "sha256": "94929cb32c2dc18780bd2466b825ad04df0f46a77df89c1630142be9a8df6f99",
+        "change": "created"
+      },
+      {
+        "path": "models/behavioural_hmm_enriched.joblib",
+        "size_bytes": 22876,
+        "modified_time_ns": 1796722860753329585,
+        "sha256": "a5886bda531265fa525f5750fe45a8411025ad989da701d8c043054dda45d843",
+        "change": "created"
+      }
+    ],
+    "finished_at": "2026-12-08T09:41:00.874788+00:00"
+  },
+  {
+    "job": "behavioural_celink_hmm",
+    "index": 5,
+    "started_at": "2026-12-08T09:41:00.879863+00:00",
+    "status": "completed",
+    "seconds": 131.07,
+    "error": null,
+    "traceback": null,
+    "artifacts": [
+      {
+        "path": "attackers/celink/metrics/celink_behavioural_flickr_yelp_summary.json",
+        "size_bytes": 1235,
+        "modified_time_ns": 1796722879453946473,
+        "sha256": "dd77abfddee23417c45b13b8c816a0211d62e0b239639bce82190718c535ccc8",
+        "change": "created"
+      },
+      {
+        "path": "attackers/celink/metrics/celink_behavioural_flickr_yelp_test.json",
+        "size_bytes": 304,
+        "modified_time_ns": 1796722879452898386,
+        "sha256": "cd61dbf9575b9e25dd2b44c01d8090f1fd590e413ec2a51c36000777981fbabb",
+        "change": "created"
+      },
+      {
+        "path": "attackers/celink/metrics/celink_behavioural_flickr_yelp_validation.json",
+        "size_bytes": 348,
+        "modified_time_ns": 1796722879451850518,
+        "sha256": "b0115543ac43ce807826a5e7111627daba2bbe7e62cbd0cd04c486107ba8ffad",
+        "change": "created"
+      },
+      {
+        "path": "attackers/celink/metrics/celink_behavioural_foursquare_twitter_summary.json",
+        "size_bytes": 1250,
+        "modified_time_ns": 1796722991790018708,
+        "sha256": "6f491b1698335a48c991f3f23b70b9d720318c3b6a452ffa2e1433e513dda538",
+        "change": "created"
+      },
+      {
+        "path": "attackers/celink/metrics/celink_behavioural_foursquare_twitter_test.json",
+        "size_bytes": 318,
+        "modified_time_ns": 1796722991788907751,
+        "sha256": "83c18105e842131613bbecbeb813fe4d61ed4f2373f193e1c02e8d2492a0d7f1",
+        "change": "created"
+      },
+      {
+        "path": "attackers/celink/metrics/celink_behavioural_foursquare_twitter_validation.json",
+        "size_bytes": 334,
+        "modified_time_ns": 1796722991787001872,
+        "sha256": "116552b00c5b53356f9a45b9f0155a7ecca05b831f3a244b35599d6fab5b1d89",
+        "change": "created"
+      },
+      {
+        "path": "attackers/celink/predictions/celink_behavioural_flickr_yelp_test.parquet",
+        "size_bytes": 3798,
+        "modified_time_ns": 1796722879452898386,
+        "sha256": "7e0bb27e55cb1b214c8bd4f4796e81f2c916c538449c94e8c75431db8be71ff3",
+        "change": "created"
+      },
+      {
+        "path": "attackers/celink/predictions/celink_behavioural_flickr_yelp_validation.parquet",
+        "size_bytes": 3509,
+        "modified_time_ns": 1796722879451850518,
+        "sha256": "e2d2598473cb3e149d88a6644c87f3810ef3dbee8a5ef72ee83ad50d21606c8a",
+        "change": "created"
+      },
+      {
+        "path": "attackers/celink/predictions/celink_behavioural_foursquare_twitter_test.parquet",
+        "size_bytes": 5525,
+        "modified_time_ns": 1796722991789182133,
+        "sha256": "91260ce60a38f16893f4038e4005efc351abc8c0b113384626c0a57c0088b64e",
+        "change": "created"
+      },
+      {
+        "path": "attackers/celink/predictions/celink_behavioural_foursquare_twitter_validation.parquet",
+        "size_bytes": 4859,
+        "modified_time_ns": 1796722991788182119,
+        "sha256": "e4cb63af86c927f2deea75ae0c57b5dbd365e02feb4c09b9986c213bba5170d2",
+        "change": "created"
+      },
+      {
+        "path": "models/celink/celink_behavioural_flickr_yelp.joblib",
+        "size_bytes": 23005,
+        "modified_time_ns": 1796722879450591165,
+        "sha256": "2486126c63b7ff03bf6bde9c3acf82edbca4d2dcd8bfe43b06cd6495d1ed2fe8",
+        "change": "created"
+      },
+      {
+        "path": "models/celink/celink_behavioural_foursquare_twitter.joblib",
+        "size_bytes": 23012,
+        "modified_time_ns": 1796722991786182091,
+        "sha256": "a2007ab4bbe1a88a29618f94a8804ba7593fc2a45b58239968fc98019338cd7f",
+        "change": "created"
+      }
+    ],
+    "finished_at": "2026-12-08T09:43:11.948993+00:00"
+  },
+  {
+    "job": "behavioural_celink_temporal_fingerprints",
+    "index": 6,
+    "started_at": "2026-12-08T09:43:11.953069+00:00",
+    "status": "completed",
+    "seconds": 887.91,
+    "error": null,
+    "traceback": null,
+    "artifacts": [
+      {
+        "path": "attackers/celink_temporal_experiments/combined_summary.csv",
+        "size_bytes": 12922,
+        "modified_time_ns": 1796723879852413204,
+        "sha256": "171f5eb277ce759c7971ed49758f920249ba98ca985465da7b74cf596cb78ea9",
+        "change": "created"
+      },
+      {
+        "path": "attackers/celink_temporal_experiments/flickr_yelp/min_20_events/experiment_a/log_cvm.csv",
+        "size_bytes": 1189,
+        "modified_time_ns": 1796723030576836443,
+        "sha256": "9784838c63e551b1954426c8e4e8cd309061a35fc4678687cabb6caeb28dc70c",
+        "change": "created"
+      },
+      {
+        "path": "attackers/celink_temporal_experiments/flickr_yelp/min_20_events/experiment_a/log_energy.csv",
+        "size_bytes": 1191,
+        "modified_time_ns": 1796723030562904686,
+        "sha256": "501bbb6ccc99e590e264721d2ba3f16fb2b10fded882c13a9535331441e94f01",
+        "change": "created"
+      },
+      {
+        "path": "attackers/celink_temporal_experiments/flickr_yelp/min_20_events/experiment_a/log_ks.csv",
+        "size_bytes": 1205,
+        "modified_time_ns": 1796723030548737941,
+        "sha256": "97650e42aae851f1accbf19fb616f0fc79beaa58ce49219597c8d893f7d463f7",
+        "change": "created"
+      },
+      {
+        "path": "attackers/celink_temporal_experiments/flickr_yelp/min_20_events/experiment_a/log_wasserstein.csv",
+        "size_bytes": 1177,
+        "modified_time_ns": 1796723030556276370,
+        "sha256": "551eb3d78337551a83024612feac6008d1d6e90aee7861d1cfcc5091770f80fc",
+        "change": "created"
+      },
+      {
+        "path": "attackers/celink_temporal_experiments/flickr_yelp/min_20_events/experiment_a/raw_cvm.csv",
+        "size_bytes": 1189,
+        "modified_time_ns": 1796723030536737768,
+        "sha256": "9784838c63e551b1954426c8e4e8cd309061a35fc4678687cabb6caeb28dc70c",
+        "change": "created"
+      },
+      {
+        "path": "attackers/celink_temporal_experiments/flickr_yelp/min_20_events/experiment_a/raw_energy.csv",
+        "size_bytes": 1177,
+        "modified_time_ns": 1796723030524063570,
+        "sha256": "2bc62f0a15945733fe00a61a88fb4eb13b8a27fa51c17868594ea711487cca04",
+        "change": "created"
+      },
+      {
+        "path": "attackers/celink_temporal_experiments/flickr_yelp/min_20_events/experiment_a/raw_ks.csv",
+        "size_bytes": 1205,
+        "modified_time_ns": 1796723030511462623,
+        "sha256": "97650e42aae851f1accbf19fb616f0fc79beaa58ce49219597c8d893f7d463f7",
+        "change": "created"
+      },
+      {
+        "path": "attackers/celink_temporal_experiments/flickr_yelp/min_20_events/experiment_a/raw_wasserstein.csv",
+        "size_bytes": 1191,
+        "modified_time_ns": 1796723030517785019,
+        "sha256": "5c190aaa03a3e7be9eb13c78eaa7c30c2d931c48a55399bda184f9749640fca1",
+        "change": "created"
+      },
+      {
+        "path": "attackers/celink_temporal_experiments/flickr_yelp/min_20_events/experiment_b/log_cvm.csv",
+        "size_bytes": 10377,
+        "modified_time_ns": 1796723031137146091,
+        "sha256": "2293fcb41f7868c221ba63aaba304bd7dbe9fc960c1c5a887a792ce11d59422a",
+        "change": "created"
+      },
+      {
+        "path": "attackers/celink_temporal_experiments/flickr_yelp/min_20_events/experiment_b/log_energy.csv",
+        "size_bytes": 10401,
+        "modified_time_ns": 1796723031064745362,
+        "sha256": "a90af177036b2f8446df25e290148d519815d78cdb32ea5bb240dde5d732d297",
+        "change": "created"
+      },
+      {
+        "path": "attackers/celink_temporal_experiments/flickr_yelp/min_20_events/experiment_b/log_ks.csv",
+        "size_bytes": 10529,
+        "modified_time_ns": 1796723031045973132,
+        "sha256": "82b269e7b664f27206be45f114dbd6c9c784ddbcfa694607a82428cf417001fe",
+        "change": "created"
+      },
+      {
+        "path": "attackers/celink_temporal_experiments/flickr_yelp/min_20_events/experiment_b/log_wasserstein.csv",
+        "size_bytes": 10299,
+        "modified_time_ns": 1796723031055939328,
+        "sha256": "48cd3c5a561e43b5ab817256adc08db0e9b3d278467bd8ee202f299526513e33",
+        "change": "created"
+      },
+      {
+        "path": "attackers/celink_temporal_experiments/flickr_yelp/min_20_events/experiment_b/raw_cvm.csv",
+        "size_bytes": 10377,
+        "modified_time_ns": 1796723030981744168,
+        "sha256": "2293fcb41f7868c221ba63aaba304bd7dbe9fc960c1c5a887a792ce11d59422a",
+        "change": "created"
+      },
+      {
+        "path": "attackers/celink_temporal_experiments/flickr_yelp/min_20_events/experiment_b/raw_energy.csv",
+        "size_bytes": 10329,
+        "modified_time_ns": 1796723030909743133,
+        "sha256": "6bc9c9c48607dd48bc9f71b23c1781e2f2704cddeae3a78ffa48792bb1a0d2e3",
+        "change": "created"
+      },
+      {
+        "path": "attackers/celink_temporal_experiments/flickr_yelp/min_20_events/experiment_b/raw_ks.csv",
+        "size_bytes": 10529,
+        "modified_time_ns": 1796723030890622004,
+        "sha256": "82b269e7b664f27206be45f114dbd6c9c784ddbcfa694607a82428cf417001fe",
+        "change": "created"
+      },
+      {
+        "path": "attackers/celink_temporal_experiments/flickr_yelp/min_20_events/experiment_b/raw_wasserstein.csv",
+        "size_bytes": 10341,
+        "modified_time_ns": 1796723030900391207,
+        "sha256": "49cf5e3ac81a63d42a6c12e94a8e7cb0db19f02d6f98c7e22b74b8f87926cb9b",
+        "change": "created"
+      },
+      {
+        "path": "attackers/celink_temporal_experiments/flickr_yelp/min_20_events/experiment_c/enriched_rankings.csv",
+        "size_bytes": 18808,
+        "modified_time_ns": 1796723031511047192,
+        "sha256": "7572f99127030e1c00c54b2a60bc227ca478e55aa40897dd69954ab3e55436fc",
+        "change": "created"
+      },
+      {
+        "path": "attackers/celink_temporal_experiments/flickr_yelp/min_2_events/experiment_a/log_cvm.csv",
+        "size_bytes": 11921,
+        "modified_time_ns": 1796722994296238813,
+        "sha256": "d66a1c74bd35b752c7e86a48f5124ff4378f7b910ac8f1e6fceba5fd969d02b2",
+        "change": "created"
+      },
+      {
+        "path": "attackers/celink_temporal_experiments/flickr_yelp/min_2_events/experiment_a/log_energy.csv",
+        "size_bytes": 15971,
+        "modified_time_ns": 1796722994052214495,
+        "sha256": "1741832149b0d5e788891d274e08b8ef0fae3e2ea6cdb986a160cc745dc95992",
+        "change": "created"
+      },
+      {
+        "path": "attackers/celink_temporal_experiments/flickr_yelp/min_2_events/experiment_a/log_ks.csv",
+        "size_bytes": 14005,
+        "modified_time_ns": 1796722993964213236,
+        "sha256": "9a0893e334eafa0ab82ababe39391145423e2784008050508c71da4e27551221",
+        "change": "created"
+      },
+      {
+        "path": "attackers/celink_temporal_experiments/flickr_yelp/min_2_events/experiment_a/log_wasserstein.csv",
+        "size_bytes": 15815,
+        "modified_time_ns": 1796722994008213866,
+        "sha256": "7785a212275925b68b8c4baee2ea6e70410df1a9c5a7c55135ec6b18006db83e",
+        "change": "created"
+      },
+      {
+        "path": "attackers/celink_temporal_experiments/flickr_yelp/min_2_events/experiment_a/raw_cvm.csv",
+        "size_bytes": 11921,
+        "modified_time_ns": 1796722993853178674,
+        "sha256": "d66a1c74bd35b752c7e86a48f5124ff4378f7b910ac8f1e6fceba5fd969d02b2",
+        "change": "created"
+      },
+      {
+        "path": "attackers/celink_temporal_experiments/flickr_yelp/min_2_events/experiment_a/raw_energy.csv",
+        "size_bytes": 15901,
+        "modified_time_ns": 1796722993607208130,
+        "sha256": "e9480e2040662ba7a26f8739694b1515d7686cd726248711eec30816482b1bd2",
+        "change": "created"
+      },
+      {
+        "path": "attackers/celink_temporal_experiments/flickr_yelp/min_2_events/experiment_a/raw_ks.csv",
+        "size_bytes": 14005,
+        "modified_time_ns": 1796722993522284318,
+        "sha256": "9a0893e334eafa0ab82ababe39391145423e2784008050508c71da4e27551221",
+        "change": "created"
+      },
+      {
+        "path": "attackers/celink_temporal_experiments/flickr_yelp/min_2_events/experiment_a/raw_wasserstein.csv",
+        "size_bytes": 15101,
+        "modified_time_ns": 1796722993564207515,
+        "sha256": "1f027cb98b8ce35c8ab53ae21773d8655c7469e42751f10f393ae24adc1fdde1",
+        "change": "created"
+      },
+      {
+        "path": "attackers/celink_temporal_experiments/flickr_yelp/min_2_events/experiment_b/log_cvm.csv",
+        "size_bytes": 597180,
+        "modified_time_ns": 1796723021552608651,
+        "sha256": "ede07e824df74fa0f7ccf33c6a27bea002706ab1b6559a9557f8898d13d2b4fd",
+        "change": "created"
+      },
+      {
+        "path": "attackers/celink_temporal_experiments/flickr_yelp/min_2_events/experiment_b/log_energy.csv",
+        "size_bytes": 807931,
+        "modified_time_ns": 1796723012404477352,
+        "sha256": "53e83df9cd0601c173d0f9a87d2ff88574efed8452925790bee2abe033d1836c",
+        "change": "created"
+      },
+      {
+        "path": "attackers/celink_temporal_experiments/flickr_yelp/min_2_events/experiment_b/log_ks.csv",
+        "size_bytes": 722335,
+        "modified_time_ns": 1796723011968471099,
+        "sha256": "5a313298df58c0e28d71b67885f7a0ae08145cc0f92c08da4238801e5abe3214",
+        "change": "created"
+      },
+      {
+        "path": "attackers/celink_temporal_experiments/flickr_yelp/min_2_events/experiment_b/log_wasserstein.csv",
+        "size_bytes": 800345,
+        "modified_time_ns": 1796723012181474154,
+        "sha256": "9bb2f774fa1d7ddcbb2474744169cce7713d7cbeca2db887c803f8de264acaa7",
+        "change": "created"
+      },
+      {
+        "path": "attackers/celink_temporal_experiments/flickr_yelp/min_2_events/experiment_b/raw_cvm.csv",
+        "size_bytes": 597180,
+        "modified_time_ns": 1796723008339419065,
+        "sha256": "ede07e824df74fa0f7ccf33c6a27bea002706ab1b6559a9557f8898d13d2b4fd",
+        "change": "created"
+      },
+      {
+        "path": "attackers/celink_temporal_experiments/flickr_yelp/min_2_events/experiment_b/raw_energy.csv",
+        "size_bytes": 805283,
+        "modified_time_ns": 1796722999326289959,
+        "sha256": "738e6d5b7a4f85016ff2300cc520319e9009b91c703e5a8ad70a18e421fdede7",
+        "change": "created"
+      },
+      {
+        "path": "attackers/celink_temporal_experiments/flickr_yelp/min_2_events/experiment_b/raw_ks.csv",
+        "size_bytes": 722335,
+        "modified_time_ns": 1796722998897283819,
+        "sha256": "5a313298df58c0e28d71b67885f7a0ae08145cc0f92c08da4238801e5abe3214",
+        "change": "created"
+      },
+      {
+        "path": "attackers/celink_temporal_experiments/flickr_yelp/min_2_events/experiment_b/raw_wasserstein.csv",
+        "size_bytes": 771161,
+        "modified_time_ns": 1796722999105286796,
+        "sha256": "bdbdbec706fbc098faba8daf4380a2ed0bf3f9dccf9b42459597d03c46824a49",
+        "change": "created"
+      },
+      {
+        "path": "attackers/celink_temporal_experiments/flickr_yelp/min_2_events/experiment_c/enriched_rankings.csv",
+        "size_bytes": 1511663,
+        "modified_time_ns": 1796723030244733569,
+        "sha256": "1be5cabe529c40cf2a55aec6d7932e3724bf5257629740207bd84a411fb71ddb",
+        "change": "created"
+      },
+      {
+        "path": "attackers/celink_temporal_experiments/flickr_yelp/summary.csv",
+        "size_bytes": 6262,
+        "modified_time_ns": 1796723031521751934,
+        "sha256": "07e52d7d63d9c073ec1ebba9dbe691ee47a3878d8bc49a5fdf18fbf362c51cff",
+        "change": "created"
+      },
+      {
+        "path": "attackers/celink_temporal_experiments/flickr_yelp/summary.json",
+        "size_bytes": 13677,
+        "modified_time_ns": 1796723031511751791,
+        "sha256": "54c3afc7530183c75938e6d6c3cf5a178f632f7ba5fde6f4bca56ae597cd597f",
+        "change": "created"
+      },
+      {
+        "path": "attackers/celink_temporal_experiments/foursquare_twitter/min_20_events/experiment_a/log_cvm.csv",
+        "size_bytes": 10629,
+        "modified_time_ns": 1796723674640944374,
+        "sha256": "08ccf9c5e17c30daa00a420d0b0abd4a7ea417df917e145f8f0fa5671e7a83e4",
+        "change": "created"
+      },
+      {
+        "path": "attackers/celink_temporal_experiments/foursquare_twitter/min_20_events/experiment_a/log_energy.csv",
+        "size_bytes": 10773,
+        "modified_time_ns": 1796723674490293017,
+        "sha256": "90826f1d9fdb42aecccfa47fb57645252fc8460f5e4cdf2ac085336d7318f745",
+        "change": "created"
+      },
+      {
+        "path": "attackers/celink_temporal_experiments/foursquare_twitter/min_20_events/experiment_a/log_ks.csv",
+        "size_bytes": 10853,
+        "modified_time_ns": 1796723674367980465,
+        "sha256": "c03dd558f0182afd56acdc115c2db16f923a5fafeb06ac5aabdc65502e8b47f2",
+        "change": "created"
+      },
+      {
+        "path": "attackers/celink_temporal_experiments/foursquare_twitter/min_20_events/experiment_a/log_wasserstein.csv",
+        "size_bytes": 10641,
+        "modified_time_ns": 1796723674429356347,
+        "sha256": "b0210f21f175c32a208da9b452efa8a0bed760cc9604400a75b640b4fafd93cc",
+        "change": "created"
+      },
+      {
+        "path": "attackers/celink_temporal_experiments/foursquare_twitter/min_20_events/experiment_a/raw_cvm.csv",
+        "size_bytes": 10629,
+        "modified_time_ns": 1796723674215285476,
+        "sha256": "08ccf9c5e17c30daa00a420d0b0abd4a7ea417df917e145f8f0fa5671e7a83e4",
+        "change": "created"
+      },
+      {
+        "path": "attackers/celink_temporal_experiments/foursquare_twitter/min_20_events/experiment_a/raw_energy.csv",
+        "size_bytes": 10621,
+        "modified_time_ns": 1796723674063286552,
+        "sha256": "b25975548aee3cd60299b614e341a753c8d2c88e81fa85902d1396f619a778df",
+        "change": "created"
+      },
+      {
+        "path": "attackers/celink_temporal_experiments/foursquare_twitter/min_20_events/experiment_a/raw_ks.csv",
+        "size_bytes": 10853,
+        "modified_time_ns": 1796723673938284660,
+        "sha256": "c03dd558f0182afd56acdc115c2db16f923a5fafeb06ac5aabdc65502e8b47f2",
+        "change": "created"
+      },
+      {
+        "path": "attackers/celink_temporal_experiments/foursquare_twitter/min_20_events/experiment_a/raw_wasserstein.csv",
+        "size_bytes": 10673,
+        "modified_time_ns": 1796723674001171832,
+        "sha256": "fd98e4e63e9d4c5c37247e0b6affbbf056cbff1b94857a78ba02f9133e00b249",
+        "change": "created"
+      },
+      {
+        "path": "attackers/celink_temporal_experiments/foursquare_twitter/min_20_events/experiment_b/log_cvm.csv",
+        "size_bytes": 2668207,
+        "modified_time_ns": 1796723813924409352,
+        "sha256": "6e98a8cd65c81579a7c31e0cb9cd8e910da2c8558832a10b0f3b84115511265b",
+        "change": "created"
+      },
+      {
+        "path": "attackers/celink_temporal_experiments/foursquare_twitter/min_20_events/experiment_b/log_energy.csv",
+        "size_bytes": 2700429,
+        "modified_time_ns": 1796723785879982911,
+        "sha256": "f6051b12a735d9e5421b0651451157eec629eeae3475afc70a6104d159971e94",
+        "change": "created"
+      },
+      {
+        "path": "attackers/celink_temporal_experiments/foursquare_twitter/min_20_events/experiment_b/log_ks.csv",
+        "size_bytes": 2724527,
+        "modified_time_ns": 1796723772709782773,
+        "sha256": "2436872d6d807471f8a41b1d22972b429e51dd6c14b6d50b95311e1522d3abb6",
+        "change": "created"
+      },
+      {
+        "path": "attackers/celink_temporal_experiments/foursquare_twitter/min_20_events/experiment_b/log_wasserstein.csv",
+        "size_bytes": 2671805,
+        "modified_time_ns": 1796723779262882345,
+        "sha256": "2dbfdf0bce6484c1e7f5ce830173bc2e5615fbdc884be2ca6fcb23d978ee914e",
+        "change": "created"
+      },
+      {
+        "path": "attackers/celink_temporal_experiments/foursquare_twitter/min_20_events/experiment_b/raw_cvm.csv",
+        "size_bytes": 2668207,
+        "modified_time_ns": 1796723744704357478,
+        "sha256": "6e98a8cd65c81579a7c31e0cb9cd8e910da2c8558832a10b0f3b84115511265b",
+        "change": "created"
+      },
+      {
+        "path": "attackers/celink_temporal_experiments/foursquare_twitter/min_20_events/experiment_b/raw_energy.csv",
+        "size_bytes": 2662887,
+        "modified_time_ns": 1796723716554930403,
+        "sha256": "6922900162116b6d3e24bd0736f8509a5b88cd9f33f7209937a4dc45657b7265",
+        "change": "created"
+      },
+      {
+        "path": "attackers/celink_temporal_experiments/foursquare_twitter/min_20_events/experiment_b/raw_ks.csv",
+        "size_bytes": 2724527,
+        "modified_time_ns": 1796723703375730597,
+        "sha256": "2436872d6d807471f8a41b1d22972b429e51dd6c14b6d50b95311e1522d3abb6",
+        "change": "created"
+      },
+      {
+        "path": "attackers/celink_temporal_experiments/foursquare_twitter/min_20_events/experiment_b/raw_wasserstein.csv",
+        "size_bytes": 2676119,
+        "modified_time_ns": 1796723709943830162,
+        "sha256": "1cf58796ca246fd483e762b2bd5ace4be98b531d0d5f4e2b95cce39dcbe87e54",
+        "change": "created"
+      },
+      {
+        "path": "attackers/celink_temporal_experiments/foursquare_twitter/min_20_events/experiment_c/enriched_rankings.csv",
+        "size_bytes": 6311910,
+        "modified_time_ns": 1796723879814412625,
+        "sha256": "78dc4de0c0ea60f2ceab558222ce8b7a909269ed70397b4b7112feb1f395df6b",
+        "change": "created"
+      },
+      {
+        "path": "attackers/celink_temporal_experiments/foursquare_twitter/min_2_events/experiment_a/log_cvm.csv",
+        "size_bytes": 31608,
+        "modified_time_ns": 1796723038634854296,
+        "sha256": "0216920d0660ed9a080a5bd0d0f2cb5834d4a66093836d31e8bb68d3ac4a5787",
+        "change": "created"
+      },
+      {
+        "path": "attackers/celink_temporal_experiments/foursquare_twitter/min_2_events/experiment_a/log_energy.csv",
+        "size_bytes": 34988,
+        "modified_time_ns": 1796723038149847313,
+        "sha256": "dec954384343cba1adb60a0682447b59825e4fb754eb0fad98fdfe8147126c19",
+        "change": "created"
+      },
+      {
+        "path": "attackers/celink_temporal_experiments/foursquare_twitter/min_2_events/experiment_a/log_ks.csv",
+        "size_bytes": 33694,
+        "modified_time_ns": 1796723037777841957,
+        "sha256": "fc709094537b07430ba1244b59337cefe74c3b680586ef856aa4c95a506b0aa5",
+        "change": "created"
+      },
+      {
+        "path": "attackers/celink_temporal_experiments/foursquare_twitter/min_2_events/experiment_a/log_wasserstein.csv",
+        "size_bytes": 34466,
+        "modified_time_ns": 1796723037963844635,
+        "sha256": "ffe171953f650f5789982034e5d2af7331ca477d1406aa854e03aec6725d5056",
+        "change": "created"
+      },
+      {
+        "path": "attackers/celink_temporal_experiments/foursquare_twitter/min_2_events/experiment_a/raw_cvm.csv",
+        "size_bytes": 31608,
+        "modified_time_ns": 1796723037357835911,
+        "sha256": "0216920d0660ed9a080a5bd0d0f2cb5834d4a66093836d31e8bb68d3ac4a5787",
+        "change": "created"
+      },
+      {
+        "path": "attackers/celink_temporal_experiments/foursquare_twitter/min_2_events/experiment_a/raw_energy.csv",
+        "size_bytes": 34714,
+        "modified_time_ns": 1796723036864828815,
+        "sha256": "f79d3384f080781ce28220c2d0cd09b74d06c41231f44fc6ca38d3fc637651b4",
+        "change": "created"
+      },
+      {
+        "path": "attackers/celink_temporal_experiments/foursquare_twitter/min_2_events/experiment_a/raw_ks.csv",
+        "size_bytes": 33694,
+        "modified_time_ns": 1796723036497823532,
+        "sha256": "fc709094537b07430ba1244b59337cefe74c3b680586ef856aa4c95a506b0aa5",
+        "change": "created"
+      },
+      {
+        "path": "attackers/celink_temporal_experiments/foursquare_twitter/min_2_events/experiment_a/raw_wasserstein.csv",
+        "size_bytes": 34600,
+        "modified_time_ns": 1796723036681826180,
+        "sha256": "bba97ce06d7802a303782bfc7e3be3af0dfbf88ceebcd3e15055ed6b3b4b2edf",
+        "change": "created"
+      },
+      {
+        "path": "attackers/celink_temporal_experiments/foursquare_twitter/min_2_events/experiment_b/log_cvm.csv",
+        "size_bytes": 7948747,
+        "modified_time_ns": 1796723479988360860,
+        "sha256": "ed9ca4c500a76cb9d7c116bf84f05900c3f6dbf2066c5b845470819ce8c00707",
+        "change": "created"
+      },
+      {
+        "path": "attackers/celink_temporal_experiments/foursquare_twitter/min_2_events/experiment_b/log_energy.csv",
+        "size_bytes": 8792007,
+        "modified_time_ns": 1796723380072866605,
+        "sha256": "1da4579e520e7e584d0253badfd6f6c849913941455083ecd5f9a1461f0f8193",
+        "change": "created"
+      },
+      {
+        "path": "attackers/celink_temporal_experiments/foursquare_twitter/min_2_events/experiment_b/log_ks.csv",
+        "size_bytes": 8431595,
+        "modified_time_ns": 1796723337878238605,
+        "sha256": "999bfe9c3ada51daa54be5ecac061dfacb5befd268e614cd0756ae51cf214841",
+        "change": "created"
+      },
+      {
+        "path": "attackers/celink_temporal_experiments/foursquare_twitter/min_2_events/experiment_b/log_wasserstein.csv",
+        "size_bytes": 8673217,
+        "modified_time_ns": 1796723358951552005,
+        "sha256": "f2f748eb90064a16cb05aa12e0af8bceaaa6f59752ebc6d9b9ad902dc553ae4c",
+        "change": "created"
+      },
+      {
+        "path": "attackers/celink_temporal_experiments/foursquare_twitter/min_2_events/experiment_b/raw_cvm.csv",
+        "size_bytes": 7948747,
+        "modified_time_ns": 1796723258563063744,
+        "sha256": "ed9ca4c500a76cb9d7c116bf84f05900c3f6dbf2066c5b845470819ce8c00707",
+        "change": "created"
+      },
+      {
+        "path": "attackers/celink_temporal_experiments/foursquare_twitter/min_2_events/experiment_b/raw_energy.csv",
+        "size_bytes": 8730595,
+        "modified_time_ns": 1796723159934614631,
+        "sha256": "892543f25c7c87b5a49baa5eec90d4ffdbc71be795cadf9c8a545f28a3139225",
+        "change": "created"
+      },
+      {
+        "path": "attackers/celink_temporal_experiments/foursquare_twitter/min_2_events/experiment_b/raw_ks.csv",
+        "size_bytes": 8431595,
+        "modified_time_ns": 1796723118155005336,
+        "sha256": "999bfe9c3ada51daa54be5ecac061dfacb5befd268e614cd0756ae51cf214841",
+        "change": "created"
+      },
+      {
+        "path": "attackers/celink_temporal_experiments/foursquare_twitter/min_2_events/experiment_b/raw_wasserstein.csv",
+        "size_bytes": 8713039,
+        "modified_time_ns": 1796723139233312367,
+        "sha256": "10bc8a3856b32fa481bd52f5c89b55fadf56f88bbd797485d0611d4113b1685e",
+        "change": "created"
+      },
+      {
+        "path": "attackers/celink_temporal_experiments/foursquare_twitter/min_2_events/experiment_c/enriched_rankings.csv",
+        "size_bytes": 20444679,
+        "modified_time_ns": 1796723673293274894,
+        "sha256": "f1fa2a20a71049d237aac13d37d3fab04878964d54aedcc91af257b2d00fe2af",
+        "change": "created"
+      },
+      {
+        "path": "attackers/celink_temporal_experiments/foursquare_twitter/summary.csv",
+        "size_bytes": 6783,
+        "modified_time_ns": 1796723879823350937,
+        "sha256": "2c98bcefeb2e1f0094b84d6e0b331a6a139000bc55f593641bb49a796befe481",
+        "change": "created"
+      },
+      {
+        "path": "attackers/celink_temporal_experiments/foursquare_twitter/summary.json",
+        "size_bytes": 14198,
+        "modified_time_ns": 1796723879820412716,
+        "sha256": "6b028845eecc45f4a0f5d0ef7bbbb589052833b4921d801fb3b7fbbc0678e5c3",
+        "change": "created"
+      }
+    ],
+    "finished_at": "2026-12-08T09:57:59.866563+00:00"
+  },
+  {
+    "job": "cross_platform_xsitetraj_siamese",
+    "index": 7,
+    "started_at": "2026-12-08T09:57:59.937812+00:00",
+    "status": "completed",
+    "seconds": 7.21,
+    "error": null,
+    "traceback": null,
+    "artifacts": [
+      {
+        "path": "attackers/metrics/cross_platform_siamese_test.json",
+        "size_bytes": 151,
+        "modified_time_ns": 1796723887146173511,
+        "sha256": "94aa8afac420c0b83d266412a16e8140cbfc7313eb62ad116f8bf782545c5b84",
+        "change": "created"
+      },
+      {
+        "path": "attackers/metrics/cross_platform_siamese_validation.json",
+        "size_bytes": 164,
+        "modified_time_ns": 1796723887125141897,
+        "sha256": "2d5a403199b8ea8d2691698008590d0d5de29917f1d87bcc13292d98bb2593a6",
+        "change": "created"
+      },
+      {
+        "path": "attackers/predictions/cross_platform_siamese_test.parquet",
+        "size_bytes": 95650,
+        "modified_time_ns": 1796723887149524423,
+        "sha256": "dfac3143202f1d2d7b3a84f92c60555ab98cf1c235499262b9c64767cbc6e8c8",
+        "change": "created"
+      },
+      {
+        "path": "attackers/predictions/cross_platform_siamese_validation.parquet",
+        "size_bytes": 102725,
+        "modified_time_ns": 1796723887129524118,
+        "sha256": "a378671cb7296aff74e78c9f0bef5a1012caaf0041407f70880e5c7031da4d61",
+        "change": "created"
+      },
+      {
+        "path": "models/cross_platform_siamese.pt",
+        "size_bytes": 98783,
+        "modified_time_ns": 1796723887104825254,
+        "sha256": "f89f1c1c8ecfacd0222362ec11a436c12b0cbd51a6bd9d39a431d81b60e8d4f0",
+        "change": "created"
+      }
+    ],
+    "finished_at": "2026-12-08T09:58:07.151526+00:00"
+  },
+  {
+    "job": "cross_platform_linksocial",
+    "index": 8,
+    "started_at": "2026-12-08T09:58:07.161874+00:00",
+    "status": "completed",
+    "seconds": 116.01,
+    "error": null,
+    "traceback": null,
+    "artifacts": [
+      {
+        "path": "attackers/linksocial/catboost_feature_importance.csv",
+        "size_bytes": 1442,
+        "modified_time_ns": 1796723925117103432,
+        "sha256": "7b295f8603d52419f5b31398e98feca735be520301848cfde8d11882dd5bccd6",
+        "change": "created"
+      },
+      {
+        "path": "attackers/linksocial/comparison_summary.json",
+        "size_bytes": 3208,
+        "modified_time_ns": 1796724003169464651,
+        "sha256": "9813b6f7606a4fc12981ad087345421a92af9604ae2c699d80e6d7c724c136ce",
+        "change": "created"
+      },
+      {
+        "path": "attackers/linksocial/linksocial_catboost_metrics.json",
+        "size_bytes": 726,
+        "modified_time_ns": 1796723925101555519,
+        "sha256": "18e60e4c021482ff59e9dda4e308172226a2900ad543db15547babede5cdefbe",
+        "change": "created"
+      },
+      {
+        "path": "attackers/linksocial/linksocial_catboost_test_predictions.parquet",
+        "size_bytes": 222616,
+        "modified_time_ns": 1796723925101103188,
+        "sha256": "b1a7191468b9ae3ae34c76b7c6d7179c160af6d33c755866f37aff4d2c9b72a5",
+        "change": "created"
+      },
+      {
+        "path": "attackers/linksocial/linksocial_catboost_validation_predictions.parquet",
+        "size_bytes": 230092,
+        "modified_time_ns": 1796723925083102914,
+        "sha256": "3dbe520ea61e2d3348cd16c6d71c04bfb781858e8d1a6d2ed25273f432c99c71",
+        "change": "created"
+      },
+      {
+        "path": "attackers/linksocial/linksocial_logistic_regression_metrics.json",
+        "size_bytes": 738,
+        "modified_time_ns": 1796723904897549643,
+        "sha256": "2e30bbbcd0c03858c45317330ac2586b741cc3ed72a7792539bd3297e6ad48d6",
+        "change": "created"
+      },
+      {
+        "path": "attackers/linksocial/linksocial_logistic_regression_test_predictions.parquet",
+        "size_bytes": 223601,
+        "modified_time_ns": 1796723904895794988,
+        "sha256": "b6ec47706fd065d122f41e18a6a7e068a6d57ee542a0835c9b5f8bc0ee60857b",
+        "change": "created"
+      },
+      {
+        "path": "attackers/linksocial/linksocial_logistic_regression_validation_predictions.parquet",
+        "size_bytes": 231358,
+        "modified_time_ns": 1796723904877794714,
+        "sha256": "82698204787502a9e52ebfd9438dac382a7d8f2d31010c8b5bc6fae161c7c869",
+        "change": "created"
+      },
+      {
+        "path": "attackers/linksocial/linksocial_profile_hmm_forward_metrics.json",
+        "size_bytes": 740,
+        "modified_time_ns": 1796723966125765952,
+        "sha256": "6f4f01cf5960280925c6d9675733ae481887aaab2683678e136ec812cbcd195d",
+        "change": "created"
+      },
+      {
+        "path": "attackers/linksocial/linksocial_profile_hmm_forward_test_predictions.parquet",
+        "size_bytes": 222978,
+        "modified_time_ns": 1796723966124729386,
+        "sha256": "0886128b2782fe6ddc2c4ea719aaa6978c9ff5589566b6288c984eb73dc00692",
+        "change": "created"
+      },
+      {
+        "path": "attackers/linksocial/linksocial_profile_hmm_forward_validation_predictions.parquet",
+        "size_bytes": 230587,
+        "modified_time_ns": 1796723966095728943,
+        "sha256": "73b0fde737b0c10fcde3c5aca59ba21ef8ee73223b45b97a424839b81efdba87",
+        "change": "created"
+      },
+      {
+        "path": "attackers/linksocial/linksocial_profile_hmm_reverse_metrics.json",
+        "size_bytes": 737,
+        "modified_time_ns": 1796724003169258611,
+        "sha256": "4a8d7330d148cf044b5b0007ae8202d8d486987d4f8ecfd1ba11052f985ba276",
+        "change": "created"
+      },
+      {
+        "path": "attackers/linksocial/linksocial_profile_hmm_reverse_test_predictions.parquet",
+        "size_bytes": 223118,
+        "modified_time_ns": 1796724003168295314,
+        "sha256": "4488822aeca3d1dec988205b0387e92c7f5961c4826626c14aa799c9f9cf535a",
+        "change": "created"
+      },
+      {
+        "path": "attackers/linksocial/linksocial_profile_hmm_reverse_validation_predictions.parquet",
+        "size_bytes": 230618,
+        "modified_time_ns": 1796724003150295039,
+        "sha256": "cfc97a222020fedebd1db723a7b22e0e4143baedf7edcbd72c9a4ad5470df6ad",
+        "change": "created"
+      },
+      {
+        "path": "models/linksocial/linksocial_catboost.cbm",
+        "size_bytes": 1420176,
+        "modified_time_ns": 1796723925111103341,
+        "sha256": "28d39323152d0b59a3946901fb9d8020a60f4f84a630cfcd23ab67312e418852",
+        "change": "created"
+      },
+      {
+        "path": "models/linksocial/linksocial_catboost.joblib",
+        "size_bytes": 1515228,
+        "modified_time_ns": 1796723925064102624,
+        "sha256": "b49c3125c39252d2936351186c8e95d493e9675d8c3eaed6bdac3255b643ef7b",
+        "change": "created"
+      },
+      {
+        "path": "models/linksocial/linksocial_logistic_regression.joblib",
+        "size_bytes": 4289,
+        "modified_time_ns": 1796723904856794394,
+        "sha256": "8ed3cafbaa2700375aef485cc936649e6ec3f0b1d6557f2ee68d24a3107dc628",
+        "change": "created"
+      },
+      {
+        "path": "models/linksocial/linksocial_profile_hmm_forward.joblib",
+        "size_bytes": 1693,
+        "modified_time_ns": 1796723966078053867,
+        "sha256": "68aba0f8f5c49c059067d43088ab078b609944dd834a3b2588e1b96370b4b108",
+        "change": "created"
+      },
+      {
+        "path": "models/linksocial/linksocial_profile_hmm_reverse.joblib",
+        "size_bytes": 1661,
+        "modified_time_ns": 1796724003132332364,
+        "sha256": "820f5eba4a94841f38ce0158c5bba2e931d280bfb1fa367d0ff3c4dd8691894b",
+        "change": "created"
+      }
+    ],
+    "finished_at": "2026-12-08T10:00:03.169914+00:00"
+  },
+  {
+    "job": "multimodal_mlp",
+    "index": 9,
+    "started_at": "2026-12-08T10:00:03.183125+00:00",
+    "status": "completed",
+    "seconds": 8.52,
+    "error": null,
+    "traceback": null,
+    "artifacts": [
+      {
+        "path": "attackers/metrics/multimodal_mlp_test.json",
+        "size_bytes": 162,
+        "modified_time_ns": 1796724011698303724,
+        "sha256": "2ddbd72370de68abeacf6e7f9110b5a5563d24fedc75c15ee917d92dc6f20d7a",
+        "change": "created"
+      },
+      {
+        "path": "attackers/metrics/multimodal_mlp_validation.json",
+        "size_bytes": 150,
+        "modified_time_ns": 1796724011664311555,
+        "sha256": "ce96d00b4ed416cab410f175fc1be16ccd5e557c0435d9078dd1d27cbb0e6f61",
+        "change": "created"
+      },
+      {
+        "path": "attackers/predictions/multimodal_mlp_test.parquet",
+        "size_bytes": 16468,
+        "modified_time_ns": 1796724011698425693,
+        "sha256": "7c333b5293a77e2fc53465f60c5868eedd7eac7441cd746380977a1ae7247ecf",
+        "change": "created"
+      },
+      {
+        "path": "attackers/predictions/multimodal_mlp_validation.parquet",
+        "size_bytes": 17848,
+        "modified_time_ns": 1796724011665425189,
+        "sha256": "89f8ab17618127b6a0072a2ba36790c5884a9e4c759197a942b8148cc2687933",
+        "change": "created"
+      },
+      {
+        "path": "models/multimodal_mlp.pt",
+        "size_bytes": 60557,
+        "modified_time_ns": 1796724011629188746,
+        "sha256": "8c85db20c5d89aa8f376756ecbd935e93bf55a3ef266045cf0d666ff63bb8d4e",
+        "change": "created"
+      }
+    ],
+    "finished_at": "2026-12-08T10:00:11.701480+00:00"
+  }
+]

@@ -1,0 +1,8 @@
+{
+  "matched_identity_platform_pairs": 8579,
+  "baseline_hour_js_mean": 0.5558923938437417,
+  "protected_hour_js_mean": 0.48546720756527184,
+  "baseline_weekday_js_mean": 0.2779276115798013,
+  "protected_weekday_js_mean": 0.2539115992680074,
+  "output": "results/audit/temporal_research_suite/e4_cross_platform_cadence.csv"
+}

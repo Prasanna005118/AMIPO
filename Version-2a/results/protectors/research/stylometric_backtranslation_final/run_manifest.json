@@ -1,0 +1,78 @@
+{
+  "protector_name": "Conservative Translation-Based Stylometric Perturbation (CTSP)",
+  "method": "Fixed conservative EN-DE-EN back-translation with phrase/entity/anchor masking and multilingual embedding acceptance gate",
+  "semantic_model": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+  "input": "/home/primary-user/Desktop/AMIPO/Version-2a/data/cross_platform/linksocial/profiles.parquet",
+  "output": "/home/primary-user/Desktop/AMIPO/Version-2a/results/protectors/research/stylometric_backtranslation_final/linksocial_profiles_ctsp_protected.parquet",
+  "candidate_audit": "/home/primary-user/Desktop/AMIPO/Version-2a/results/protectors/research/stylometric_backtranslation_final/ctsp_candidate_audit.csv",
+  "manual_review": "/home/primary-user/Desktop/AMIPO/Version-2a/results/protectors/research/stylometric_backtranslation_final/ctsp_manual_review.csv",
+  "skipped_profiles_audit": "/home/primary-user/Desktop/AMIPO/Version-2a/results/protectors/research/stylometric_backtranslation_final/ctsp_skipped_profiles.csv",
+  "requested_splits": [
+    "train",
+    "validation",
+    "test"
+  ],
+  "split_counts": {
+    "train": {
+      "selected_nonempty_profiles": 13393,
+      "english_candidates": 5846,
+      "skipped_nonempty_profiles": 7547
+    },
+    "validation": {
+      "selected_nonempty_profiles": 2866,
+      "english_candidates": 1245,
+      "skipped_nonempty_profiles": 1621
+    },
+    "test": {
+      "selected_nonempty_profiles": 2897,
+      "english_candidates": 1192,
+      "skipped_nonempty_profiles": 1705
+    }
+  },
+  "thresholds": {
+    "semantic_cosine": 0.95,
+    "content_recall": 0.85,
+    "content_precision": 0.8,
+    "length_ratio": [
+      0.85,
+      1.15
+    ],
+    "repetition_ratio_max": 0.1
+  },
+  "decoding": {
+    "num_beams": 2,
+    "do_sample": false,
+    "max_length": 256
+  },
+  "seed": 42,
+  "selected_nonempty_profiles": 19156,
+  "english_candidates": 8283,
+  "skipped_nonempty_profiles": 10873,
+  "accepted_transformations": 3879,
+  "rejected_candidates": 4404,
+  "accepted_by_split": {
+    "test": 560,
+    "train": 2750,
+    "validation": 569
+  },
+  "mean_semantic_similarity_all_candidates": 0.9632571339607239,
+  "integrity": {
+    "non_bio_columns_unchanged": true,
+    "row_count_unchanged": true,
+    "split_assignments_unchanged": true,
+    "empty_bios_unchanged": true,
+    "unrequested_splits_unchanged": true
+  },
+  "evaluation_protocol": {
+    "frozen_attacker": "Train on original train split; evaluate on CTSP-protected test split.",
+    "adaptive_attacker": "Train on CTSP-protected train split; select threshold on CTSP-protected validation split; evaluate on CTSP-protected test split.",
+    "note": "This script only generates protected data and audits; it does not train or evaluate attackers."
+  },
+  "limitations": [
+    "Language detection and protected-span detection are conservative heuristics, not complete language identification or NER.",
+    "Embedding cosine is a semantic proxy, not proof of factual equivalence; accepted candidates are flagged for manual review.",
+    "The same frozen transformation and acceptance thresholds are applied to each requested split; no validation/test outcomes are used for fitting or tuning.",
+    "This is an empirical perturbation method and provides no formal differential-privacy guarantee.",
+    "The method may leave many bios unchanged due to language, length, masking, or acceptance filters."
+  ]
+}

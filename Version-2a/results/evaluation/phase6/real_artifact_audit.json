@@ -1,0 +1,504 @@
+{
+  "stage": "real_data_integrity_and_descriptive_utility",
+  "source_config": "/home/primary-user/Desktop/AMIPO/Version-2a/config/phase6_real.json",
+  "warning": "This audit does not measure attacker leakage, downstream utility, formal DP, or ILI.",
+  "results": {
+    "stylometric": {
+      "status": "audited",
+      "result": {
+        "rows": 23187,
+        "splits_unchanged": true,
+        "changed_fraction": 0.2026997886746884,
+        "mean_original_chars": 114.30068572907233,
+        "mean_protected_chars": 113.95613921593997,
+        "mean_length_ratio": 0.9960758765953903,
+        "empty_original": 4031,
+        "empty_protected": 4031
+      }
+    },
+    "metadata": {
+      "status": "audited",
+      "result": {
+        "rows": 383,
+        "labels_unchanged": true,
+        "splits_unchanged": true,
+        "feature_count": 37,
+        "mean_nrmse": 15.77500152780213,
+        "features": [
+          {
+            "feature": "gh_log_followers",
+            "comparable": true,
+            "values": 383,
+            "nrmse": 7.703110911354584,
+            "correlation": 0.12888609034013968,
+            "mae": 10.129863084565347,
+            "max_abs_change": 30.0
+          },
+          {
+            "feature": "gh_log_following",
+            "comparable": true,
+            "values": 383,
+            "nrmse": 10.069391749292022,
+            "correlation": -0.0834908104260077,
+            "mae": 10.294484100046393,
+            "max_abs_change": 30.0
+          },
+          {
+            "feature": "gh_log_public_repos",
+            "comparable": true,
+            "values": 383,
+            "nrmse": 5.708266063433718,
+            "correlation": 0.10414765958987077,
+            "mae": 7.316473372463005,
+            "max_abs_change": 20.0
+          },
+          {
+            "feature": "gh_log_public_gists",
+            "comparable": true,
+            "values": 383,
+            "nrmse": 6.109508835248116,
+            "correlation": 0.1297382438824704,
+            "mae": 6.480638581077761,
+            "max_abs_change": 20.0
+          },
+          {
+            "feature": "gh_bio_length",
+            "comparable": true,
+            "values": 383,
+            "nrmse": 130.9705788892043,
+            "correlation": 0.02004077598519665,
+            "mae": 3390.874224517605,
+            "max_abs_change": 9982.0
+          },
+          {
+            "feature": "gh_profile_completeness",
+            "comparable": true,
+            "values": 383,
+            "nrmse": 1.8384087068452588,
+            "correlation": 0.21617766568970959,
+            "mae": 0.3725099744034703,
+            "max_abs_change": 1.0
+          },
+          {
+            "feature": "gh_has_blog",
+            "comparable": true,
+            "values": 383,
+            "nrmse": 1.0258894791433262,
+            "correlation": 0.5084622485588354,
+            "mae": 0.2402088772845953,
+            "max_abs_change": 1.0
+          },
+          {
+            "feature": "gh_has_company",
+            "comparable": true,
+            "values": 383,
+            "nrmse": 0.9994202898063533,
+            "correlation": 0.511314773577495,
+            "mae": 0.2349869451697128,
+            "max_abs_change": 1.0
+          },
+          {
+            "feature": "gh_has_location",
+            "comparable": true,
+            "values": 383,
+            "nrmse": 1.1203243018014957,
+            "correlation": 0.41355144078085443,
+            "mae": 0.26370757180156656,
+            "max_abs_change": 1.0
+          },
+          {
+            "feature": "md_log_followers",
+            "comparable": true,
+            "values": 383,
+            "nrmse": 8.636717123026365,
+            "correlation": -0.02751814613274187,
+            "mae": 10.500630697797977,
+            "max_abs_change": 29.652246421051746
+          },
+          {
+            "feature": "md_log_following",
+            "comparable": true,
+            "values": 383,
+            "nrmse": 9.429451037664725,
+            "correlation": 0.032445792063467434,
+            "mae": 10.583327319608186,
+            "max_abs_change": 28.61370563888011
+          },
+          {
+            "feature": "md_log_statuses",
+            "comparable": true,
+            "values": 383,
+            "nrmse": 5.978072828437784,
+            "correlation": 0.0905284365184663,
+            "mae": 10.211946202512738,
+            "max_abs_change": 30.0
+          },
+          {
+            "feature": "md_bio_length",
+            "comparable": true,
+            "values": 383,
+            "nrmse": 41.507031514734166,
+            "correlation": 0.024037694209164552,
+            "mae": 3500.8423121821734,
+            "max_abs_change": 10000.0
+          },
+          {
+            "feature": "md_profile_completeness",
+            "comparable": true,
+            "values": 383,
+            "nrmse": 2.3811119860888303,
+            "correlation": 0.16104462141196035,
+            "mae": 0.36508473611959996,
+            "max_abs_change": 0.95
+          },
+          {
+            "feature": "md_discoverable",
+            "comparable": true,
+            "values": 383,
+            "nrmse": 1.0977798329984974,
+            "correlation": 0.4436017597725425,
+            "mae": 0.24804177545691905,
+            "max_abs_change": 1.0
+          },
+          {
+            "feature": "md_locked",
+            "comparable": true,
+            "values": 383,
+            "nrmse": 1.5852155332880153,
+            "correlation": 0.3879752389458072,
+            "mae": 0.2402088772845953,
+            "max_abs_change": 1.0
+          },
+          {
+            "feature": "followers_abs_diff",
+            "comparable": true,
+            "values": 383,
+            "nrmse": 9.220790074443896,
+            "correlation": 0.02920052143862434,
+            "mae": 10.13017368714908,
+            "max_abs_change": 30.0
+          },
+          {
+            "feature": "following_abs_diff",
+            "comparable": true,
+            "values": 383,
+            "nrmse": 7.969896452078615,
+            "correlation": 0.09451698681750348,
+            "mae": 8.91183986894822,
+            "max_abs_change": 29.948706705612448
+          },
+          {
+            "feature": "account_age_abs_diff",
+            "comparable": true,
+            "values": 383,
+            "nrmse": 2.746726100193043,
+            "correlation": 0.16325346941965838,
+            "mae": 3522.48302758971,
+            "max_abs_change": 9999.0
+          },
+          {
+            "feature": "account_age_relative_diff",
+            "comparable": true,
+            "values": 383,
+            "nrmse": 1.9247151184621072,
+            "correlation": 0.23454364868166905,
+            "mae": 0.37900404402022386,
+            "max_abs_change": 0.9979811574697174
+          },
+          {
+            "feature": "bio_length_abs_diff",
+            "comparable": true,
+            "values": 383,
+            "nrmse": 47.904305419163244,
+            "correlation": 0.018051738093041607,
+            "mae": 3154.185593977018,
+            "max_abs_change": 9998.0
+          },
+          {
+            "feature": "bio_length_relative_diff",
+            "comparable": true,
+            "values": 383,
+            "nrmse": 1.6519026411177422,
+            "correlation": 0.20668818594782373,
+            "mae": 0.3660743863138923,
+            "max_abs_change": 1.0
+          },
+          {
+            "feature": "profile_completeness_abs_diff",
+            "comparable": true,
+            "values": 383,
+            "nrmse": 2.35725422655925,
+            "correlation": 0.20421319005233998,
+            "mae": 0.3446539917914578,
+            "max_abs_change": 0.95
+          },
+          {
+            "feature": "name_similarity_ratio",
+            "comparable": true,
+            "values": 383,
+            "nrmse": 1.7622885068869398,
+            "correlation": 0.2929414830301789,
+            "mae": 0.3491819762347913,
+            "max_abs_change": 1.0
+          },
+          {
+            "feature": "name_token_jaccard",
+            "comparable": true,
+            "values": 383,
+            "nrmse": 1.8923701415978764,
+            "correlation": 0.21295651589212145,
+            "mae": 0.3343263222649657,
+            "max_abs_change": 1.0
+          },
+          {
+            "feature": "gh_has_display_name",
+            "comparable": true,
+            "values": 383,
+            "nrmse": 1.8451559391776884,
+            "correlation": 0.34105500733063027,
+            "mae": 0.25326370757180156,
+            "max_abs_change": 1.0
+          },
+          {
+            "feature": "md_has_display_name",
+            "comparable": true,
+            "values": 383,
+            "nrmse": 2.667827854035727,
+            "correlation": 0.25267924480942006,
+            "mae": 0.2506527415143603,
+            "max_abs_change": 1.0
+          },
+          {
+            "feature": "bio_tfidf_char_cosine",
+            "comparable": true,
+            "values": 383,
+            "nrmse": 3.8451862928208804,
+            "correlation": 0.15225931978190213,
+            "mae": 0.3241398456348013,
+            "max_abs_change": 1.0
+          },
+          {
+            "feature": "bio_token_jaccard",
+            "comparable": true,
+            "values": 383,
+            "nrmse": 5.126474109254811,
+            "correlation": 0.0879875637393356,
+            "mae": 0.33019542728892937,
+            "max_abs_change": 1.0
+          },
+          {
+            "feature": "gh_normalized_bio_length",
+            "comparable": true,
+            "values": 383,
+            "nrmse": 1.3190722115851539,
+            "correlation": 0.2791054349564712,
+            "mae": 30.824869560379234,
+            "max_abs_change": 123.86746910242725
+          },
+          {
+            "feature": "md_normalized_bio_length",
+            "comparable": true,
+            "values": 383,
+            "nrmse": 1.4687482299584187,
+            "correlation": 0.12597197944301292,
+            "mae": 96.68344552440645,
+            "max_abs_change": 406.0
+          },
+          {
+            "feature": "gh_external_domain_count",
+            "comparable": true,
+            "values": 383,
+            "nrmse": 86.2782410780042,
+            "correlation": 0.04726737510505714,
+            "mae": 31.895694909343792,
+            "max_abs_change": 100.0
+          },
+          {
+            "feature": "md_external_domain_count",
+            "comparable": true,
+            "values": 383,
+            "nrmse": 117.96582557070512,
+            "correlation": 0.020139458130815382,
+            "mae": 31.82816555602823,
+            "max_abs_change": 100.0
+          },
+          {
+            "feature": "gh_profile_update_age_days",
+            "comparable": true,
+            "values": 383,
+            "nrmse": 17.51332970294652,
+            "correlation": 0.06169832241796322,
+            "mae": 6239.084651674251,
+            "max_abs_change": 19999.674644765335
+          },
+          {
+            "feature": "md_last_status_age_days",
+            "comparable": true,
+            "values": 383,
+            "nrmse": 16.207412944857644,
+            "correlation": -0.027733117916217517,
+            "mae": 6822.231254903597,
+            "max_abs_change": 20001.0
+          },
+          {
+            "feature": "md_has_status_date",
+            "comparable": true,
+            "values": 383,
+            "nrmse": 2.6338448147852946,
+            "correlation": 0.20719495921013326,
+            "mae": 0.31070496083550914,
+            "max_abs_change": 1.0
+          },
+          {
+            "feature": "md_account_age_days",
+            "comparable": true,
+            "values": 383,
+            "nrmse": 13.213410017677141,
+            "correlation": 0.007724270028887562,
+            "mae": 7491.085974421194,
+            "max_abs_change": 19834.506340962176
+          }
+        ],
+        "dp_note": "This artifact audit does not establish a formal end-to-end DP guarantee. Per-field epsilon composition, adjacency, privacy unit, bounds and categorical domain require separate verification."
+      }
+    },
+    "temporal": {
+      "status": "audited",
+      "result": {
+        "sequences": 26913,
+        "timestamp_values": 2012556,
+        "changed_sequences": 26913,
+        "invalid_sequences": 0,
+        "order_violating_sequences": 0,
+        "mean_absolute_timestamp_displacement_seconds": 0.04778384641049243,
+        "p95_absolute_timestamp_displacement_seconds": 0.11743570824999999,
+        "mean_absolute_inter_event_change_seconds": 0.026268913319080007,
+        "note": "Timestamp equality is checked exactly in integer nanoseconds; no floating-point allclose tolerance is used."
+      }
+    },
+    "behavioral": {
+      "status": "audited",
+      "result": {
+        "status": "audited",
+        "sequences": 26913,
+        "valid_values": 16100448,
+        "changed_sequences": 26913,
+        "shape_errors": 0,
+        "invalid_sequences": 0,
+        "mean_absolute_change": 0.6541521141968206,
+        "rmse": 2.5057571575830675,
+        "max_absolute_change": 91.60605465600386,
+        "per_dimension": [
+          {
+            "dimension": 0,
+            "comparable": true,
+            "values": 2012556,
+            "nrmse": 0.15117746570339488,
+            "correlation": 0.9885729547702872,
+            "mae": 0.6886248516280347,
+            "max_abs_change": 33.828515907235335
+          },
+          {
+            "dimension": 1,
+            "comparable": true,
+            "values": 2012556,
+            "nrmse": 0.13455525733542867,
+            "correlation": 0.9909474513546335,
+            "mae": 3.0001538556267273,
+            "max_abs_change": 91.60605465600386
+          },
+          {
+            "dimension": 2,
+            "comparable": true,
+            "values": 2012556,
+            "nrmse": 0.22739571146823603,
+            "correlation": 0.9741461581305096,
+            "mae": 0.13445085828087056,
+            "max_abs_change": 2.142043905034825
+          },
+          {
+            "dimension": 3,
+            "comparable": true,
+            "values": 2012556,
+            "nrmse": 0.2312267271418574,
+            "correlation": 0.9732678384080392,
+            "mae": 0.1216849716108787,
+            "max_abs_change": 2.2785854345484924
+          },
+          {
+            "dimension": 4,
+            "comparable": true,
+            "values": 2012556,
+            "nrmse": 0.2277374862642462,
+            "correlation": 0.9740709085494912,
+            "mae": 0.1319097435430162,
+            "max_abs_change": 2.474691179736773
+          },
+          {
+            "dimension": 5,
+            "comparable": true,
+            "values": 2012556,
+            "nrmse": 0.2314185435125191,
+            "correlation": 0.9732269021446969,
+            "mae": 0.13136945204089706,
+            "max_abs_change": 2.7735239817885273
+          },
+          {
+            "dimension": 6,
+            "comparable": true,
+            "values": 2012556,
+            "nrmse": 0.22709719285080573,
+            "correlation": 0.9742134324996431,
+            "mae": 0.5217479388637276,
+            "max_abs_change": 4.913260931240149
+          },
+          {
+            "dimension": 7,
+            "comparable": true,
+            "values": 2012556,
+            "nrmse": 0.21615469039333213,
+            "correlation": 0.9766455118569681,
+            "mae": 0.5032752419803594,
+            "max_abs_change": 3.559794934624248
+          }
+        ],
+        "splits_unchanged": null
+      }
+    },
+    "cross_platform": {
+      "status": "audited",
+      "result": {
+        "pairs": 51474,
+        "labels_unchanged": true,
+        "splits_unchanged": true,
+        "representation_dim": 32,
+        "finite_endpoint_values": true,
+        "mean_endpoint_norm": 36.198232180039625,
+        "mean_pair_distance": 39.87639736503148,
+        "platform_pair_counts": {
+          "facebook_twitter": 23160,
+          "foursquare_twitter": 18714,
+          "facebook_foursquare": 9600
+        },
+        "note": "Original raw endpoint feature dimensions differ from learned protected embedding dimensions. Direct per-column NRMSE is invalid; use same-split downstream pair attacker and ranking/verification utility."
+      }
+    },
+    "multimodal": {
+      "status": "audited",
+      "result": {
+        "rows": 27607,
+        "splits_unchanged": true,
+        "dimensions": 32,
+        "finite": true,
+        "mean_vector_norm": 2438045.265482412,
+        "mean_dimension_std": 231252.25758872315,
+        "split_counts": {
+          "train": 19334,
+          "validation": 4181,
+          "test": 4092
+        },
+        "note": "A learned embedding is not column-aligned with raw modality features. Utility must be evaluated using a downstream task on held-out identities."
+      }
+    }
+  }
+}

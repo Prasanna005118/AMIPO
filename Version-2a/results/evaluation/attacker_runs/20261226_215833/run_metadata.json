@@ -1,0 +1,84 @@
+{
+  "run_id": "20261226_215833",
+  "started_at": "2026-12-26T16:28:33.959842+00:00",
+  "project_root": "/home/primary-user/Desktop/AMIPO/Version-2a",
+  "quick_mode": false,
+  "full_run": true,
+  "expected_job_count": 10,
+  "jobs": [
+    {
+      "job": "stylometric_linksocial",
+      "status": "completed",
+      "seconds": 77.21,
+      "artifact_count": 9,
+      "error": null
+    },
+    {
+      "job": "metadata",
+      "status": "completed",
+      "seconds": 0.85,
+      "artifact_count": 15,
+      "error": null
+    },
+    {
+      "job": "temporal_gru",
+      "status": "completed",
+      "seconds": 95.52,
+      "artifact_count": 5,
+      "error": null
+    },
+    {
+      "job": "behavioural_xsitetraj_hmm",
+      "status": "completed",
+      "seconds": 136.61,
+      "artifact_count": 5,
+      "error": null
+    },
+    {
+      "job": "behavioural_celink_hmm",
+      "status": "failed",
+      "seconds": 0.0,
+      "artifact_count": 0,
+      "error": "FileNotFoundError('CELink dataset folder not found: /home/primary-user/Desktop/AMIPO/Version-2a/flickr_yelp')"
+    },
+    {
+      "job": "behavioural_celink_temporal_fingerprints",
+      "status": "failed",
+      "seconds": 0.0,
+      "artifact_count": 0,
+      "error": "FileNotFoundError(PosixPath('/home/primary-user/Desktop/AMIPO/Version-2a/flickr_yelp'))"
+    },
+    {
+      "job": "cross_platform_xsitetraj_siamese",
+      "status": "completed",
+      "seconds": 6.95,
+      "artifact_count": 5,
+      "error": null
+    },
+    {
+      "job": "cross_platform_linksocial",
+      "status": "completed",
+      "seconds": 100.81,
+      "artifact_count": 19,
+      "error": null
+    },
+    {
+      "job": "xsitetraj_temporal_fingerprints",
+      "status": "completed",
+      "seconds": 15.33,
+      "artifact_count": 4,
+      "error": null
+    },
+    {
+      "job": "multimodal_mlp",
+      "status": "completed",
+      "seconds": 7.75,
+      "artifact_count": 5,
+      "error": null
+    }
+  ],
+  "finished_at": "2026-12-26T16:35:55.500934+00:00",
+  "completed_jobs": 8,
+  "failed_jobs": 2,
+  "all_jobs_completed": false
+}

@@ -1,0 +1,1104 @@
+===== PROJECT STRUCTURE =====
+attackers/behavioural/attacker.py
+attackers/behavioural/celink_attacker.py
+attackers/behavioural/celink_temporal_experiments.py
+attackers/behavioural/celink_temporal_fingerprints.py
+attackers/behavioural/__init__.py
+attackers/behavioural/raw_attacker.py
+attackers/behavioural/temporal_fingerprints/catboost_attacker.py
+attackers/behavioural/temporal_fingerprints/dataset.py
+attackers/behavioural/temporal_fingerprints/distance_baselines.py
+attackers/behavioural/temporal_fingerprints/features.py
+attackers/behavioural/temporal_fingerprints/__init__.py
+attackers/behavioural/temporal_fingerprints/ks_attacker.py
+attackers/behavioural/temporal_fingerprints/pair_builder.py
+attackers/behavioural/temporal_fingerprints/splits.py
+attackers/common.py
+attackers/cross_platform/attacker.py
+attackers/cross_platform/__init__.py
+attackers/cross_platform/linksocial_attacker.py
+attackers/cross_platform/linksocial_pipeline.py
+attackers/__init__.py
+attackers/metadata/attacker.py
+attackers/metadata/__init__.py
+attackers/multimodal/attacker.py
+attackers/multimodal/__init__.py
+attackers/stylometric/attacker.py
+attackers/stylometric/__init__.py
+attackers/stylometric/linksocial_attacker.py
+attackers/temporal/attacker.py
+attackers/temporal/__init__.py
+attackers/temporal/www13/__init__.py
+attackers/temporal/www13/run.py
+config/amipo_pipeline.json
+config/phase6_artifacts.json
+config/phase6_multimodal.example.json
+config/phase6_multimodal.json
+config/phase6_predictions.json
+config/phase6_real.json
+config/research_protectors.yaml
+data/cross_platform/linksocial/linksocial_schema.json
+data/cross_platform/linksocial/manifest.json
+data/cross_platform/xsitetraj_schema.json
+data/dataset_manifest.json
+data/dataset_registry.py
+data/external/www13/extraction_summary.json
+data/__init__.py
+data/stylometric/discord_schema.json
+data/stylometric/pan20_schema.json
+data/unified_loader.py
+protectors/base.py
+protectors/__init__.py
+protectors/numeric.py
+protectors/research/adversarial_multiclass.py
+protectors/research/behavioral_sequence.py
+protectors/research/cross_platform_adversarial.py
+protectors/research/delink_inspired.py
+protectors/research/fasp.py
+protectors/research/fasp_v2_1.py
+protectors/research/fasp_v2.py
+protectors/research/identity_compartmentalization/__init__.py
+protectors/research/identity_compartmentalization/run_experiments.py
+protectors/research/__init__.py
+protectors/research/metadata_ldp.py
+protectors/research/multimodal_adversarial.py
+protectors/research/stylometric_average.py
+protectors/research/temporal_correlated.py
+protectors/research/text_anonymizer.py
+protectors/v1/behavioral.py
+protectors/v1/config_behavioral.json
+protectors/v1/config_cross_platform.json
+protectors/v1/config_metadata.json
+protectors/v1/config_temporal.json
+protectors/v1/config_text.json
+protectors/v1/cross_platform.py
+protectors/v1/__init__.py
+protectors/v1/metadata.py
+protectors/v1/multimodal.py
+protectors/v1/temporal.py
+protectors/v1/text.py
+protectors/v2/run_field_aware_protector.py
+scripts/analyze_behavioural_lengths.py
+scripts/analyze_behavioural_platform_pairs.py
+scripts/audit_cross_platform_cadence.py
+scripts/audit_fasp_candidates.py
+scripts/audit_lexpanded_bio_candidates.py
+scripts/audit_model_datasets.py
+scripts/audit_stylometric_datasets.py
+scripts/audit_stylometric_leakage.py
+scripts/audit_temporal_protection.py
+scripts/audit_www13_overlap.py
+scripts/audit_www13_shared_activity.py
+scripts/audit_www13_temporal.py
+scripts/build_temporal_protected_features.py
+scripts/calculate_full_ili.py
+scripts/calculate_ili.py
+scripts/calculate_ili_with_metadata.py
+scripts/compare_behavioural_catboost.py
+scripts/compare_behavioural_logistic.py
+scripts/compare_behavioural_models.py
+scripts/consolidate_datasets.py
+scripts/controlled_behavioural_comparison.py
+scripts/diagnose_fasp_v2.py
+scripts/evaluate_classification_baselines.py
+scripts/evaluate_ctsp_linkability.py
+scripts/evaluate_delink.py
+scripts/evaluate_lexpanded_coverage.py
+scripts/evaluate_linksocial_ablation.py
+scripts/evaluate_linksocial_lofo.py
+scripts/evaluate_metadata_fa_ldp.py
+scripts/evaluate_ranking_artifacts.py
+scripts/evaluate_stylometric_average_privacy.py
+scripts/evaluate_stylometric_linkability_v2.py
+scripts/evaluate_stylometric_linksocial.py
+scripts/evaluate_temporal_all.py
+scripts/evaluate_temporal_ar1_gru_ablation.py
+scripts/evaluate_temporal_ar1_gru.py
+scripts/evaluate_temporal_fingerprints.py
+scripts/evaluate_temporal_matp_v3_gru.py
+scripts/evaluate_temporal_protection_paired.py
+scripts/evaluate_xsitetraj_siamese_matched.py
+scripts/extract_lexpanded_lexical_pairs.py
+scripts/finalize_phase8.py
+scripts/inspect_celink_ground_truth.py
+scripts/inspect_celink_pair_coverage.py
+scripts/inspect_discord_duplicate_vectors.py
+scripts/inspect_discord_mixed_records.py
+scripts/prepare_linksocial.py
+scripts/prepare_www13_targeted.py
+scripts/prepare_xsitetraj_sequences.py
+scripts/protect_research.py
+scripts/protect_temporal_gap_reorder.py
+scripts/protect_temporal_grid.py
+scripts/protect_v1.py
+scripts/run_all_temporal.py
+scripts/run_amipo.py
+scripts/run_attackers.py
+scripts/run_balanced_ic.py
+scripts/run_fasp_combinations.py
+scripts/run_fasp.py
+scripts/run_fasp_v2_1.py
+scripts/run_fasp_v2.py
+scripts/run_fasp_v3.py
+scripts/run_identity_protection.py
+scripts/run_metadata_fa_ldp.py
+scripts/run_pbt_steps.py
+scripts/run_phase8_attackers.py
+scripts/run_phase8_evaluation.py
+scripts/run_research_protectors.py
+scripts/run_stylometric_average.py
+scripts/run_stylometric_backtranslation_final.py
+scripts/run_stylometric_backtranslation.py
+scripts/run_stylometric_backtranslation_v2.py
+scripts/run_stylometric_backtranslation_v3.py
+scripts/run_stylometric_v2.py
+scripts/run_temporal_matp.py
+scripts/run_temporal_matp_v2.py
+scripts/run_temporal_matp_v3.py
+scripts/run_temporal_stochastic_shift.py
+scripts/run_xsitetraj_temporal_fingerprints.py
+scripts/select_attacker_configs.py
+scripts/shuffle_temporal_diagnostics.py
+scripts/temporal_common.py
+scripts/test_pbt_translation.py
+scripts/test_stylometric_v2.py
+scripts/train_adversarial_temporal.py
+scripts/validate_linksocial_bigrams.py
+scripts/verify_discord_duplicates.py
+
+===== PIPELINE CONFIGURATION =====
+{
+  "project_name": "AMIPO Version-2a",
+  "log_dir": "results/pipeline_runs",
+  "execution_policy": {
+    "protectors_enabled_by_default": false,
+    "existing_phase7_artifacts_are_immutable_inputs": true,
+    "full_mode_runs_enabled_evaluation_stages_only": true,
+    "note": "No protector, dataset-preparation, Phase 4 attacker-training, or Phase 8 adaptive-attacker-training stage is enabled by default."
+  },
+  "stages": [
+    {
+      "id": "identity_compartmentalization",
+      "group": "protection",
+      "enabled": false,
+      "description": "Historical Phase 7 IC experiment; disabled to preserve completed outputs.",
+      "command": [
+        "{python}",
+        "scripts/run_identity_protection.py",
+        "--experiment",
+        "all"
+      ],
+      "requires": [
+        "data/cross_platform/linksocial/profiles.parquet",
+        "data/cross_platform/linksocial/identity_pairs.parquet",
+        "data/cross_platform/linksocial/pair_features.parquet"
+      ],
+      "outputs": [
+        "results/protectors/identity_compartmentalization/comparison_summary.json"
+      ],
+      "depends_on": []
+    },
+    {
+      "id": "research_protectors",
+      "group": "protection",
+      "enabled": false,
+      "description": "Six Phase 7 protector integrations; disabled because Phase 7 outputs already exist.",
+      "command": [
+        "{python}",
+        "scripts/run_research_protectors.py"
+      ],
+      "requires": [
+        "config/research_protectors.yaml"
+      ],
+      "outputs": [
+        "results/protectors/research/run_manifest.json"
+      ],
+      "depends_on": []
+    },
+    {
+      "id": "attacker_suite",
+      "group": "attackers",
+      "enabled": false,
+      "description": "Phase 4 baseline generation; disabled to prevent accidental retraining/overwriting.",
+      "command": [
+        "{python}",
+        "scripts/run_attackers.py"
+      ],
+      "requires": [],
+      "outputs": [
+        "results/attackers/run_summary.json"
+      ],
+      "depends_on": []
+    },
+    {
+      "id": "phase8_adaptive_attackers",
+      "group": "attackers",
+      "enabled": false,
+      "description": "Adaptive Phase 8 training already completed; run manually only when a deliberate repeat-seed experiment is intended.",
+      "command": [
+        "{python}",
+        "scripts/run_phase8_attackers.py"
+      ],
+      "requires": [
+        "results/protectors/research/behavioral/xsitetraj_gru_behavioral_protected.parquet",
+        "results/protectors/research/multimodal/xsitetraj_multimodal_representations_protected.parquet",
+        "results/protectors/research/cross_platform/linksocial_pair_features_ic_protected.parquet"
+      ],
+      "outputs": [
+        "results/evaluation/phase8/attackers/phase8_adaptive_attacker_suite.json"
+      ],
+      "depends_on": []
+    },
+    {
+      "id": "metadata_fa_ldp_adaptive",
+      "group": "evaluation",
+      "enabled": true,
+      "description": "Evaluate already-saved metadata attacker models; does not rerun FA-LDP protector or train models.",
+      "command": [
+        "{python}",
+        "scripts/evaluate_metadata_fa_ldp.py",
+        "--project-root",
+        "."
+      ],
+      "requires": [
+        "data/metadata/metadata_v2.csv",
+        "results/protectors/research/metadata_fa_ldp/repeats/seed_11/models/original_baseline/catboost.cbm",
+        "results/protectors/research/metadata_fa_ldp/repeats/seed_11/models/original_baseline/logistic_regression.joblib",
+        "results/protectors/research/metadata_fa_ldp/repeats/seed_11/models/original_baseline/random_forest.joblib",
+        "results/protectors/research/metadata_fa_ldp/repeats/seed_11/models/fa_ldp_eps_0.5/catboost.cbm",
+        "results/protectors/research/metadata_fa_ldp/repeats/seed_11/models/fa_ldp_eps_0.5/logistic_regression.joblib",
+        "results/protectors/research/metadata_fa_ldp/repeats/seed_11/models/fa_ldp_eps_0.5/random_forest.joblib",
+        "results/protectors/research/metadata_fa_ldp/repeats/seed_11/fa_ldp_eps_0.5/metadata_v2_protected.csv",
+        "results/protectors/research/metadata_fa_ldp/repeats/seed_11/models/fa_ldp_eps_1/catboost.cbm",
+        "results/protectors/research/metadata_fa_ldp/repeats/seed_11/models/fa_ldp_eps_1/logistic_regression.joblib",
+        "results/protectors/research/metadata_fa_ldp/repeats/seed_11/models/fa_ldp_eps_1/random_forest.joblib",
+        "results/protectors/research/metadata_fa_ldp/repeats/seed_11/fa_ldp_eps_1/metadata_v2_protected.csv",
+        "results/protectors/research/metadata_fa_ldp/repeats/seed_11/models/fa_ldp_eps_2/catboost.cbm",
+        "results/protectors/research/metadata_fa_ldp/repeats/seed_11/models/fa_ldp_eps_2/logistic_regression.joblib",
+        "results/protectors/research/metadata_fa_ldp/repeats/seed_11/models/fa_ldp_eps_2/random_forest.joblib",
+        "results/protectors/research/metadata_fa_ldp/repeats/seed_11/fa_ldp_eps_2/metadata_v2_protected.csv",
+        "results/protectors/research/metadata_fa_ldp/repeats/seed_22/models/original_baseline/catboost.cbm",
+        "results/protectors/research/metadata_fa_ldp/repeats/seed_22/models/original_baseline/logistic_regression.joblib",
+        "results/protectors/research/metadata_fa_ldp/repeats/seed_22/models/original_baseline/random_forest.joblib",
+        "results/protectors/research/metadata_fa_ldp/repeats/seed_22/models/fa_ldp_eps_0.5/catboost.cbm",
+        "results/protectors/research/metadata_fa_ldp/repeats/seed_22/models/fa_ldp_eps_0.5/logistic_regression.joblib",
+        "results/protectors/research/metadata_fa_ldp/repeats/seed_22/models/fa_ldp_eps_0.5/random_forest.joblib",
+        "results/protectors/research/metadata_fa_ldp/repeats/seed_22/fa_ldp_eps_0.5/metadata_v2_protected.csv",
+        "results/protectors/research/metadata_fa_ldp/repeats/seed_22/models/fa_ldp_eps_1/catboost.cbm",
+        "results/protectors/research/metadata_fa_ldp/repeats/seed_22/models/fa_ldp_eps_1/logistic_regression.joblib",
+        "results/protectors/research/metadata_fa_ldp/repeats/seed_22/models/fa_ldp_eps_1/random_forest.joblib",
+        "results/protectors/research/metadata_fa_ldp/repeats/seed_22/fa_ldp_eps_1/metadata_v2_protected.csv",
+        "results/protectors/research/metadata_fa_ldp/repeats/seed_22/models/fa_ldp_eps_2/catboost.cbm",
+        "results/protectors/research/metadata_fa_ldp/repeats/seed_22/models/fa_ldp_eps_2/logistic_regression.joblib",
+        "results/protectors/research/metadata_fa_ldp/repeats/seed_22/models/fa_ldp_eps_2/random_forest.joblib",
+        "results/protectors/research/metadata_fa_ldp/repeats/seed_22/fa_ldp_eps_2/metadata_v2_protected.csv",
+        "results/protectors/research/metadata_fa_ldp/repeats/seed_33/models/original_baseline/catboost.cbm",
+        "results/protectors/research/metadata_fa_ldp/repeats/seed_33/models/original_baseline/logistic_regression.joblib",
+        "results/protectors/research/metadata_fa_ldp/repeats/seed_33/models/original_baseline/random_forest.joblib",
+        "results/protectors/research/metadata_fa_ldp/repeats/seed_33/models/fa_ldp_eps_0.5/catboost.cbm",
+        "results/protectors/research/metadata_fa_ldp/repeats/seed_33/models/fa_ldp_eps_0.5/logistic_regression.joblib",
+        "results/protectors/research/metadata_fa_ldp/repeats/seed_33/models/fa_ldp_eps_0.5/random_forest.joblib",
+        "results/protectors/research/metadata_fa_ldp/repeats/seed_33/fa_ldp_eps_0.5/metadata_v2_protected.csv",
+        "results/protectors/research/metadata_fa_ldp/repeats/seed_33/models/fa_ldp_eps_1/catboost.cbm",
+        "results/protectors/research/metadata_fa_ldp/repeats/seed_33/models/fa_ldp_eps_1/logistic_regression.joblib",
+        "results/protectors/research/metadata_fa_ldp/repeats/seed_33/models/fa_ldp_eps_1/random_forest.joblib",
+        "results/protectors/research/metadata_fa_ldp/repeats/seed_33/fa_ldp_eps_1/metadata_v2_protected.csv",
+        "results/protectors/research/metadata_fa_ldp/repeats/seed_33/models/fa_ldp_eps_2/catboost.cbm",
+        "results/protectors/research/metadata_fa_ldp/repeats/seed_33/models/fa_ldp_eps_2/logistic_regression.joblib",
+        "results/protectors/research/metadata_fa_ldp/repeats/seed_33/models/fa_ldp_eps_2/random_forest.joblib",
+        "results/protectors/research/metadata_fa_ldp/repeats/seed_33/fa_ldp_eps_2/metadata_v2_protected.csv",
+        "results/protectors/research/metadata_fa_ldp/repeats/seed_44/models/original_baseline/catboost.cbm",
+        "results/protectors/research/metadata_fa_ldp/repeats/seed_44/models/original_baseline/logistic_regression.joblib",
+        "results/protectors/research/metadata_fa_ldp/repeats/seed_44/models/original_baseline/random_forest.joblib",
+        "results/protectors/research/metadata_fa_ldp/repeats/seed_44/models/fa_ldp_eps_0.5/catboost.cbm",
+        "results/protectors/research/metadata_fa_ldp/repeats/seed_44/models/fa_ldp_eps_0.5/logistic_regression.joblib",
+        "results/protectors/research/metadata_fa_ldp/repeats/seed_44/models/fa_ldp_eps_0.5/random_forest.joblib",
+        "results/protectors/research/metadata_fa_ldp/repeats/seed_44/fa_ldp_eps_0.5/metadata_v2_protected.csv",
+        "results/protectors/research/metadata_fa_ldp/repeats/seed_44/models/fa_ldp_eps_1/catboost.cbm",
+        "results/protectors/research/metadata_fa_ldp/repeats/seed_44/models/fa_ldp_eps_1/logistic_regression.joblib",
+        "results/protectors/research/metadata_fa_ldp/repeats/seed_44/models/fa_ldp_eps_1/random_forest.joblib",
+        "results/protectors/research/metadata_fa_ldp/repeats/seed_44/fa_ldp_eps_1/metadata_v2_protected.csv",
+        "results/protectors/research/metadata_fa_ldp/repeats/seed_44/models/fa_ldp_eps_2/catboost.cbm",
+        "results/protectors/research/metadata_fa_ldp/repeats/seed_44/models/fa_ldp_eps_2/logistic_regression.joblib",
+        "results/protectors/research/metadata_fa_ldp/repeats/seed_44/models/fa_ldp_eps_2/random_forest.joblib",
+        "results/protectors/research/metadata_fa_ldp/repeats/seed_44/fa_ldp_eps_2/metadata_v2_protected.csv",
+        "results/protectors/research/metadata_fa_ldp/repeats/seed_55/models/original_baseline/catboost.cbm",
+        "results/protectors/research/metadata_fa_ldp/repeats/seed_55/models/original_baseline/logistic_regression.joblib",
+        "results/protectors/research/metadata_fa_ldp/repeats/seed_55/models/original_baseline/random_forest.joblib",
+        "results/protectors/research/metadata_fa_ldp/repeats/seed_55/models/fa_ldp_eps_0.5/catboost.cbm",
+        "results/protectors/research/metadata_fa_ldp/repeats/seed_55/models/fa_ldp_eps_0.5/logistic_regression.joblib",
+        "results/protectors/research/metadata_fa_ldp/repeats/seed_55/models/fa_ldp_eps_0.5/random_forest.joblib",
+        "results/protectors/research/metadata_fa_ldp/repeats/seed_55/fa_ldp_eps_0.5/metadata_v2_protected.csv",
+        "results/protectors/research/metadata_fa_ldp/repeats/seed_55/models/fa_ldp_eps_1/catboost.cbm",
+        "results/protectors/research/metadata_fa_ldp/repeats/seed_55/models/fa_ldp_eps_1/logistic_regression.joblib",
+        "results/protectors/research/metadata_fa_ldp/repeats/seed_55/models/fa_ldp_eps_1/random_forest.joblib",
+        "results/protectors/research/metadata_fa_ldp/repeats/seed_55/fa_ldp_eps_1/metadata_v2_protected.csv",
+        "results/protectors/research/metadata_fa_ldp/repeats/seed_55/models/fa_ldp_eps_2/catboost.cbm",
+        "results/protectors/research/metadata_fa_ldp/repeats/seed_55/models/fa_ldp_eps_2/logistic_regression.joblib",
+        "results/protectors/research/metadata_fa_ldp/repeats/seed_55/models/fa_ldp_eps_2/random_forest.joblib",
+        "results/protectors/research/metadata_fa_ldp/repeats/seed_55/fa_ldp_eps_2/metadata_v2_protected.csv"
+      ],
+      "outputs": [
+        "results/evaluation/phase8/metadata_fa_ldp_adaptive/metadata_adaptive_summary.csv",
+        "results/evaluation/phase8/metadata_fa_ldp_adaptive/metadata_adaptive_report.json"
+      ],
+      "depends_on": []
+    },
+    {
+      "id": "phase8_diagnostics",
+      "group": "evaluation",
+      "enabled": true,
+      "description": "Generate diagnostics from existing Phase 7/8 artifacts; no protector or attacker training.",
+      "command": [
+        "{python}",
+        "scripts/run_phase8_evaluation.py",
+        "--project-root",
+        "."
+      ],
+      "requires": [
+        "results/evaluation/phase8/attackers/phase8_adaptive_attacker_suite.json"
+      ],
+      "outputs": [
+        "results/evaluation/phase8/phase8_report.json",
+        "results/evaluation/phase8/PHASE8_REPORT.md",
+        "results/evaluation/phase8/phase8_utility_summary.csv"
+      ],
+      "depends_on": [
+        "phase8_adaptive_attackers"
+      ]
+    },
+    {
+      "id": "temporal_paired_evaluation",
+      "group": "evaluation",
+      "enabled": false,
+      "description": "Optional paired temporal query evaluation; disabled until explicitly approved.",
+      "command": [
+        "{python}",
+        "scripts/evaluate_temporal_protection_paired.py",
+        "--original",
+        "data/sequences/xsitetraj_gru.parquet",
+        "--protected",
+        "results/protectors/research/temporal/xsitetraj_gru_temporal_protected.parquet",
+        "--output",
+        "results/evaluation/phase8/temporal_paired_full"
+      ],
+      "requires": [
+        "data/sequences/xsitetraj_gru.parquet",
+        "results/protectors/research/temporal/xsitetraj_gru_temporal_protected.parquet"
+      ],
+      "outputs": [
+        "results/evaluation/phase8/temporal_paired_full/temporal_paired_query_results.csv"
+      ],
+      "depends_on": []
+    },
+    {
+      "id": "full_ili",
+      "group": "evaluation",
+      "enabled": false,
+      "description": "Temporarily gated: strict ILI now requires refreshed Phase 8 prediction files carrying pair_id/split provenance, plus a verified Phase 4 alpha_sweep row for the selected alpha. Enable only after those artifacts pass the audit.",
+      "command": [
+        "{python}",
+        "scripts/calculate_full_ili.py",
+        "--project-root",
+        ".",
+        "--temporal-query-csv",
+        "results/evaluation/phase8/temporal_paired_full/temporal_paired_query_results.csv"
+      ],
+      "requires": [
+        "results/evaluation/phase4/attacker_evaluation.json",
+        "results/evaluation/phase8/attackers/phase8_adaptive_attacker_suite.json",
+        "results/evaluation/phase8/metadata_fa_ldp_adaptive/metadata_adaptive_summary.csv",
+        "results/evaluation/phase8/temporal_paired_full/temporal_paired_query_results.csv",
+        "results/evaluation/phase8/attackers/behavioural/behavioural_original_test_predictions.parquet",
+        "results/evaluation/phase8/attackers/behavioural/behavioural_protected_test_predictions.parquet",
+        "results/evaluation/phase8/attackers/multimodal/multimodal_original_test_predictions.parquet",
+        "results/evaluation/phase8/attackers/multimodal/multimodal_protected_test_predictions.parquet"
+      ],
+      "outputs": [
+        "results/evaluation/phase8/ili_full/ili_scenario_comparison.csv"
+      ],
+      "depends_on": [
+        "metadata_fa_ldp_adaptive",
+        "phase8_adaptive_attackers",
+        "temporal_paired_evaluation"
+      ]
+    }
+  ],
+  "notes": [
+    "Full mode is safe by default: Phase 7 protectors and Phase 4/Phase 8 attacker training are disabled.",
+    "The Phase 8 adaptive attacker outputs already on disk may predate the new strict pair_id/split fields; the full ILI stage is therefore gated until refreshed artifacts are verified.",
+    "Do not enable full_ili or adaptive attacker training until the source and artifact audit confirms the local Phase 4/8 provenance."
+  ]
+}
+
+===== EXISTING RUNNER =====
+#!/usr/bin/env python3
+"""Safe, dependency-aware AMIPO pipeline runner.
+
+Protection and model-training stages are opt-in. Resume decisions are based on
+recorded stage fingerprints and output hashes, not output existence alone.
+"""
+from __future__ import annotations
+import argparse, datetime as dt, hashlib, json, shlex, subprocess, sys, time
+from pathlib import Path
+from typing import Any
+
+ROOT = Path(__file__).resolve().parents[1]
+CONFIG = ROOT / "config" / "amipo_pipeline.json"
+
+def sha256(path: Path) -> str | None:
+    if not path.is_file(): return None
+    h=hashlib.sha256()
+    with path.open("rb") as f:
+        for block in iter(lambda:f.read(1024*1024),b""): h.update(block)
+    return h.hexdigest()
+
+def load_config():
+    cfg=json.loads(CONFIG.read_text(encoding="utf-8"))
+    ids=[s["id"] for s in cfg.get("stages",[])]
+    if len(ids)!=len(set(ids)): raise ValueError("Duplicate stage IDs in pipeline config.")
+    return cfg
+
+def expand_command(command):
+    return [sys.executable if x=="{python}" else x for x in command]
+
+def stage_files(stage):
+    files=set(stage.get("requires",[]))
+    command=stage.get("command",[])
+    for token in command:
+        if isinstance(token,str) and token.endswith((".py",".yaml",".yml",".json")) and not token.startswith("{"):
+            candidate=ROOT/token
+            if candidate.exists(): files.add(token)
+    files.add("config/amipo_pipeline.json")
+    return sorted(files)
+
+def fingerprint(stage):
+    return {p:sha256(ROOT/p) for p in stage_files(stage)}
+
+def topo(stages, selected_ids):
+    byid={s["id"]:s for s in stages}
+    ordered=[]; visiting=set(); visited=set()
+    def visit(sid):
+        if sid in visited:return
+        if sid in visiting: raise ValueError(f"Dependency cycle involving {sid}")
+        if sid not in byid: raise ValueError(f"Unknown dependency stage {sid}")
+        visiting.add(sid)
+        for dep in byid[sid].get("depends_on",[]): visit(dep)
+        visiting.remove(sid); visited.add(sid)
+        if sid in selected_ids: ordered.append(byid[sid])
+    for sid in selected_ids: visit(sid)
+    return ordered
+
+def latest_manifest(log_dir):
+    files=sorted(log_dir.glob("*_manifest.json"),key=lambda p:p.stat().st_mtime,reverse=True)
+    for p in files:
+        try:return json.loads(p.read_text(encoding="utf-8"))
+        except Exception:continue
+    return {}
+
+def main():
+    ap=argparse.ArgumentParser()
+    ap.add_argument("--mode",choices=["dry-run","full","resume","evaluate"],default="dry-run")
+    ap.add_argument("--only",action="append")
+    ap.add_argument("--force",action="store_true")
+    ap.add_argument("--allow-incomplete",action="store_true")
+    ap.add_argument("--allow-protector-reruns",action="store_true",
+                    help="Explicitly permit enabled protection stages to execute.")
+    ap.add_argument("--allow-attacker-training",action="store_true",
+                    help="Explicitly permit enabled attacker-training stages to execute.")
+    args=ap.parse_args()
+    cfg=load_config(); stages=cfg["stages"]; byid={s["id"]:s for s in stages}
+    if args.only:
+        unknown=set(args.only)-set(byid)
+        if unknown: raise SystemExit(f"Unknown stage IDs: {sorted(unknown)}")
+        selected_ids=set(args.only)
+    else:
+        selected_ids={s["id"] for s in stages if s.get("enabled",True)
+                      and (args.mode!="evaluate" or s.get("group")=="evaluation")}
+    if args.mode=="evaluate":
+        selected_ids={sid for sid in selected_ids if byid[sid].get("group")=="evaluation"}
+    selected=topo(stages,selected_ids)
+    run_id=dt.datetime.now().strftime("%Y%m%d_%H%M%S")
+    log_dir=ROOT/cfg.get("log_dir","results/pipeline_runs"); log_dir.mkdir(parents=True,exist_ok=True)
+    log_path=log_dir/f"run_{run_id}.log"; manifest_path=log_dir/f"run_{run_id}_manifest.json"
+    prior=latest_manifest(log_dir)
+    prior_byid={x.get("id"):x for x in prior.get("stages",[])}
+    manifest={"project":cfg.get("project_name","AMIPO"),"run_id":run_id,
+              "started_at":dt.datetime.now().astimezone().isoformat(),"mode":args.mode,
+              "python":sys.executable,"python_version":sys.version,"cwd":str(ROOT),"stages":[]}
+    def log(msg):
+        print(msg,flush=True)
+        with log_path.open("a",encoding="utf-8") as f:f.write(msg+"\n")
+    log(f"AMIPO | mode={args.mode} | run={run_id}")
+    failures=0
+    for stage in selected:
+        sid=stage["id"]; cmd=expand_command(stage.get("command",[]))
+        required=stage.get("requires",[]); outputs=stage.get("outputs",[])
+        missing=[x for x in required if not (ROOT/x).exists()]
+        dep_errors=[]
+        for dep in stage.get("depends_on",[]):
+            dep_stage=byid[dep]
+            # Disabled prerequisites are accepted only when their declared artifacts exist.
+            if not dep_stage.get("enabled",True) and not all((ROOT/x).exists() for x in dep_stage.get("outputs",[])):
+                dep_errors.append(dep)
+            elif dep in {x["id"] for x in manifest["stages"]}:
+                prior_dep=next(x for x in manifest["stages"] if x["id"]==dep)
+                if prior_dep.get("status") not in ("success","skipped_verified"):
+                    dep_errors.append(dep)
+            elif dep_stage.get("enabled",True) and dep not in {x["id"] for x in manifest["stages"]}:
+                dep_errors.append(dep)
+        input_hashes=fingerprint(stage)
+        output_hashes={x:sha256(ROOT/x) for x in outputs}
+        entry={"id":sid,"group":stage.get("group"),"command":cmd,"requires":required,
+               "outputs":outputs,"input_sha256":input_hashes,"output_sha256_before":output_hashes}
+        if missing or dep_errors:
+            entry.update(status="blocked",missing_inputs=missing,unsatisfied_dependencies=dep_errors)
+            log(f"[BLOCKED] {sid}: missing={missing}; dependencies={dep_errors}")
+            manifest["stages"].append(entry); failures+=1
+            if not args.allow_incomplete:break
+            continue
+        if stage.get("group")=="protection" and not args.allow_protector_reruns:
+            entry.update(status="blocked_protector_safeguard")
+            log(f"[SAFEGUARD] {sid}: protection stage requires --allow-protector-reruns")
+            manifest["stages"].append(entry); failures+=1
+            if not args.allow_incomplete:break
+            continue
+        if stage.get("group")=="attackers" and not args.allow_attacker_training:
+            entry.update(status="blocked_attacker_training_safeguard")
+            log(f"[SAFEGUARD] {sid}: attacker training requires --allow-attacker-training")
+            manifest["stages"].append(entry); failures+=1
+            if not args.allow_incomplete:break
+            continue
+        if not cmd:
+            entry.update(status="blocked_no_command"); manifest["stages"].append(entry); failures+=1; continue
+        prior_stage=prior_byid.get(sid,{})
+        prior_inputs=prior_stage.get("input_sha256",{})
+        prior_outputs=prior_stage.get("output_sha256_after",{})
+        outputs_exist=bool(outputs) and all((ROOT/x).is_file() for x in outputs)
+        verified=(outputs_exist and prior_inputs==input_hashes and
+                  prior_outputs=={x:sha256(ROOT/x) for x in outputs})
+        if args.mode=="resume" and verified and not args.force:
+            entry.update(status="skipped_verified",output_sha256_after=prior_outputs)
+            log(f"[SKIP] {sid}: outputs and provenance hashes match prior manifest")
+            manifest["stages"].append(entry); continue
+
+        # Never overwrite existing artifacts without explicit approval.
+        existing_outputs = [
+            x for x in outputs
+            if (ROOT / x).exists()
+        ]
+
+        if existing_outputs and not args.force:
+            entry.update(
+                status="blocked_existing_outputs",
+                existing_outputs=existing_outputs,
+                error="Existing outputs are immutable unless --force is supplied."
+            )
+            log(
+                f"[SAFEGUARD] {sid}: existing outputs detected; "
+                f"rerun with --force only after backing them up: {existing_outputs}"
+            )
+            manifest["stages"].append(entry)
+            failures += 1
+            if not args.allow_incomplete:
+                break
+            continue
+
+        if args.mode=="dry-run":
+            entry["status"]="planned"; log("[PLAN] "+sid+": "+shlex.join(cmd))
+            manifest["stages"].append(entry); continue
+        log("[RUN] "+sid+": "+shlex.join(cmd)); started=time.perf_counter()
+        try:
+            proc=subprocess.run(cmd,cwd=ROOT,check=False)
+            entry["return_code"]=proc.returncode
+            entry["duration_seconds"]=round(time.perf_counter()-started,3)
+            missing_outputs=[x for x in outputs if not (ROOT/x).is_file()]
+            if proc.returncode==0 and not missing_outputs:
+                entry["status"]="success"
+            else:
+                entry["status"]="failed"; entry["missing_outputs"]=missing_outputs
+                entry["error"]=f"exit={proc.returncode}"
+                failures+=1
+        except Exception as exc:
+            entry.update(status="failed",error=repr(exc)); failures+=1
+        entry["output_sha256_after"]={x:sha256(ROOT/x) for x in outputs}
+        manifest["stages"].append(entry)
+        log(f"[{entry['status'].upper()}] {sid}")
+        if failures and not args.allow_incomplete:break
+    manifest["finished_at"]=dt.datetime.now().astimezone().isoformat()
+    manifest["status"]="dry_run_complete" if args.mode=="dry-run" else ("success" if not failures else "incomplete_or_failed")
+    manifest["log_file"]=str(log_path.relative_to(ROOT))
+    manifest_path.write_text(json.dumps(manifest,indent=2),encoding="utf-8")
+    log(f"Manifest: {manifest_path.relative_to(ROOT)}")
+    log(f"Final status: {manifest['status']}")
+    return 0 if not failures else 1
+
+if __name__=="__main__": raise SystemExit(main())
+
+===== ATTACKER ENTRY POINTS =====
+attackers/behavioural/attacker.py
+attackers/behavioural/celink_attacker.py
+attackers/behavioural/celink_temporal_experiments.py
+attackers/behavioural/celink_temporal_fingerprints.py
+attackers/behavioural/__init__.py
+attackers/behavioural/raw_attacker.py
+attackers/behavioural/temporal_fingerprints/catboost_attacker.py
+attackers/behavioural/temporal_fingerprints/dataset.py
+attackers/behavioural/temporal_fingerprints/distance_baselines.py
+attackers/behavioural/temporal_fingerprints/features.py
+attackers/behavioural/temporal_fingerprints/__init__.py
+attackers/behavioural/temporal_fingerprints/ks_attacker.py
+attackers/behavioural/temporal_fingerprints/pair_builder.py
+attackers/behavioural/temporal_fingerprints/splits.py
+attackers/common.py
+attackers/cross_platform/attacker.py
+attackers/cross_platform/__init__.py
+attackers/cross_platform/linksocial_attacker.py
+attackers/cross_platform/linksocial_pipeline.py
+attackers/__init__.py
+attackers/metadata/attacker.py
+attackers/metadata/__init__.py
+attackers/multimodal/attacker.py
+attackers/multimodal/__init__.py
+attackers/stylometric/attacker.py
+attackers/stylometric/__init__.py
+attackers/stylometric/linksocial_attacker.py
+attackers/temporal/attacker.py
+attackers/temporal/__init__.py
+attackers/temporal/www13/__init__.py
+attackers/temporal/www13/run.py
+scripts/evaluate_classification_baselines.py
+scripts/evaluate_ctsp_linkability.py
+scripts/evaluate_delink.py
+scripts/evaluate_lexpanded_coverage.py
+scripts/evaluate_linksocial_ablation.py
+scripts/evaluate_linksocial_lofo.py
+scripts/evaluate_metadata_fa_ldp.py
+scripts/evaluate_ranking_artifacts.py
+scripts/evaluate_stylometric_average_privacy.py
+scripts/evaluate_stylometric_linkability_v2.py
+scripts/evaluate_stylometric_linksocial.py
+scripts/evaluate_temporal_all.py
+scripts/evaluate_temporal_ar1_gru_ablation.py
+scripts/evaluate_temporal_ar1_gru.py
+scripts/evaluate_temporal_fingerprints.py
+scripts/evaluate_temporal_matp_v3_gru.py
+scripts/evaluate_temporal_protection_paired.py
+scripts/evaluate_xsitetraj_siamese_matched.py
+scripts/run_all_temporal.py
+scripts/run_amipo.py
+scripts/run_attackers.py
+scripts/run_balanced_ic.py
+scripts/run_fasp_combinations.py
+scripts/run_fasp.py
+scripts/run_fasp_v2_1.py
+scripts/run_fasp_v2.py
+scripts/run_fasp_v3.py
+scripts/run_identity_protection.py
+scripts/run_metadata_fa_ldp.py
+scripts/run_pbt_steps.py
+scripts/run_phase8_attackers.py
+scripts/run_phase8_evaluation.py
+scripts/run_research_protectors.py
+scripts/run_stylometric_average.py
+scripts/run_stylometric_backtranslation_final.py
+scripts/run_stylometric_backtranslation.py
+scripts/run_stylometric_backtranslation_v2.py
+scripts/run_stylometric_backtranslation_v3.py
+scripts/run_stylometric_v2.py
+scripts/run_temporal_matp.py
+scripts/run_temporal_matp_v2.py
+scripts/run_temporal_matp_v3.py
+scripts/run_temporal_stochastic_shift.py
+scripts/run_xsitetraj_temporal_fingerprints.py
+scripts/select_attacker_configs.py
+scripts/train_adversarial_temporal.py
+
+===== PROTECTOR ENTRY POINTS =====
+protectors/base.py
+protectors/__init__.py
+protectors/numeric.py
+protectors/research/adversarial_multiclass.py
+protectors/research/behavioral_sequence.py
+protectors/research/cross_platform_adversarial.py
+protectors/research/delink_inspired.py
+protectors/research/fasp.py
+protectors/research/fasp_v2_1.py
+protectors/research/fasp_v2.py
+protectors/research/identity_compartmentalization/__init__.py
+protectors/research/identity_compartmentalization/run_experiments.py
+protectors/research/__init__.py
+protectors/research/metadata_ldp.py
+protectors/research/multimodal_adversarial.py
+protectors/research/stylometric_average.py
+protectors/research/temporal_correlated.py
+protectors/research/text_anonymizer.py
+protectors/v1/behavioral.py
+protectors/v1/cross_platform.py
+protectors/v1/__init__.py
+protectors/v1/metadata.py
+protectors/v1/multimodal.py
+protectors/v1/temporal.py
+protectors/v1/text.py
+protectors/v2/run_field_aware_protector.py
+scripts/audit_temporal_protection.py
+scripts/build_temporal_protected_features.py
+scripts/evaluate_temporal_protection_paired.py
+scripts/protect_research.py
+scripts/protect_temporal_gap_reorder.py
+scripts/protect_temporal_grid.py
+scripts/protect_v1.py
+scripts/run_all_temporal.py
+scripts/run_amipo.py
+scripts/run_attackers.py
+scripts/run_balanced_ic.py
+scripts/run_fasp_combinations.py
+scripts/run_fasp.py
+scripts/run_fasp_v2_1.py
+scripts/run_fasp_v2.py
+scripts/run_fasp_v3.py
+scripts/run_identity_protection.py
+scripts/run_metadata_fa_ldp.py
+scripts/run_pbt_steps.py
+scripts/run_phase8_attackers.py
+scripts/run_phase8_evaluation.py
+scripts/run_research_protectors.py
+scripts/run_stylometric_average.py
+scripts/run_stylometric_backtranslation_final.py
+scripts/run_stylometric_backtranslation.py
+scripts/run_stylometric_backtranslation_v2.py
+scripts/run_stylometric_backtranslation_v3.py
+scripts/run_stylometric_v2.py
+scripts/run_temporal_matp.py
+scripts/run_temporal_matp_v2.py
+scripts/run_temporal_matp_v3.py
+scripts/run_temporal_stochastic_shift.py
+scripts/run_xsitetraj_temporal_fingerprints.py
+
+===== EVALUATION ENTRY POINTS =====
+scripts/calculate_full_ili.py
+scripts/calculate_ili.py
+scripts/calculate_ili_with_metadata.py
+scripts/evaluate_classification_baselines.py
+scripts/evaluate_ctsp_linkability.py
+scripts/evaluate_delink.py
+scripts/evaluate_lexpanded_coverage.py
+scripts/evaluate_linksocial_ablation.py
+scripts/evaluate_linksocial_lofo.py
+scripts/evaluate_metadata_fa_ldp.py
+scripts/evaluate_ranking_artifacts.py
+scripts/evaluate_stylometric_average_privacy.py
+scripts/evaluate_stylometric_linkability_v2.py
+scripts/evaluate_stylometric_linksocial.py
+scripts/evaluate_temporal_all.py
+scripts/evaluate_temporal_ar1_gru_ablation.py
+scripts/evaluate_temporal_ar1_gru.py
+scripts/evaluate_temporal_fingerprints.py
+scripts/evaluate_temporal_matp_v3_gru.py
+scripts/evaluate_temporal_protection_paired.py
+scripts/evaluate_xsitetraj_siamese_matched.py
+scripts/finalize_phase8.py
+scripts/run_phase8_attackers.py
+scripts/run_phase8_evaluation.py
+
+===== EXISTING PIPELINE RESULTS =====
+results/evaluation/temporal_stochastic_shift_gru/seed_7/protected/test_predictions.parquet
+results/evaluation/temporal_stochastic_shift_gru/seed_7/protected/validation.json
+results/evaluation/temporal_stochastic_shift_gru/seed_7/protected/validation_predictions.parquet
+results/evaluation/temporal_stochastic_shift_gru/seed_99/baseline/model.pt
+results/evaluation/temporal_stochastic_shift_gru/seed_99/baseline/test.json
+results/evaluation/temporal_stochastic_shift_gru/seed_99/baseline/test_predictions.parquet
+results/evaluation/temporal_stochastic_shift_gru/seed_99/baseline/validation.json
+results/evaluation/temporal_stochastic_shift_gru/seed_99/baseline/validation_predictions.parquet
+results/evaluation/temporal_stochastic_shift_gru/seed_99/comparison.json
+results/evaluation/temporal_stochastic_shift_gru/seed_99/protected/model.pt
+results/evaluation/temporal_stochastic_shift_gru/seed_99/protected/test.json
+results/evaluation/temporal_stochastic_shift_gru/seed_99/protected/test_predictions.parquet
+results/evaluation/temporal_stochastic_shift_gru/seed_99/protected/validation.json
+results/evaluation/temporal_stochastic_shift_gru/seed_99/protected/validation_predictions.parquet
+results/models/behavioural_hmm_enriched.joblib
+results/models/celink/celink_behavioural_flickr_yelp.joblib
+results/models/celink/celink_behavioural_foursquare_twitter.joblib
+results/models/cross_platform_siamese.pt
+results/models/linksocial/linksocial_catboost.cbm
+results/models/linksocial/linksocial_catboost.joblib
+results/models/linksocial/linksocial_logistic_regression.joblib
+results/models/linksocial/linksocial_profile_hmm_forward.joblib
+results/models/linksocial/linksocial_profile_hmm_reverse.joblib
+results/models/metadata_catboost.joblib
+results/models/metadata_logistic.joblib
+results/models/metadata_random_forest.joblib
+results/models/multimodal_mlp.pt
+results/models/stylometric_discord.joblib
+results/models/stylometric_pan20.joblib
+results/models/temporal_gru.pt
+results/models/xsitetraj_siamese_matched_baseline.pt
+results/models/xsitetraj_siamese_matched_protected.pt
+results/pipeline_runs/inventory/phase4_9_inventory.txt
+results/pipeline_runs/run_20261226_163455.log
+results/pipeline_runs/run_20261226_163455_manifest.json
+results/pipeline_runs/run_20261226_163504.log
+results/pipeline_runs/run_20261226_163504_manifest.json
+results/pipeline_runs/run_20261228_233844.log
+results/pipeline_runs/run_20261228_233844_manifest.json
+results/pipeline_runs/run_20261228_233851.log
+results/pipeline_runs/run_20261228_233851_manifest.json
+results/pipeline_runs/run_20261228_233950.log
+results/pipeline_runs/run_20261228_233950_manifest.json
+results/pipeline_runs/run_20261228_234527.log
+results/pipeline_runs/run_20261228_234549.log
+results/pipeline_runs/run_20261228_234549_manifest.json
+results/pipeline_runs/run_20261229_002429.log
+results/pipeline_runs/run_20261229_002429_manifest.json
+results/pipeline_runs/run_20261229_002655.log
+results/pipeline_runs/run_20261229_002655_manifest.json
+results/pipeline_runs/run_20261229_003230.log
+results/pipeline_runs/run_20261229_003230_manifest.json
+results/protectors/balanced_identity_compartmentalization/balanced_ic_candidates.csv
+results/protectors/balanced_identity_compartmentalization/balanced_ic_catboost_test.csv
+results/protectors/balanced_identity_compartmentalization/balanced_ic_summary.json
+results/protectors/balanced_identity_compartmentalization/balanced_ic_validation.csv
+results/protectors/balanced_identity_compartmentalization/platform_pair_comparison.csv
+results/protectors/delink/delink_audit_both.csv
+results/protectors/delink/delink_audit_full_name.csv
+results/protectors/delink/delink_audit_username.csv
+results/protectors/delink/delink_summary_both.json
+results/protectors/delink/delink_summary_full_name.json
+results/protectors/delink/delink_summary_username.json
+results/protectors/delink/evaluation/both/catboost.cbm
+results/protectors/delink/evaluation/both/feature_importance.csv
+results/protectors/delink/evaluation/both/metrics.json
+results/protectors/delink/evaluation/both/test_predictions.parquet
+results/protectors/delink/evaluation/both/validation_predictions.parquet
+results/protectors/delink/evaluation/delink_comparison.csv
+results/protectors/delink/evaluation/delink_evaluation_summary.json
+results/protectors/delink/evaluation/full_name/catboost.cbm
+results/protectors/delink/evaluation/full_name/feature_importance.csv
+results/protectors/delink/evaluation/full_name/metrics.json
+results/protectors/delink/evaluation/full_name/test_predictions.parquet
+results/protectors/delink/evaluation/full_name/validation_predictions.parquet
+results/protectors/delink/evaluation/original/catboost.cbm
+results/protectors/delink/evaluation/original/feature_importance.csv
+results/protectors/delink/evaluation/original/metrics.json
+results/protectors/delink/evaluation/original/test_predictions.parquet
+results/protectors/delink/evaluation/original/validation_predictions.parquet
+results/protectors/delink/evaluation/username/catboost.cbm
+results/protectors/delink/evaluation/username/feature_importance.csv
+results/protectors/delink/evaluation/username/metrics.json
+results/protectors/delink/evaluation/username/test_predictions.parquet
+results/protectors/delink/evaluation/username/validation_predictions.parquet
+results/protectors/delink/profiles_delink_both.parquet
+results/protectors/delink/profiles_delink_full_name.parquet
+results/protectors/delink/profiles_delink_username.parquet
+results/protectors/field_aware/generalize/adaptive_catboost.cbm
+results/protectors/field_aware/generalize/profiles_transformed.parquet
+results/protectors/field_aware/generalize/summary.json
+results/protectors/field_aware/generalize/transformed_pair_features.parquet
+results/protectors/field_aware/normalize/adaptive_catboost.cbm
+results/protectors/field_aware/normalize/profiles_transformed.parquet
+results/protectors/field_aware/normalize/summary.json
+results/protectors/field_aware/normalize/transformed_pair_features.parquet
+results/protectors/identity_compartmentalization/baseline_original_catboost.json
+results/protectors/identity_compartmentalization/combined_pareto_frontier.csv
+results/protectors/identity_compartmentalization/combined_summary.json
+results/protectors/identity_compartmentalization/combined_validation_search.csv
+results/protectors/identity_compartmentalization/comparison_summary.json
+results/protectors/identity_compartmentalization/ic_pareto_frontier.csv
+results/protectors/identity_compartmentalization/ic_summary.json
+results/protectors/identity_compartmentalization/ic_validation_search.csv
+results/protectors/identity_compartmentalization/sad_pareto_frontier.csv
+results/protectors/identity_compartmentalization/sad_summary.json
+results/protectors/identity_compartmentalization/sad_validation_search.csv
+results/protectors/metadata_attacker/attackers/metrics/metadata_catboost_test.json
+results/protectors/metadata_attacker/attackers/metrics/metadata_catboost_validation.json
+results/protectors/metadata_attacker/attackers/metrics/metadata_logistic_test.json
+results/protectors/metadata_attacker/attackers/metrics/metadata_logistic_validation.json
+results/protectors/metadata_attacker/attackers/metrics/metadata_random_forest_test.json
+results/protectors/metadata_attacker/attackers/metrics/metadata_random_forest_validation.json
+results/protectors/metadata_attacker/attackers/predictions/metadata_catboost_test.parquet
+results/protectors/metadata_attacker/attackers/predictions/metadata_catboost_validation.parquet
+results/protectors/metadata_attacker/attackers/predictions/metadata_logistic_test.parquet
+results/protectors/metadata_attacker/attackers/predictions/metadata_logistic_validation.parquet
+results/protectors/metadata_attacker/attackers/predictions/metadata_random_forest_test.parquet
+results/protectors/metadata_attacker/attackers/predictions/metadata_random_forest_validation.parquet
+results/protectors/metadata_attacker/models/metadata_catboost.joblib
+results/protectors/metadata_attacker/models/metadata_logistic.joblib
+results/protectors/metadata_attacker/models/metadata_random_forest.joblib
+results/protectors/research/behavioral/xsitetraj_gru_behavioral_protected.parquet
+results/protectors/research/cross_platform/identity_compartmentalization_policy.json
+results/protectors/research/cross_platform/linksocial_pair_features_ic_protected.parquet
+results/protectors/research/cross_platform/linksocial_profiles_ic_protected.parquet
+results/protectors/research/cross_platform/xsitetraj_pairs_protected.parquet
+results/protectors/research/cross_platform/xsitetraj_user_representations_protected.parquet
+results/protectors/research/fasp_combinations/bio__external_url__location.parquet
+results/protectors/research/fasp_combinations/bio__external_url__location__picture_url.parquet
+results/protectors/research/fasp_combinations/bio__external_url.parquet
+results/protectors/research/fasp_combinations/bio__external_url__picture_url.parquet
+results/protectors/research/fasp_combinations/bio__location.parquet
+results/protectors/research/fasp_combinations/bio__location__picture_url.parquet
+results/protectors/research/fasp_combinations/bio.parquet
+results/protectors/research/fasp_combinations/bio__picture_url.parquet
+results/protectors/research/fasp_combinations/combination_summary.csv
+results/protectors/research/fasp_combinations/external_url__location.parquet
+results/protectors/research/fasp_combinations/external_url__location__picture_url.parquet
+results/protectors/research/fasp_combinations/external_url.parquet
+results/protectors/research/fasp_combinations/external_url__picture_url.parquet
+results/protectors/research/fasp_combinations/full_name__bio__external_url__location.parquet
+results/protectors/research/fasp_combinations/full_name__bio__external_url__location__picture_url.parquet
+results/protectors/research/fasp_combinations/full_name__bio__external_url.parquet
+results/protectors/research/fasp_combinations/full_name__bio__external_url__picture_url.parquet
+results/protectors/research/fasp_combinations/full_name__bio__location.parquet
+results/protectors/research/fasp_combinations/full_name__bio__location__picture_url.parquet
+results/protectors/research/fasp_combinations/full_name__bio.parquet
+results/protectors/research/fasp_combinations/full_name__bio__picture_url.parquet
+results/protectors/research/fasp_combinations/full_name__external_url__location.parquet
+results/protectors/research/fasp_combinations/full_name__external_url__location__picture_url.parquet
+results/protectors/research/fasp_combinations/full_name__external_url.parquet
+results/protectors/research/fasp_combinations/full_name__external_url__picture_url.parquet
+results/protectors/research/fasp_combinations/full_name__location.parquet
+results/protectors/research/fasp_combinations/full_name__location__picture_url.parquet
+results/protectors/research/fasp_combinations/full_name.parquet
+results/protectors/research/fasp_combinations/full_name__picture_url.parquet
+results/protectors/research/fasp_combinations/location.parquet
+results/protectors/research/fasp_combinations/location__picture_url.parquet
+results/protectors/research/fasp_combinations/manifest.json
+results/protectors/research/fasp_combinations/picture_url.parquet
+results/protectors/research/fasp_combinations/username__bio__external_url__location.parquet
+results/protectors/research/fasp_combinations/username__bio__external_url__location__picture_url.parquet
+results/protectors/research/fasp_combinations/username__bio__external_url.parquet
+results/protectors/research/fasp_combinations/username__bio__external_url__picture_url.parquet
+results/protectors/research/fasp_combinations/username__bio__location.parquet
+results/protectors/research/fasp_combinations/username__bio__location__picture_url.parquet
+results/protectors/research/fasp_combinations/username__bio.parquet
+results/protectors/research/fasp_combinations/username__bio__picture_url.parquet
+results/protectors/research/fasp_combinations/username__external_url__location.parquet
+results/protectors/research/fasp_combinations/username__external_url__location__picture_url.parquet
+results/protectors/research/fasp_combinations/username__external_url.parquet
+results/protectors/research/fasp_combinations/username__external_url__picture_url.parquet
+results/protectors/research/fasp_combinations/username__full_name__bio__external_url__location.parquet
+results/protectors/research/fasp_combinations/username__full_name__bio__external_url__location__picture_url.parquet
+results/protectors/research/fasp_combinations/username__full_name__bio__external_url.parquet
+results/protectors/research/fasp_combinations/username__full_name__bio__external_url__picture_url.parquet
+results/protectors/research/fasp_combinations/username__full_name__bio__location.parquet
+results/protectors/research/fasp_combinations/username__full_name__bio__location__picture_url.parquet
+results/protectors/research/fasp_combinations/username__full_name__bio.parquet
+results/protectors/research/fasp_combinations/username__full_name__bio__picture_url.parquet
+results/protectors/research/fasp_combinations/username__full_name__external_url__location.parquet
+results/protectors/research/fasp_combinations/username__full_name__external_url__location__picture_url.parquet
+results/protectors/research/fasp_combinations/username__full_name__external_url.parquet
+results/protectors/research/fasp_combinations/username__full_name__external_url__picture_url.parquet
+results/protectors/research/fasp_combinations/username__full_name__location.parquet
+results/protectors/research/fasp_combinations/username__full_name__location__picture_url.parquet
+results/protectors/research/fasp_combinations/username__full_name.parquet
+results/protectors/research/fasp_combinations/username__full_name__picture_url.parquet
+results/protectors/research/fasp_combinations/username__location.parquet
+results/protectors/research/fasp_combinations/username__location__picture_url.parquet
+results/protectors/research/fasp_combinations/username.parquet
+results/protectors/research/fasp_combinations/username__picture_url.parquet
+results/protectors/research/fasp_combinations/vulnerability_scores.csv
+results/protectors/research/fasp_v1/linksocial_profiles_protected.parquet
+results/protectors/research/fasp_v1/review.csv
+results/protectors/research/fasp_v1/run_manifest.json
+results/protectors/research/fasp_v1/vulnerability_scores.csv
+results/protectors/research/fasp_v2_1/linksocial_profiles_protected.parquet
+results/protectors/research/fasp_v2_1/replacement_audit.csv
+results/protectors/research/fasp_v2_1/run_manifest.json
+results/protectors/research/fasp_v2_1/vulnerability_scores.csv
+results/protectors/research/fasp_v2_2_lexpanded_ppdb/linksocial_profiles_protected.parquet
+results/protectors/research/fasp_v2_2_lexpanded_ppdb/replacement_audit.csv
+results/protectors/research/fasp_v2_2_lexpanded_ppdb/run_manifest.json
+results/protectors/research/fasp_v2_2_lexpanded_ppdb/vulnerability_scores.csv
+results/protectors/research/fasp_v2/candidate_audit.csv
+results/protectors/research/fasp_v2/linksocial_profiles_protected.parquet
+results/protectors/research/fasp_v2/replacement_audit.csv
+results/protectors/research/fasp_v2/review.csv
+results/protectors/research/fasp_v2/run_manifest.json
+results/protectors/research/fasp_v2/score_diagnostics.csv
+results/protectors/research/fasp_v2/vulnerability_scores.csv
+results/protectors/research/fasp_v3/candidate_review.csv
+results/protectors/research/fasp_v3/linksocial_profiles_protected.parquet
+results/protectors/research/fasp_v3/run_manifest.json
+results/protectors/research/fasp_v3/transformation_audit.csv
+results/protectors/research/fasp_v3/vulnerability_scores.csv
+results/protectors/research/feature_aware_stylometry/content_style_decomposition.csv
+results/protectors/research/feature_aware_stylometry/feature_ablation/ablation_comparison.csv
+results/protectors/research/feature_aware_stylometry/feature_ablation/all_ablation_results.json
+results/protectors/research/feature_aware_stylometry/feature_ablation/all_features.cbm
+results/protectors/research/feature_aware_stylometry/feature_ablation/all_features_feature_importance.csv
+results/protectors/research/feature_aware_stylometry/feature_ablation/all_features_metrics.json
+results/protectors/research/feature_aware_stylometry/feature_ablation/all_features_test_predictions.parquet
+results/protectors/research/feature_aware_stylometry/feature_ablation/all_features_validation_predictions.parquet
+results/protectors/research/feature_aware_stylometry/feature_ablation/bio_only.cbm
+results/protectors/research/feature_aware_stylometry/feature_ablation/bio_only_feature_importance.csv
+results/protectors/research/feature_aware_stylometry/feature_ablation/bio_only_metrics.json
+results/protectors/research/feature_aware_stylometry/feature_ablation/bio_only_test_predictions.parquet
+results/protectors/research/feature_aware_stylometry/feature_ablation/bio_only_validation_predictions.parquet
+results/protectors/research/feature_aware_stylometry/feature_ablation/no_bio.cbm
+results/protectors/research/feature_aware_stylometry/feature_ablation/no_bio_feature_importance.csv
+results/protectors/research/feature_aware_stylometry/feature_ablation/no_bio_metrics.json
+results/protectors/research/feature_aware_stylometry/feature_ablation/no_bio_no_bigrams.cbm
+results/protectors/research/feature_aware_stylometry/feature_ablation/no_bio_no_bigrams_feature_importance.csv
+results/protectors/research/feature_aware_stylometry/feature_ablation/no_bio_no_bigrams_metrics.json
+results/protectors/research/feature_aware_stylometry/feature_ablation/no_bio_no_bigrams_test_predictions.parquet
+results/protectors/research/feature_aware_stylometry/feature_ablation/no_bio_no_bigrams_validation_predictions.parquet
+results/protectors/research/feature_aware_stylometry/feature_ablation/no_bio_test_predictions.parquet
+results/protectors/research/feature_aware_stylometry/feature_ablation/no_bio_validation_predictions.parquet
+results/protectors/research/feature_aware_stylometry/feature_stability_pair_scores_decomposed.parquet
+results/protectors/research/feature_aware_stylometry/feature_stability_pair_scores.parquet
+results/protectors/research/feature_aware_stylometry/feature_stability_summary.csv
+results/protectors/research/feature_aware_stylometry/grouped_permutation/experiment_metadata.json
+results/protectors/research/feature_aware_stylometry/grouped_permutation/permutation_repeats.csv
+results/protectors/research/feature_aware_stylometry/grouped_permutation/permutation_summary.csv
+results/protectors/research/feature_aware_stylometry/lexical_candidate_scores_train.csv
+results/protectors/research/feature_aware_stylometry/lexical_candidate_test.csv
+results/protectors/research/feature_aware_stylometry/lexical_candidate_validation.csv
+results/protectors/research/feature_aware_stylometry/lexical_signal_decomposition.csv
+results/protectors/research/feature_aware_stylometry/lexical_signal_pair_scores.parquet
+results/protectors/research/feature_aware_stylometry/rare_word_overlap_analysis.csv
+results/protectors/research/feature_aware_stylometry/rare_word_overlap_pair_scores.parquet
+results/protectors/research/lexpanded_ppdb_coverage/bio_candidate_word_audit.csv
+results/protectors/research/lexpanded_ppdb_coverage/coverage_report.json
+results/protectors/research/metadata_fa_ldp/attacker_comparison.csv
+results/protectors/research/metadata_fa_ldp/attacker_comparison.json
+results/protectors/research/metadata_fa_ldp/fa_ldp_eps_0.5/metadata_v2_protected.csv
+results/protectors/research/metadata_fa_ldp/fa_ldp_eps_0.5/privacy_accounting.json
+results/protectors/research/metadata_fa_ldp/fa_ldp_eps_1/metadata_v2_protected.csv
+results/protectors/research/metadata_fa_ldp/fa_ldp_eps_1/privacy_accounting.json
+results/protectors/research/metadata_fa_ldp/fa_ldp_eps_2/metadata_v2_protected.csv
+results/protectors/research/metadata_fa_ldp/fa_ldp_eps_2/privacy_accounting.json
+results/protectors/research/metadata_fa_ldp/feature_utility.csv
+results/protectors/research/metadata_fa_ldp/train_only_numeric_bounds.json
+results/protectors/research/metadata/metadata_v2_protected.csv
+results/protectors/research/multimodal/xsitetraj_multimodal_representations_pre_arch_fix.parquet
+results/protectors/research/multimodal/xsitetraj_multimodal_representations_protected.parquet
+results/protectors/research/run_manifest.json
+results/protectors/research/stylometric_average/linksocial_profiles_protected.parquet
+results/protectors/research/stylometric_average/run_manifest.json
+results/protectors/research/stylometric_average/training_style_profile.json
+results/protectors/research/stylometric_average/transformation_audit.csv
+results/protectors/research/stylometric_backtranslation/backtranslation_candidates.csv
+results/protectors/research/stylometric_backtranslation_final/ctsp_candidate_audit.csv
+results/protectors/research/stylometric_backtranslation_final/ctsp_manual_review.csv
+results/protectors/research/stylometric_backtranslation_final/ctsp_skipped_profiles.csv
+results/protectors/research/stylometric_backtranslation_final/linksocial_profiles_ctsp_protected.parquet
+results/protectors/research/stylometric_backtranslation_final/run_manifest.json
+results/protectors/research/stylometric_backtranslation/linksocial_profiles_backtranslated.parquet
+results/protectors/research/stylometric_backtranslation/run_manifest.json
+results/protectors/research/stylometric_backtranslation_v2/backtranslation_v2_audit.csv
+results/protectors/research/stylometric_backtranslation_v2/linksocial_profiles_backtranslated_v2.parquet
+results/protectors/research/stylometric_backtranslation_v2/run_manifest.json
+results/protectors/research/stylometric_backtranslation_v3/backtranslation_v3_audit.csv
+results/protectors/research/stylometric_backtranslation_v3/backtranslation_v3_manual_review.csv
+results/protectors/research/stylometric_backtranslation_v3/linksocial_profiles_backtranslated_v3.parquet
+results/protectors/research/stylometric_backtranslation_v3/run_manifest.json
+results/protectors/research/stylometric/linksocial_profiles_protected.parquet
+results/protectors/research/stylometric_v2/checkpoint.parquet
+results/protectors/research/stylometric_v2/evaluation_subset/processed_review.csv
+results/protectors/research/stylometric_v2/evaluation_subset/rewritten_profiles.parquet
+results/protectors/research/stylometric_v2/review.csv
+results/protectors/research/temporal/xsitetraj_gru_stochastic_shift_features_protected.parquet
+results/protectors/research/temporal/xsitetraj_gru_stochastic_shift_features_protected.report.json
+results/protectors/research/temporal/xsitetraj_gru_stochastic_shift_protected.parquet
+results/protectors/research/temporal/xsitetraj_gru_temporal_features_protected.parquet
+results/protectors/research/temporal/xsitetraj_gru_temporal_protected.parquet
+results/protectors/v1_metadata.csv

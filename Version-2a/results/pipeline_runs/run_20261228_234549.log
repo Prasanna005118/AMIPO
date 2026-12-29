@@ -1,0 +1,9 @@
+AMIPO pipeline | mode=dry-run | run=20261228_234549
+Project root: /home/primary-user/Desktop/AMIPO/Version-2a
+[PLAN] identity_compartmentalization: /home/primary-user/Desktop/AMIPO/Version-2a/amipo/bin/python scripts/run_identity_protection.py --experiment all
+[PLAN] research_protectors: /home/primary-user/Desktop/AMIPO/Version-2a/amipo/bin/python scripts/run_research_protectors.py
+[PLAN] metadata_fa_ldp_adaptive: /home/primary-user/Desktop/AMIPO/Version-2a/amipo/bin/python scripts/evaluate_metadata_fa_ldp.py
+[PLAN] phase8_diagnostics: /home/primary-user/Desktop/AMIPO/Version-2a/amipo/bin/python scripts/run_phase8_evaluation.py
+[PLAN] full_ili: /home/primary-user/Desktop/AMIPO/Version-2a/amipo/bin/python scripts/calculate_full_ili.py --temporal-query-csv results/evaluation/phase8/temporal_paired_full/temporal_paired_query_results.csv
+Manifest: results/pipeline_runs/run_20261228_234549_manifest.json
+Final status: dry_run_complete

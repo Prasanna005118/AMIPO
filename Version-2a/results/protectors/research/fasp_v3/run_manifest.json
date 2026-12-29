@@ -1,0 +1,21 @@
+{
+  "created_at_utc": "2026-12-24T21:32:00.780715+00:00",
+  "version": "fasp_v3",
+  "input": "data/cross_platform/linksocial/profiles.parquet",
+  "output": "results/protectors/research/fasp_v3/linksocial_profiles_protected.parquet",
+  "rows": 23187,
+  "training_identities": 5410,
+  "unique_training_tokens": 38783,
+  "threshold_eligible_tokens": 223,
+  "contextually_eligible_token_pos_pairs": 494,
+  "approved_replacements": 0,
+  "changed_profiles": 0,
+  "unchanged_profiles": 23187,
+  "changed_profile_rate": 0.0,
+  "replacement_count": 0,
+  "vulnerability_threshold": 0.001,
+  "non_bio_columns_unchanged": true,
+  "original_bigrams_preserved": true,
+  "wordnet_used_for_suggestions_only": true,
+  "human_approval_required": true
+}

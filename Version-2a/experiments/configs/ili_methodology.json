@@ -1,0 +1,47 @@
+{
+  "version": "AMIPO-ILI-2.1",
+  "normalization": "baseline",
+  "cumulative_aggregation": "hybrid5",
+  "alpha_values": [
+    0.0,
+    0.1,
+    0.2,
+    0.3,
+    0.4,
+    0.5,
+    0.6,
+    0.7,
+    0.8,
+    0.9,
+    1.0
+  ],
+  "dataset_aggregation": "min",
+  "specialized_families": [
+    "stylometric",
+    "metadata",
+    "temporal",
+    "behavioural",
+    "cross_platform"
+  ],
+  "family_weights": {
+    "stylometric": 0.05,
+    "metadata": 0.3,
+    "temporal": 0.15,
+    "behavioural": 0.3,
+    "cross_platform": 0.2
+  },
+  "maximum_component_families": [
+    "stylometric",
+    "metadata",
+    "temporal",
+    "behavioural",
+    "cross_platform",
+    "multimodal"
+  ],
+  "notes": [
+    "Specialized weights apply only to the five listed specialized families.",
+    "Multimodal is included in the maximum component but excluded from the weighted specialized mean.",
+    "Dataset aggregation is minimum normalized leakage within each family.",
+    "Alpha sensitivity is evaluated at 0.0 through 1.0 in increments of 0.1."
+  ]
+}

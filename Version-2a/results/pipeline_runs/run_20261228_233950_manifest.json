@@ -1,0 +1,35 @@
+{
+  "project": "AMIPO Version-2a",
+  "run_id": "20261228_233950",
+  "started_at": "2026-12-28T23:39:50.935320+05:30",
+  "mode": "full",
+  "python": "/home/primary-user/Desktop/AMIPO/Version-2a/amipo/bin/python",
+  "python_version": "3.14.10 (main, Nov 25 2026, 05:25:10) [GCC 16.2.1 20261122]",
+  "platform": "linux",
+  "cwd": "/home/primary-user/Desktop/AMIPO/Version-2a",
+  "stages": [
+    {
+      "id": "phase8_diagnostics",
+      "description": "Consolidated Phase 8 safety, utility and artifact inventory.",
+      "command": [
+        "{python}",
+        "scripts/run_phase8_evaluation.py"
+      ],
+      "requires": [],
+      "outputs": [
+        "results/evaluation/phase8/phase8_report.json",
+        "results/evaluation/phase8/PHASE8_REPORT.md"
+      ],
+      "outputs_exist_before": true,
+      "input_sha256": {},
+      "started_at": "2026-12-28T23:39:50.935493+05:30",
+      "return_code": 0,
+      "duration_seconds": 4.718,
+      "status": "success",
+      "finished_at": "2026-12-28T23:39:55.654088+05:30"
+    }
+  ],
+  "status": "success",
+  "finished_at": "2026-12-28T23:39:55.654122+05:30",
+  "log_file": "results/pipeline_runs/run_20261228_233950.log"
+}

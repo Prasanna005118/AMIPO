@@ -1,0 +1,307 @@
+{
+  "stage": "artifact_integrity_and_descriptive_utility_only",
+  "warning": "This audit does NOT measure attacker leakage, downstream task utility, formal DP, or ILI.",
+  "records": [
+    {
+      "protector": "stylometric",
+      "original_rows": 23187,
+      "protected_rows": 23187,
+      "status": "audited",
+      "checks": {
+        "row_order": "identical",
+        "split_consistency": true,
+        "numeric_distortion": {
+          "feature_count": 1,
+          "mean_nrmse": 0.0,
+          "mean_correlation": 1.0,
+          "per_feature": [
+            {
+              "feature": "output_profile_name_present",
+              "nrmse": 0.0,
+              "correlation": 1.0
+            }
+          ]
+        },
+        "text_utility": {
+          "changed_fraction": 0.2026997886746884,
+          "mean_original_chars": 114.30068572907233,
+          "mean_protected_chars": 113.95613921593997,
+          "mean_length_ratio": 0.9968243768662297
+        }
+      }
+    },
+    {
+      "protector": "metadata",
+      "original_rows": 383,
+      "protected_rows": 383,
+      "status": "audited",
+      "checks": {
+        "row_order": "identical",
+        "split_consistency": true,
+        "numeric_distortion": {
+          "feature_count": 37,
+          "mean_nrmse": 15.775001527802134,
+          "mean_correlation": 0.1641259200318271,
+          "per_feature": [
+            {
+              "feature": "gh_log_followers",
+              "nrmse": 7.703110911354584,
+              "correlation": 0.12888609034013968
+            },
+            {
+              "feature": "gh_log_following",
+              "nrmse": 10.06939174929202,
+              "correlation": -0.08349081042600781
+            },
+            {
+              "feature": "gh_log_public_repos",
+              "nrmse": 5.708266063433718,
+              "correlation": 0.10414765958987073
+            },
+            {
+              "feature": "gh_log_public_gists",
+              "nrmse": 6.109508835248117,
+              "correlation": 0.12973824388247052
+            },
+            {
+              "feature": "gh_bio_length",
+              "nrmse": 130.97057888920432,
+              "correlation": 0.020040775985196668
+            },
+            {
+              "feature": "gh_profile_completeness",
+              "nrmse": 1.8384087068452588,
+              "correlation": 0.21617766568970959
+            },
+            {
+              "feature": "gh_has_blog",
+              "nrmse": 1.0258894791433264,
+              "correlation": 0.5084622485588353
+            },
+            {
+              "feature": "gh_has_company",
+              "nrmse": 0.9994202898063533,
+              "correlation": 0.5113147735774951
+            },
+            {
+              "feature": "gh_has_location",
+              "nrmse": 1.1203243018014957,
+              "correlation": 0.4135514407808549
+            },
+            {
+              "feature": "md_log_followers",
+              "nrmse": 8.636717123026365,
+              "correlation": -0.027518146132741884
+            },
+            {
+              "feature": "md_log_following",
+              "nrmse": 9.429451037664725,
+              "correlation": 0.03244579206346745
+            },
+            {
+              "feature": "md_log_statuses",
+              "nrmse": 5.978072828437784,
+              "correlation": 0.09052843651846623
+            },
+            {
+              "feature": "md_bio_length",
+              "nrmse": 41.507031514734166,
+              "correlation": 0.024037694209164608
+            },
+            {
+              "feature": "md_profile_completeness",
+              "nrmse": 2.381111986088831,
+              "correlation": 0.16104462141196027
+            },
+            {
+              "feature": "md_discoverable",
+              "nrmse": 1.0977798329984974,
+              "correlation": 0.4436017597725426
+            },
+            {
+              "feature": "md_locked",
+              "nrmse": 1.5852155332880151,
+              "correlation": 0.3879752389458076
+            },
+            {
+              "feature": "followers_abs_diff",
+              "nrmse": 9.220790074443896,
+              "correlation": 0.029200521438624324
+            },
+            {
+              "feature": "following_abs_diff",
+              "nrmse": 7.969896452078615,
+              "correlation": 0.09451698681750342
+            },
+            {
+              "feature": "account_age_abs_diff",
+              "nrmse": 2.7467261001930425,
+              "correlation": 0.1632534694196584
+            },
+            {
+              "feature": "account_age_relative_diff",
+              "nrmse": 1.9247151184621074,
+              "correlation": 0.23454364868166913
+            },
+            {
+              "feature": "bio_length_abs_diff",
+              "nrmse": 47.904305419163244,
+              "correlation": 0.0180517380930416
+            },
+            {
+              "feature": "bio_length_relative_diff",
+              "nrmse": 1.6519026411177422,
+              "correlation": 0.2066881859478237
+            },
+            {
+              "feature": "profile_completeness_abs_diff",
+              "nrmse": 2.3572542265592507,
+              "correlation": 0.2042131900523399
+            },
+            {
+              "feature": "name_similarity_ratio",
+              "nrmse": 1.7622885068869398,
+              "correlation": 0.29294148303017886
+            },
+            {
+              "feature": "name_token_jaccard",
+              "nrmse": 1.8923701415978764,
+              "correlation": 0.21295651589212172
+            },
+            {
+              "feature": "gh_has_display_name",
+              "nrmse": 1.8451559391776884,
+              "correlation": 0.3410550073306306
+            },
+            {
+              "feature": "md_has_display_name",
+              "nrmse": 2.667827854035727,
+              "correlation": 0.2526792448094189
+            },
+            {
+              "feature": "bio_tfidf_char_cosine",
+              "nrmse": 3.8451862928208804,
+              "correlation": 0.15225931978190196
+            },
+            {
+              "feature": "bio_token_jaccard",
+              "nrmse": 5.126474109254811,
+              "correlation": 0.08798756373933567
+            },
+            {
+              "feature": "gh_normalized_bio_length",
+              "nrmse": 1.3190722115851534,
+              "correlation": 0.2791054349564712
+            },
+            {
+              "feature": "md_normalized_bio_length",
+              "nrmse": 1.4687482299584187,
+              "correlation": 0.12597197944301292
+            },
+            {
+              "feature": "gh_external_domain_count",
+              "nrmse": 86.2782410780042,
+              "correlation": 0.04726737510505712
+            },
+            {
+              "feature": "md_external_domain_count",
+              "nrmse": 117.96582557070514,
+              "correlation": 0.020139458130815423
+            },
+            {
+              "feature": "gh_profile_update_age_days",
+              "nrmse": 17.51332970294652,
+              "correlation": 0.06169832241796325
+            },
+            {
+              "feature": "md_last_status_age_days",
+              "nrmse": 16.207412944857644,
+              "correlation": -0.027733117916217513
+            },
+            {
+              "feature": "md_has_status_date",
+              "nrmse": 2.6338448147852946,
+              "correlation": 0.2071949592101331
+            },
+            {
+              "feature": "md_account_age_days",
+              "nrmse": 13.21341001767714,
+              "correlation": 0.007724270028887568
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protector": "temporal",
+      "original_rows": 26913,
+      "protected_rows": 26913,
+      "status": "audited",
+      "checks": {
+        "row_order": "identical",
+        "split_consistency": true,
+        "numeric_distortion": {
+          "feature_count": 1,
+          "mean_nrmse": 0.0,
+          "mean_correlation": 1.0,
+          "per_feature": [
+            {
+              "feature": "sequence_length",
+              "nrmse": 0.0,
+              "correlation": 1.0
+            }
+          ]
+        },
+        "sequence_utility": {
+          "sequences": 26913,
+          "invalid_or_length_mismatch": 0,
+          "changed_sequences": 0,
+          "order_violating_sequences": 0,
+          "mean_absolute_displacement": 47783846.41049243
+        }
+      }
+    },
+    {
+      "protector": "behavioral",
+      "original_rows": 26913,
+      "protected_rows": 26913,
+      "status": "audited",
+      "checks": {
+        "row_order": "identical",
+        "split_consistency": true,
+        "numeric_distortion": {
+          "feature_count": 1,
+          "mean_nrmse": 0.0,
+          "mean_correlation": 1.0,
+          "per_feature": [
+            {
+              "feature": "sequence_length",
+              "nrmse": 0.0,
+              "correlation": 1.0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protector": "cross_platform",
+      "original_rows": 27607,
+      "protected_rows": 27607,
+      "status": "audited",
+      "checks": {
+        "row_order": "identical",
+        "split_consistency": true
+      }
+    },
+    {
+      "protector": "multimodal",
+      "original_rows": 27607,
+      "protected_rows": 27607,
+      "status": "audited",
+      "checks": {
+        "row_order": "identical",
+        "split_consistency": true
+      }
+    }
+  ]
+}

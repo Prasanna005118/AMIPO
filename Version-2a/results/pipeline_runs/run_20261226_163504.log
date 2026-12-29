@@ -1,0 +1,10 @@
+AMIPO pipeline | mode=resume | run=20261226_163504
+Project root: /home/primary-user/Desktop/AMIPO/Version-2a
+[SKIP] identity_compartmentalization: declared outputs already exist
+[SKIP] research_protectors: declared outputs already exist
+[SKIP] metadata_fa_ldp_adaptive: declared outputs already exist
+[RUN] phase8_diagnostics: /home/primary-user/Desktop/AMIPO/Version-2a/amipo/bin/python scripts/run_phase8_evaluation.py
+[OK] phase8_diagnostics (4.428s)
+[SKIP] full_ili: declared outputs already exist
+Manifest: results/pipeline_runs/run_20261226_163504_manifest.json
+Final status: success

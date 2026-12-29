@@ -1,0 +1,168 @@
+{
+  "path": "/home/primary-user/Desktop/AMIPO/Version-2a/data/sequences/xsitetraj_gru.parquet",
+  "rows": 26913,
+  "columns": [
+    "unified_user_id",
+    "platform",
+    "split",
+    "sequence_length",
+    "record_ids",
+    "timestamps",
+    "timestamp_flags",
+    "features"
+  ],
+  "split_counts": {
+    "train": 18849,
+    "validation": 4090,
+    "test": 3974
+  },
+  "platform_counts": {
+    "twitter": 11546,
+    "foursquare": 8274,
+    "facebook": 7093
+  },
+  "feature_rebuild": {
+    "sampled_rows": 500,
+    "max_abs_error_by_feature_index": {
+      "0": 0.0,
+      "1": 0.0,
+      "2": 0.0,
+      "3": 0.0,
+      "4": 0.0,
+      "5": 0.0,
+      "6": 16.86876106262207,
+      "7": 0.0
+    },
+    "mismatched_rows": [
+      {
+        "row": 1109,
+        "max_temporal_feature_error": 8.699681282043457
+      },
+      {
+        "row": 1548,
+        "max_temporal_feature_error": 11.379862785339355
+      },
+      {
+        "row": 3550,
+        "max_temporal_feature_error": 10.225606918334961
+      },
+      {
+        "row": 3777,
+        "max_temporal_feature_error": 14.030638694763184
+      },
+      {
+        "row": 3982,
+        "max_temporal_feature_error": 13.356804847717285
+      },
+      {
+        "row": 4042,
+        "max_temporal_feature_error": 11.395503997802734
+      },
+      {
+        "row": 4257,
+        "max_temporal_feature_error": 12.753908157348633
+      },
+      {
+        "row": 5018,
+        "max_temporal_feature_error": 7.758333683013916
+      },
+      {
+        "row": 5019,
+        "max_temporal_feature_error": 12.09402847290039
+      },
+      {
+        "row": 8290,
+        "max_temporal_feature_error": 11.768505096435547
+      },
+      {
+        "row": 11085,
+        "max_temporal_feature_error": 13.128785133361816
+      },
+      {
+        "row": 14278,
+        "max_temporal_feature_error": 16.86876106262207
+      },
+      {
+        "row": 14422,
+        "max_temporal_feature_error": 16.59234619140625
+      },
+      {
+        "row": 15265,
+        "max_temporal_feature_error": 7.621195316314697
+      },
+      {
+        "row": 15502,
+        "max_temporal_feature_error": 8.984819412231445
+      },
+      {
+        "row": 16005,
+        "max_temporal_feature_error": 12.977848052978516
+      },
+      {
+        "row": 16038,
+        "max_temporal_feature_error": 10.73424243927002
+      },
+      {
+        "row": 16709,
+        "max_temporal_feature_error": 11.192733764648438
+      },
+      {
+        "row": 17745,
+        "max_temporal_feature_error": 14.539284706115723
+      },
+      {
+        "row": 18183,
+        "max_temporal_feature_error": 15.426838874816895
+      },
+      {
+        "row": 21619,
+        "max_temporal_feature_error": 4.110873699188232
+      },
+      {
+        "row": 21891,
+        "max_temporal_feature_error": 4.110873699188232
+      },
+      {
+        "row": 26095,
+        "max_temporal_feature_error": 6.293419361114502
+      }
+    ],
+    "mismatch_count": 23,
+    "sample_gap_seconds_quantiles": [
+      0.0,
+      450690.0,
+      7987747.0,
+      41595875.99999992,
+      425728260.0
+    ]
+  },
+  "identity_overlap": {
+    "unique_identities_by_split": {
+      "train": 13619,
+      "validation": 2931,
+      "test": 2905
+    },
+    "train_validation_overlap": 0,
+    "train_test_overlap": 0,
+    "validation_test_overlap": 0,
+    "interpretation": "Any overlap means the current split protocol is not open-set by identity."
+  },
+  "trivial_pair_auc": {
+    "abs_length_difference": {
+      "auc_distance_score": 0.45192327964243545,
+      "orientation_free_auc": 0.5480767203575645
+    },
+    "abs_log_duration_difference": {
+      "auc_distance_score": 0.5018032393742621,
+      "orientation_free_auc": 0.5018032393742621
+    },
+    "centroid_distance": {
+      "auc_distance_score": 0.8291916585849216,
+      "orientation_free_auc": 0.8291916585849216
+    },
+    "hour_histogram_l1": {
+      "auc_distance_score": 0.4811868833277112,
+      "orientation_free_auc": 0.5188131166722888
+    }
+  }
+}

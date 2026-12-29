@@ -1,0 +1,255 @@
+enabled_protectors:
+  text: false
+  metadata: true
+  temporal: true
+  behavioral: true
+  cross_platform: true
+  multimodal: true
+paths:
+  linksocial_profiles: data/cross_platform/linksocial/profiles.parquet
+  metadata: data/metadata/metadata_v2.csv
+  gru_sequences: data/sequences/xsitetraj_gru.parquet
+  multimodal_features: data/multimodal/xsitetraj_features.parquet
+  modality_masks: data/multimodal/modality_masks.parquet
+  xsitetraj_pairs: data/cross_platform/xsitetraj_pairs.parquet
+text:
+  column: bio
+  params:
+    seed: 42
+    normalize_whitespace: false
+    normalize_elongation: false
+    normalize_repeated_punctuation: false
+    remove_emojis: false
+    rewrite_probability: 0.0
+metadata:
+  epsilon: 1.0
+  numeric_epsilon: 1.0
+  categorical_epsilon: 1.0
+  seed: 42
+  numeric_columns:
+  - gh_log_followers
+  - gh_log_following
+  - gh_log_public_repos
+  - gh_log_public_gists
+  - gh_bio_length
+  - gh_profile_completeness
+  - md_log_followers
+  - md_log_following
+  - md_log_statuses
+  - md_bio_length
+  - md_profile_completeness
+  - followers_abs_diff
+  - following_abs_diff
+  - account_age_abs_diff
+  - account_age_relative_diff
+  - bio_length_abs_diff
+  - bio_length_relative_diff
+  - profile_completeness_abs_diff
+  - name_similarity_ratio
+  - name_token_jaccard
+  - bio_tfidf_char_cosine
+  - bio_token_jaccard
+  - gh_normalized_bio_length
+  - md_normalized_bio_length
+  - gh_external_domain_count
+  - md_external_domain_count
+  - gh_profile_update_age_days
+  - md_last_status_age_days
+  - md_account_age_days
+  numeric_bounds:
+    gh_log_followers:
+    - 0
+    - 30
+    gh_log_following:
+    - 0
+    - 30
+    gh_log_public_repos:
+    - 0
+    - 20
+    gh_log_public_gists:
+    - 0
+    - 20
+    gh_bio_length:
+    - 0
+    - 10000
+    gh_profile_completeness:
+    - 0
+    - 1
+    md_log_followers:
+    - 0
+    - 30
+    md_log_following:
+    - 0
+    - 30
+    md_log_statuses:
+    - 0
+    - 30
+    md_bio_length:
+    - 0
+    - 10000
+    md_profile_completeness:
+    - 0
+    - 1
+    followers_abs_diff:
+    - 0
+    - 30
+    following_abs_diff:
+    - 0
+    - 30
+    account_age_abs_diff:
+    - 0
+    - 10000
+    account_age_relative_diff:
+    - 0
+    - 1
+    bio_length_abs_diff:
+    - 0
+    - 10000
+    bio_length_relative_diff:
+    - 0
+    - 1
+    profile_completeness_abs_diff:
+    - 0
+    - 1
+    name_similarity_ratio:
+    - 0
+    - 1
+    name_token_jaccard:
+    - 0
+    - 1
+    bio_tfidf_char_cosine:
+    - 0
+    - 1
+    bio_token_jaccard:
+    - 0
+    - 1
+    gh_normalized_bio_length:
+    - 0
+    - 1
+    md_normalized_bio_length:
+    - 0
+    - 1
+    gh_external_domain_count:
+    - 0
+    - 100
+    md_external_domain_count:
+    - 0
+    - 100
+    gh_profile_update_age_days:
+    - 0
+    - 20000
+    md_last_status_age_days:
+    - 0
+    - 20000
+    md_account_age_days:
+    - 0
+    - 20000
+  categorical_columns:
+  - gh_has_blog
+  - gh_has_company
+  - gh_has_location
+  - md_discoverable
+  - md_locked
+  - gh_has_display_name
+  - md_has_display_name
+  - md_has_status_date
+temporal:
+  params:
+    noise_scale: 60.0
+    correlation: 0.85
+    seed: 42
+    preserve_sequence_order: true
+    min_gap: 0.0
+behavioral:
+  params:
+    noise_scale: 0.05
+    smoothing: 0.25
+    seed: 42
+    preserve_mean: true
+    preserve_std: true
+  dimension_bounds: {}
+cross_platform:
+  params:
+    policy_key: '000000111111111111'
+    representation_dim: 32
+    hidden_dim: 128
+    lambda_identity: 1.0
+    epochs: 30
+    batch_size: 256
+    learning_rate: 0.001
+    seed: 42
+    device: cpu
+multimodal:
+  params:
+    representation_dim: 32
+    hidden_dim: 64
+    lambda_identity: 1.0
+    epochs: 30
+    batch_size: 128
+    learning_rate: 0.001
+    seed: 42
+    device: cpu
+  modalities:
+    temporal:
+      mask_column: temporal_available
+      columns:
+      - mean_inter_event_seconds
+      - std_inter_event_seconds
+      - min_inter_event_seconds
+      - max_inter_event_seconds
+      - hour_sin
+      - hour_cos
+      - hour_00
+      - hour_01
+      - hour_02
+      - hour_03
+      - hour_04
+      - hour_05
+      - hour_06
+      - hour_07
+      - hour_08
+      - hour_09
+      - hour_10
+      - hour_11
+      - hour_12
+      - hour_13
+      - hour_14
+      - hour_15
+      - hour_16
+      - hour_17
+      - hour_18
+      - hour_19
+      - hour_20
+      - hour_21
+      - hour_22
+      - hour_23
+      - weekday_0
+      - weekday_1
+      - weekday_2
+      - weekday_3
+      - weekday_4
+      - weekday_5
+      - weekday_6
+    spatial:
+      mask_column: spatial_available
+      columns:
+      - unique_spatial_cells
+      - spatial_entropy_bits
+      - spatial_revisit_ratio
+      - centroid_latitude_quantized
+      - centroid_longitude_quantized
+    mobility:
+      mask_column: mobility_available
+      columns:
+      - radius_of_gyration_km
+      - total_path_distance_km
+      - mean_step_distance_km
+      - max_step_distance_km
+      - cell_transition_count
+    activity:
+      mask_column: metadata_available
+      columns:
+      - record_count
+      - active_days
+      - activity_span_days
+      - records_per_active_day

@@ -1,0 +1,92 @@
+{
+  "stylometric": {
+    "original": "data/cross_platform/linksocial/profiles.parquet",
+    "protected": "results/protectors/research/stylometric/linksocial_profiles_protected.parquet",
+    "keys": [
+      "identity_id",
+      "platform"
+    ],
+    "column": "bio"
+  },
+  "metadata": {
+    "original": "data/metadata/metadata_v2.csv",
+    "protected": "results/protectors/research/metadata/metadata_v2_protected.csv",
+    "keys": [
+      "pair_id"
+    ],
+    "features": [
+      "gh_log_followers",
+      "gh_log_following",
+      "gh_log_public_repos",
+      "gh_log_public_gists",
+      "gh_bio_length",
+      "gh_profile_completeness",
+      "gh_has_blog",
+      "gh_has_company",
+      "gh_has_location",
+      "md_log_followers",
+      "md_log_following",
+      "md_log_statuses",
+      "md_bio_length",
+      "md_profile_completeness",
+      "md_discoverable",
+      "md_locked",
+      "followers_abs_diff",
+      "following_abs_diff",
+      "account_age_abs_diff",
+      "account_age_relative_diff",
+      "bio_length_abs_diff",
+      "bio_length_relative_diff",
+      "profile_completeness_abs_diff",
+      "name_similarity_ratio",
+      "name_token_jaccard",
+      "gh_has_display_name",
+      "md_has_display_name",
+      "bio_tfidf_char_cosine",
+      "bio_token_jaccard",
+      "gh_normalized_bio_length",
+      "md_normalized_bio_length",
+      "gh_external_domain_count",
+      "md_external_domain_count",
+      "gh_profile_update_age_days",
+      "md_last_status_age_days",
+      "md_has_status_date",
+      "md_account_age_days"
+    ]
+  },
+  "temporal": {
+    "original": "data/sequences/xsitetraj_gru.parquet",
+    "protected": "results/protectors/research/temporal/xsitetraj_gru_temporal_protected.parquet",
+    "keys": [
+      "unified_user_id",
+      "platform"
+    ]
+  },
+  "behavioral": {
+    "original": "data/sequences/xsitetraj_gru.parquet",
+    "protected": "results/protectors/research/behavioral/xsitetraj_gru_behavioral_protected.parquet",
+    "keys": [
+      "unified_user_id",
+      "platform"
+    ],
+    "column": "features"
+  },
+  "cross_platform": {
+    "original": "data/cross_platform/xsitetraj_pairs.parquet",
+    "protected": "results/protectors/research/cross_platform/xsitetraj_pairs_protected.parquet",
+    "keys": [
+      "identity_a",
+      "identity_b",
+      "platform_pair"
+    ]
+  },
+  "multimodal": {
+    "original": "data/multimodal/xsitetraj_features.parquet",
+    "protected": "results/protectors/research/multimodal/xsitetraj_multimodal_representations_protected.parquet",
+    "keys": [
+      "unified_user_id",
+      "platform"
+    ],
+    "prefix": "protected_multimodal_"
+  }
+}

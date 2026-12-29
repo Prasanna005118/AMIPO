@@ -1,0 +1,5 @@
+AMIPO pipeline | mode=dry-run | run=20261228_233844
+Project root: /home/primary-user/Desktop/AMIPO/Version-2a
+[PLAN] phase8_diagnostics: /home/primary-user/Desktop/AMIPO/Version-2a/amipo/bin/python scripts/run_phase8_evaluation.py
+Manifest: results/pipeline_runs/run_20261228_233844_manifest.json
+Final status: dry_run_complete

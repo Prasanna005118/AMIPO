@@ -1,0 +1,114 @@
+{
+  "seed": 42,
+  "feature_group": "temporal_only",
+  "feature_indices": [
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "feature_description": "Hour/weekday cyclic features and log_gap.",
+  "input_dimension": 5,
+  "baseline_dataset": "/home/primary-user/Desktop/AMIPO/Version-2a/data/sequences/xsitetraj_gru.parquet",
+  "protected_dataset": "/home/primary-user/Desktop/AMIPO/Version-2a/results/protectors/research/temporal/xsitetraj_gru_temporal_features_protected.parquet",
+  "epochs": 12,
+  "batch_size": 64,
+  "learning_rate": 0.001,
+  "sequence_count": 26913,
+  "pair_counts": {
+    "train": 11990,
+    "validation": 2704,
+    "test": 2464
+  },
+  "baseline": {
+    "best_validation_loss": 0.6925313223239987,
+    "splits": {
+      "validation": {
+        "n_pairs": 2704,
+        "positive_pairs": 1352,
+        "negative_pairs": 1352,
+        "threshold": 0.5,
+        "accuracy": 0.5136834319526628,
+        "balanced_accuracy": 0.5136834319526626,
+        "precision": 0.5225334957369062,
+        "recall": 0.3173076923076923,
+        "f1": 0.39484583525080535,
+        "roc_auc": 0.5264940062497812,
+        "average_precision": 0.5228253393715354
+      },
+      "test": {
+        "n_pairs": 2464,
+        "positive_pairs": 1232,
+        "negative_pairs": 1232,
+        "threshold": 0.5,
+        "accuracy": 0.515422077922078,
+        "balanced_accuracy": 0.515422077922078,
+        "precision": 0.5239294710327456,
+        "recall": 0.33766233766233766,
+        "f1": 0.4106614017769003,
+        "roc_auc": 0.5234526532720526,
+        "average_precision": 0.5212240762195915
+      }
+    }
+  },
+  "protected": {
+    "best_validation_loss": 0.692094158294589,
+    "splits": {
+      "validation": {
+        "n_pairs": 2704,
+        "positive_pairs": 1352,
+        "negative_pairs": 1352,
+        "threshold": 0.5,
+        "accuracy": 0.5229289940828402,
+        "balanced_accuracy": 0.5229289940828402,
+        "precision": 0.5320910973084886,
+        "recall": 0.3801775147928994,
+        "f1": 0.44348576358930114,
+        "roc_auc": 0.5329596083820595,
+        "average_precision": 0.5251137046647272
+      },
+      "test": {
+        "n_pairs": 2464,
+        "positive_pairs": 1232,
+        "negative_pairs": 1232,
+        "threshold": 0.5,
+        "accuracy": 0.528814935064935,
+        "balanced_accuracy": 0.528814935064935,
+        "precision": 0.5425149700598803,
+        "recall": 0.3676948051948052,
+        "f1": 0.43831640058055155,
+        "roc_auc": 0.5327244792545118,
+        "average_precision": 0.523039369878666
+      }
+    }
+  },
+  "delta_protected_minus_baseline": {
+    "validation": {
+      "n_pairs": 0,
+      "positive_pairs": 0,
+      "negative_pairs": 0,
+      "threshold": 0.0,
+      "accuracy": 0.009245562130177465,
+      "balanced_accuracy": 0.009245562130177576,
+      "precision": 0.009557601571582364,
+      "recall": 0.06286982248520712,
+      "f1": 0.048639928338495786,
+      "roc_auc": 0.006465602132278314,
+      "average_precision": 0.002288365293191763
+    },
+    "test": {
+      "n_pairs": 0,
+      "positive_pairs": 0,
+      "negative_pairs": 0,
+      "threshold": 0.0,
+      "accuracy": 0.013392857142857095,
+      "balanced_accuracy": 0.013392857142857095,
+      "precision": 0.01858549902713469,
+      "recall": 0.03003246753246752,
+      "f1": 0.027654998803651243,
+      "roc_auc": 0.009271825982459236,
+      "average_precision": 0.0018152936590744018
+    }
+  }
+}

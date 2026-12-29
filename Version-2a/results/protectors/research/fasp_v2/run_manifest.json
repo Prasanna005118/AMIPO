@@ -1,0 +1,33 @@
+{
+  "created_at_utc": "2026-12-13T20:25:07.260259+00:00",
+  "input": "data/cross_platform/linksocial/profiles.parquet",
+  "output": "results/protectors/research/fasp_v2/linksocial_profiles_protected.parquet",
+  "rows": 23187,
+  "training_profiles": 16230,
+  "changed_profiles": 0,
+  "unchanged_profiles": 23187,
+  "changed_profile_rate": 0.0,
+  "replacement_count": 0,
+  "protector": {
+    "name": "fasp_v2",
+    "fitted": true,
+    "train_identity_count": 5410,
+    "vulnerable_token_count": 0,
+    "config": {
+      "seed": 42,
+      "text_column": "bio",
+      "identity_column": "identity_id",
+      "split_column": "split",
+      "platform_column": "platform",
+      "min_word_length": 4,
+      "min_token_support": 3,
+      "min_vulnerability": 0.05,
+      "max_replacements": 2,
+      "max_replacement_fraction": 0.15,
+      "min_bio_length": 20,
+      "require_word_sense": true
+    }
+  },
+  "non_bio_columns_unchanged": true,
+  "original_bigrams_preserved": true
+}

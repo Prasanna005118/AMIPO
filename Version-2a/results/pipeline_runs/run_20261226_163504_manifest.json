@@ -1,0 +1,113 @@
+{
+  "project": "AMIPO Version-2a",
+  "run_id": "20261226_163504",
+  "started_at": "2026-12-26T16:35:04.174783+05:30",
+  "mode": "resume",
+  "python": "/home/primary-user/Desktop/AMIPO/Version-2a/amipo/bin/python",
+  "python_version": "3.14.10 (main, Nov 25 2026, 05:25:10) [GCC 16.2.1 20261122]",
+  "platform": "linux",
+  "cwd": "/home/primary-user/Desktop/AMIPO/Version-2a",
+  "stages": [
+    {
+      "id": "identity_compartmentalization",
+      "description": "SAD, IC and Combined LINKSOCIAL disclosure-policy experiments.",
+      "command": [
+        "{python}",
+        "scripts/run_identity_protection.py",
+        "--experiment",
+        "all"
+      ],
+      "requires": [
+        "data/cross_platform/linksocial/profiles.parquet",
+        "data/cross_platform/linksocial/identity_pairs.parquet",
+        "data/cross_platform/linksocial/pair_features.parquet"
+      ],
+      "outputs": [
+        "results/protectors/identity_compartmentalization/comparison_summary.json"
+      ],
+      "outputs_exist_before": true,
+      "input_sha256": {},
+      "started_at": "2026-12-26T16:35:04.175121+05:30",
+      "status": "skipped_existing_outputs"
+    },
+    {
+      "id": "research_protectors",
+      "description": "Run the six research protectors. This can be expensive and may overwrite protector outputs; back up first.",
+      "command": [
+        "{python}",
+        "scripts/run_research_protectors.py"
+      ],
+      "requires": [
+        "configs/research_protectors.example.json"
+      ],
+      "outputs": [
+        "results/protectors/research/run_manifest.json"
+      ],
+      "outputs_exist_before": true,
+      "input_sha256": {},
+      "started_at": "2026-12-26T16:35:04.175261+05:30",
+      "status": "skipped_existing_outputs"
+    },
+    {
+      "id": "metadata_fa_ldp_adaptive",
+      "description": "Five-seed adaptive metadata FA-LDP attacker evaluation.",
+      "command": [
+        "{python}",
+        "scripts/evaluate_metadata_fa_ldp.py"
+      ],
+      "requires": [
+        "results/protectors/research/metadata/metadata_v2_protected.csv"
+      ],
+      "outputs": [
+        "results/evaluation/phase8/metadata_fa_ldp_adaptive/metadata_adaptive_summary.csv"
+      ],
+      "outputs_exist_before": true,
+      "input_sha256": {},
+      "started_at": "2026-12-26T16:35:04.175378+05:30",
+      "status": "skipped_existing_outputs"
+    },
+    {
+      "id": "phase8_diagnostics",
+      "description": "Consolidated Phase 8 safety, utility and artifact inventory.",
+      "command": [
+        "{python}",
+        "scripts/run_phase8_evaluation.py"
+      ],
+      "requires": [],
+      "outputs": [
+        "results/evaluation/phase8/phase8_evaluation_report.json"
+      ],
+      "outputs_exist_before": false,
+      "input_sha256": {},
+      "started_at": "2026-12-26T16:35:04.175485+05:30",
+      "return_code": 0,
+      "duration_seconds": 4.428,
+      "status": "success",
+      "finished_at": "2026-12-26T16:35:08.604145+05:30"
+    },
+    {
+      "id": "full_ili",
+      "description": "Calculate six-family ILI using the full paired temporal query CSV.",
+      "command": [
+        "{python}",
+        "scripts/calculate_full_ili.py",
+        "--temporal-query-csv",
+        "results/evaluation/phase8/temporal_paired_full/temporal_paired_query_results.csv"
+      ],
+      "requires": [
+        "results/evaluation/phase8/temporal_paired_full/temporal_paired_query_results.csv",
+        "results/evaluation/phase8/metadata_fa_ldp_adaptive/metadata_adaptive_summary.csv"
+      ],
+      "outputs": [
+        "results/evaluation/phase8/ili_full/ili_scenario_comparison.csv"
+      ],
+      "outputs_exist_before": true,
+      "input_sha256": {},
+      "started_at": "2026-12-26T16:35:08.604258+05:30",
+      "status": "skipped_existing_outputs"
+    }
+  ],
+  "status": "success",
+  "finished_at": "2026-12-26T16:35:08.604284+05:30",
+  "log_file": "results/pipeline_runs/run_20261226_163504.log"
+}

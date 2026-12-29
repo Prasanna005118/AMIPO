@@ -1,0 +1,66 @@
+{
+  "model": "bio_only",
+  "feature_count": 6,
+  "features": [
+    "bio_ratio",
+    "bio_char2_jaccard",
+    "bio_char2_cosine",
+    "bio_token_jaccard",
+    "bio_both_present",
+    "bio_either_present"
+  ],
+  "best_iteration": 68,
+  "validation": {
+    "threshold": 0.5,
+    "accuracy": 0.824,
+    "balanced_accuracy": 0.78,
+    "precision": 0.7864077669902912,
+    "recall": 0.648,
+    "f1": 0.7105263157894737,
+    "roc_auc": 0.8497119999999999,
+    "pr_auc_average_precision": 0.8124494408147848
+  },
+  "validation_f1": 0.7105263157894737,
+  "test": {
+    "threshold": 0.5,
+    "accuracy": 0.8272506082725061,
+    "balanced_accuracy": 0.7828467153284672,
+    "precision": 0.7946428571428571,
+    "recall": 0.6496350364963503,
+    "f1": 0.714859437751004,
+    "roc_auc": 0.8641110341520593,
+    "pr_auc_average_precision": 0.8324251606649209
+  },
+  "per_platform_pair": {
+    "googleplus__instagram": {
+      "threshold": 0.5,
+      "accuracy": 0.7666666666666667,
+      "balanced_accuracy": 0.7125,
+      "precision": 0.6875,
+      "recall": 0.55,
+      "f1": 0.6111111111111112,
+      "roc_auc": 0.8321875000000001,
+      "pr_auc_average_precision": 0.7611708050681709
+    },
+    "googleplus__twitter": {
+      "threshold": 0.5,
+      "accuracy": 0.8222222222222222,
+      "balanced_accuracy": 0.7777777777777778,
+      "precision": 0.7837837837837838,
+      "recall": 0.6444444444444445,
+      "f1": 0.7073170731707317,
+      "roc_auc": 0.8120987654320987,
+      "pr_auc_average_precision": 0.79759806510027
+    },
+    "instagram__twitter": {
+      "threshold": 0.5,
+      "accuracy": 0.8782051282051282,
+      "balanced_accuracy": 0.8413461538461537,
+      "precision": 0.8837209302325582,
+      "recall": 0.7307692307692307,
+      "f1": 0.8,
+      "roc_auc": 0.9253883136094675,
+      "pr_auc_average_precision": 0.905463168644775
+    }
+  }
+}

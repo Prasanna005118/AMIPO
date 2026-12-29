@@ -1,0 +1,6 @@
+{
+  "original_features": "data/multimodal/xsitetraj_features.parquet",
+  "protected_embeddings": "results/protectors/research/multimodal/xsitetraj_multimodal_representations_protected.parquet",
+  "output_dir": "results/evaluation/phase6/multimodal",
+  "seed": 42
+}

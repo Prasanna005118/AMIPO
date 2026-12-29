@@ -1,0 +1,112 @@
+{
+  "seed": 42,
+  "feature_group": "spatial_only",
+  "feature_indices": [
+    0,
+    1,
+    7
+  ],
+  "feature_description": "Latitude, longitude, and log_distance.",
+  "input_dimension": 3,
+  "baseline_dataset": "/home/primary-user/Desktop/AMIPO/Version-2a/data/sequences/xsitetraj_gru.parquet",
+  "protected_dataset": "/home/primary-user/Desktop/AMIPO/Version-2a/results/protectors/research/temporal/xsitetraj_gru_temporal_features_protected.parquet",
+  "epochs": 12,
+  "batch_size": 64,
+  "learning_rate": 0.001,
+  "sequence_count": 26913,
+  "pair_counts": {
+    "train": 11990,
+    "validation": 2704,
+    "test": 2464
+  },
+  "baseline": {
+    "best_validation_loss": 0.3957904424778251,
+    "splits": {
+      "validation": {
+        "n_pairs": 2704,
+        "positive_pairs": 1352,
+        "negative_pairs": 1352,
+        "threshold": 0.5,
+        "accuracy": 0.8280325443786982,
+        "balanced_accuracy": 0.8280325443786982,
+        "precision": 0.7986531986531986,
+        "recall": 0.8772189349112426,
+        "f1": 0.8360944659851957,
+        "roc_auc": 0.9044304296068065,
+        "average_precision": 0.8880100847282055
+      },
+      "test": {
+        "n_pairs": 2464,
+        "positive_pairs": 1232,
+        "negative_pairs": 1232,
+        "threshold": 0.5,
+        "accuracy": 0.836038961038961,
+        "balanced_accuracy": 0.836038961038961,
+        "precision": 0.8057607090103397,
+        "recall": 0.885551948051948,
+        "f1": 0.8437741686001546,
+        "roc_auc": 0.9098436314091753,
+        "average_precision": 0.8897767578667567
+      }
+    }
+  },
+  "protected": {
+    "best_validation_loss": 0.3957904424778251,
+    "splits": {
+      "validation": {
+        "n_pairs": 2704,
+        "positive_pairs": 1352,
+        "negative_pairs": 1352,
+        "threshold": 0.5,
+        "accuracy": 0.8280325443786982,
+        "balanced_accuracy": 0.8280325443786982,
+        "precision": 0.7986531986531986,
+        "recall": 0.8772189349112426,
+        "f1": 0.8360944659851957,
+        "roc_auc": 0.9044304296068065,
+        "average_precision": 0.8880100847282055
+      },
+      "test": {
+        "n_pairs": 2464,
+        "positive_pairs": 1232,
+        "negative_pairs": 1232,
+        "threshold": 0.5,
+        "accuracy": 0.836038961038961,
+        "balanced_accuracy": 0.836038961038961,
+        "precision": 0.8057607090103397,
+        "recall": 0.885551948051948,
+        "f1": 0.8437741686001546,
+        "roc_auc": 0.9098436314091753,
+        "average_precision": 0.8897767578667567
+      }
+    }
+  },
+  "delta_protected_minus_baseline": {
+    "validation": {
+      "n_pairs": 0,
+      "positive_pairs": 0,
+      "negative_pairs": 0,
+      "threshold": 0.0,
+      "accuracy": 0.0,
+      "balanced_accuracy": 0.0,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "roc_auc": 0.0,
+      "average_precision": 0.0
+    },
+    "test": {
+      "n_pairs": 0,
+      "positive_pairs": 0,
+      "negative_pairs": 0,
+      "threshold": 0.0,
+      "accuracy": 0.0,
+      "balanced_accuracy": 0.0,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "roc_auc": 0.0,
+      "average_precision": 0.0
+    }
+  }
+}

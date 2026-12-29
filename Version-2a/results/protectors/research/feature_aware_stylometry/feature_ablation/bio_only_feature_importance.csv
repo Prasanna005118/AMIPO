@@ -1,0 +1,7 @@
+feature,importance
+bio_token_jaccard,39.90159870368768
+bio_ratio,29.580869204762127
+bio_char2_cosine,17.77627402639187
+bio_char2_jaccard,12.74125806515833
+bio_both_present,0.0
+bio_either_present,0.0

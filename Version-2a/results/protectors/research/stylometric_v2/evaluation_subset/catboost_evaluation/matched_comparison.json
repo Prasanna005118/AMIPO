@@ -1,0 +1,130 @@
+{
+  "evaluation": "matched rewritten-profile subset",
+  "profile_count": 1189,
+  "identity_count": 569,
+  "pair_count": 2454,
+  "feature_count": 38,
+  "original": {
+    "model": "original",
+    "threshold_selected_on": "validation",
+    "best_iteration": 72,
+    "validation": {
+      "threshold": 0.33742355625066184,
+      "accuracy": 0.984,
+      "balanced_accuracy": 0.978,
+      "precision": 0.9917355371900827,
+      "recall": 0.96,
+      "f1": 0.975609756097561,
+      "roc_auc": 0.993408,
+      "pr_auc_average_precision": 0.9913816328036875
+    },
+    "test": {
+      "threshold": 0.33742355625066184,
+      "accuracy": 0.9610705596107056,
+      "balanced_accuracy": 0.9452554744525548,
+      "precision": 0.984,
+      "recall": 0.8978102189781022,
+      "f1": 0.9389312977099237,
+      "roc_auc": 0.9766103681602644,
+      "pr_auc_average_precision": 0.9702069496845669
+    },
+    "per_platform_pair": {
+      "googleplus__instagram": {
+        "threshold": 0.33742355625066184,
+        "accuracy": 0.95,
+        "balanced_accuracy": 0.93125,
+        "precision": 0.9722222222222222,
+        "recall": 0.875,
+        "f1": 0.9210526315789473,
+        "roc_auc": 0.970625,
+        "pr_auc_average_precision": 0.9601578346661764
+      },
+      "googleplus__twitter": {
+        "threshold": 0.33742355625066184,
+        "accuracy": 0.9407407407407408,
+        "balanced_accuracy": 0.9166666666666667,
+        "precision": 0.9743589743589743,
+        "recall": 0.8444444444444444,
+        "f1": 0.9047619047619048,
+        "roc_auc": 0.954567901234568,
+        "pr_auc_average_precision": 0.945845146975991
+      },
+      "instagram__twitter": {
+        "threshold": 0.33742355625066184,
+        "accuracy": 0.9871794871794872,
+        "balanced_accuracy": 0.9807692307692308,
+        "precision": 1.0,
+        "recall": 0.9615384615384616,
+        "f1": 0.9803921568627451,
+        "roc_auc": 0.9914940828402367,
+        "pr_auc_average_precision": 0.9907086866345393
+      }
+    }
+  },
+  "protected": {
+    "model": "protected",
+    "threshold_selected_on": "validation",
+    "best_iteration": 62,
+    "validation": {
+      "threshold": 0.3913553375155594,
+      "accuracy": 0.9813333333333333,
+      "balanced_accuracy": 0.974,
+      "precision": 0.9916666666666667,
+      "recall": 0.952,
+      "f1": 0.9714285714285714,
+      "roc_auc": 0.991424,
+      "pr_auc_average_precision": 0.9887810148177235
+    },
+    "test": {
+      "threshold": 0.3913553375155594,
+      "accuracy": 0.9586374695863747,
+      "balanced_accuracy": 0.9434306569343065,
+      "precision": 0.9761904761904762,
+      "recall": 0.8978102189781022,
+      "f1": 0.935361216730038,
+      "roc_auc": 0.971548830518408,
+      "pr_auc_average_precision": 0.9678025101384609
+    },
+    "per_platform_pair": {
+      "googleplus__instagram": {
+        "threshold": 0.3913553375155594,
+        "accuracy": 0.95,
+        "balanced_accuracy": 0.93125,
+        "precision": 0.9722222222222222,
+        "recall": 0.875,
+        "f1": 0.9210526315789473,
+        "roc_auc": 0.97,
+        "pr_auc_average_precision": 0.96269590765194
+      },
+      "googleplus__twitter": {
+        "threshold": 0.3913553375155594,
+        "accuracy": 0.9333333333333333,
+        "balanced_accuracy": 0.9111111111111111,
+        "precision": 0.95,
+        "recall": 0.8444444444444444,
+        "f1": 0.8941176470588236,
+        "roc_auc": 0.9434567901234568,
+        "pr_auc_average_precision": 0.9412765781731858
+      },
+      "instagram__twitter": {
+        "threshold": 0.3913553375155594,
+        "accuracy": 0.9871794871794872,
+        "balanced_accuracy": 0.9807692307692308,
+        "precision": 1.0,
+        "recall": 0.9615384615384616,
+        "f1": 0.9803921568627451,
+        "roc_auc": 0.9916789940828402,
+        "pr_auc_average_precision": 0.9910785091197463
+      }
+    }
+  },
+  "test_metric_change_protected_minus_original": {
+    "accuracy": -0.0024330900243308973,
+    "balanced_accuracy": -0.0018248175182482562,
+    "precision": -0.007809523809523822,
+    "recall": 0.0,
+    "f1": -0.003570080979885648,
+    "roc_auc": -0.005061537641856351,
+    "pr_auc_average_precision": -0.0024044395461060297
+  }
+}

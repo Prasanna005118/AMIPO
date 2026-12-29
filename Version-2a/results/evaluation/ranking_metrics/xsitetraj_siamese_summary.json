@@ -1,0 +1,15 @@
+{
+  "total_queries": 2886,
+  "eligible_queries": 1232,
+  "no_positive_queries": 1654,
+  "coverage": 0.4268884268884269,
+  "map": 0.9136560409287681,
+  "random_map_baseline": 0.6618113994827236,
+  "mrr": 0.9136560409287681,
+  "p_at_1": 0.8409090909090909,
+  "p_at_5": 0.448728354978355,
+  "mean_candidates_per_query": 2.5613305613305615,
+  "min_candidates": 1,
+  "median_candidates": 2.0,
+  "max_candidates": 12
+}

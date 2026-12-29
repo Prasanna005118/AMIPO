@@ -1,0 +1,61 @@
+{
+  "status": "COMPLETED",
+  "selection": "best validation macro-F1 independently for every seed and arm",
+  "test": "one evaluation of validation-selected saved model; estimator default predict threshold",
+  "normalized_leakage": "(test macro-F1 - majority-only test macro-F1)/(1 - majority-only test macro-F1)",
+  "protector_rerun": false,
+  "attacker_training": false,
+  "seeds": [
+    11,
+    22,
+    33,
+    44,
+    55
+  ],
+  "epsilons": [
+    "0.5",
+    "1",
+    "2"
+  ],
+  "attackers": [
+    "catboost",
+    "logistic_regression",
+    "random_forest"
+  ],
+  "summary_by_epsilon": [
+    {
+      "epsilon": "0.5",
+      "n_seeds": 5,
+      "baseline_leakage_mean": 0.6800258564964448,
+      "baseline_leakage_sd": 0.0,
+      "protected_leakage_mean": 0.05650339379807449,
+      "protected_leakage_sd": 0.12175345321630215,
+      "delta_mean": -0.6235224626983702,
+      "delta_sd": 0.12175345321630211,
+      "seeds_with_privacy_improvement": 5
+    },
+    {
+      "epsilon": "1",
+      "n_seeds": 5,
+      "baseline_leakage_mean": 0.6800258564964448,
+      "baseline_leakage_sd": 0.0,
+      "protected_leakage_mean": 0.24489348247660275,
+      "protected_leakage_sd": 0.1339653193614942,
+      "delta_mean": -0.43513237401984206,
+      "delta_sd": 0.1339653193614942,
+      "seeds_with_privacy_improvement": 5
+    },
+    {
+      "epsilon": "2",
+      "n_seeds": 5,
+      "baseline_leakage_mean": 0.6800258564964448,
+      "baseline_leakage_sd": 0.0,
+      "protected_leakage_mean": 0.330689617110548,
+      "protected_leakage_sd": 0.17469687338248246,
+      "delta_mean": -0.34933623938589675,
+      "delta_sd": 0.1746968733824825,
+      "seeds_with_privacy_improvement": 5
+    }
+  ],
+  "caveat": "Five perturbation seeds share the same underlying dataset and split. Do not pool 5x test rows as independent. Confirm exact Phase 4 task compatibility before inserting these values into ILI."
+}

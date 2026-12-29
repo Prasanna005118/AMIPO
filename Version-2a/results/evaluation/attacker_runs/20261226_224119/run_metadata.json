@@ -1,0 +1,84 @@
+{
+  "run_id": "20261226_224119",
+  "started_at": "2026-12-26T17:11:19.914158+00:00",
+  "project_root": "/home/primary-user/Desktop/AMIPO/Version-2a",
+  "quick_mode": false,
+  "full_run": true,
+  "expected_job_count": 10,
+  "jobs": [
+    {
+      "job": "stylometric_linksocial",
+      "status": "completed",
+      "seconds": 77.21,
+      "artifact_count": 10,
+      "error": null
+    },
+    {
+      "job": "metadata",
+      "status": "completed",
+      "seconds": 0.93,
+      "artifact_count": 15,
+      "error": null
+    },
+    {
+      "job": "temporal_gru",
+      "status": "completed",
+      "seconds": 96.05,
+      "artifact_count": 5,
+      "error": null
+    },
+    {
+      "job": "behavioural_xsitetraj_hmm",
+      "status": "completed",
+      "seconds": 137.17,
+      "artifact_count": 5,
+      "error": null
+    },
+    {
+      "job": "behavioural_celink_hmm",
+      "status": "completed",
+      "seconds": 130.87,
+      "artifact_count": 12,
+      "error": null
+    },
+    {
+      "job": "behavioural_celink_temporal_fingerprints",
+      "status": "failed",
+      "seconds": 0.55,
+      "artifact_count": 1,
+      "error": "UnboundLocalError(\"cannot access local variable 'hours' where it is not associated with a value\")"
+    },
+    {
+      "job": "cross_platform_xsitetraj_siamese",
+      "status": "completed",
+      "seconds": 7.03,
+      "artifact_count": 5,
+      "error": null
+    },
+    {
+      "job": "cross_platform_linksocial",
+      "status": "completed",
+      "seconds": 101.9,
+      "artifact_count": 19,
+      "error": null
+    },
+    {
+      "job": "xsitetraj_temporal_fingerprints",
+      "status": "completed",
+      "seconds": 15.66,
+      "artifact_count": 5,
+      "error": null
+    },
+    {
+      "job": "multimodal_mlp",
+      "status": "completed",
+      "seconds": 8.12,
+      "artifact_count": 5,
+      "error": null
+    }
+  ],
+  "finished_at": "2026-12-26T17:20:55.914542+00:00",
+  "completed_jobs": 9,
+  "failed_jobs": 1,
+  "all_jobs_completed": false
+}

@@ -1,0 +1,6 @@
+AMIPO pipeline | mode=full | run=20261228_233950
+Project root: /home/primary-user/Desktop/AMIPO/Version-2a
+[RUN] phase8_diagnostics: /home/primary-user/Desktop/AMIPO/Version-2a/amipo/bin/python scripts/run_phase8_evaluation.py
+[OK] phase8_diagnostics (4.718s)
+Manifest: results/pipeline_runs/run_20261228_233950_manifest.json
+Final status: success

@@ -1,0 +1,13 @@
+[
+  {
+    "job": "stylometric_linksocial",
+    "index": 1,
+    "started_at": "2026-12-26T16:05:42.962080+00:00",
+    "status": "running",
+    "seconds": 17.88,
+    "error": null,
+    "traceback": null,
+    "artifacts": [],
+    "finished_at": "2026-12-26T16:06:00.843875+00:00"
+  }
+]

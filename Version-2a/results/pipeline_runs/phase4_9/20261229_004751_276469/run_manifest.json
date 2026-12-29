@@ -1,0 +1,193 @@
+{
+  "project": "AMIPO Version-2a",
+  "run_id": "20261229_004751_276469",
+  "mode": "safe",
+  "started_at": "2026-12-29T00:47:51.276547+05:30",
+  "python": "/home/primary-user/Desktop/AMIPO/Version-2a/amipo/bin/python",
+  "python_version": "3.14.10 (main, Nov 25 2026, 05:25:10) [GCC 16.2.1 20261122]",
+  "root": "/home/primary-user/Desktop/AMIPO/Version-2a",
+  "stages": [
+    {
+      "id": "phase4_existing_attackers",
+      "phase": 4,
+      "kind": "inventory",
+      "description": "Verify the existing baseline model files. Does not retrain.",
+      "requires": [],
+      "outputs": [
+        "results/models/stylometric_discord.joblib",
+        "results/models/stylometric_pan20.joblib",
+        "results/models/metadata_catboost.joblib",
+        "results/models/temporal_gru.pt",
+        "results/models/behavioural_hmm_enriched.joblib",
+        "results/models/linksocial/linksocial_catboost.cbm",
+        "results/models/multimodal_mlp.pt"
+      ],
+      "input_sha256": {},
+      "status": "verified",
+      "missing_outputs": [],
+      "output_sha256_after": {
+        "results/models/stylometric_discord.joblib": "ed9de8dc8c416f50228e4174cd9b90a284e4a7a2dec9c46f89205cdc919a7b07",
+        "results/models/stylometric_pan20.joblib": "bc59adc2d36ae7c0fd72760a7e53f61b00d53bfdb8e6eba3e6aec52490631792",
+        "results/models/metadata_catboost.joblib": "c32cf42cb665f5e9ba2be64d7d750c10183ad0c9a7cdbf999bf34c013ff41bca",
+        "results/models/temporal_gru.pt": "6dcbbc76eb852e4c64d1fcc781519d5492666bad85582eb07e711d7ac625b986",
+        "results/models/behavioural_hmm_enriched.joblib": "d54e5be1fe8f234c936026346a469331c7fb3d0ab6f630441e0e31f7793fd241",
+        "results/models/linksocial/linksocial_catboost.cbm": "ffd1af02803264eb443daf92c99490c8858be4a720014af11513caecd9177fd3",
+        "results/models/multimodal_mlp.pt": "8c85db20c5d89aa8f376756ecbd935e93bf55a3ef266045cf0d666ff63bb8d4e"
+      }
+    }
+  ],
+  "inventory": {
+    "phases": {
+      "4": {
+        "name": "Attacker suite \u2014 existing baseline artifacts",
+        "artifacts": [
+          {
+            "path": "results/models/stylometric_discord.joblib",
+            "exists": true,
+            "sha256": "ed9de8dc8c416f50228e4174cd9b90a284e4a7a2dec9c46f89205cdc919a7b07"
+          },
+          {
+            "path": "results/models/stylometric_pan20.joblib",
+            "exists": true,
+            "sha256": "bc59adc2d36ae7c0fd72760a7e53f61b00d53bfdb8e6eba3e6aec52490631792"
+          },
+          {
+            "path": "results/models/metadata_catboost.joblib",
+            "exists": true,
+            "sha256": "c32cf42cb665f5e9ba2be64d7d750c10183ad0c9a7cdbf999bf34c013ff41bca"
+          },
+          {
+            "path": "results/models/temporal_gru.pt",
+            "exists": true,
+            "sha256": "6dcbbc76eb852e4c64d1fcc781519d5492666bad85582eb07e711d7ac625b986"
+          },
+          {
+            "path": "results/models/behavioural_hmm_enriched.joblib",
+            "exists": true,
+            "sha256": "d54e5be1fe8f234c936026346a469331c7fb3d0ab6f630441e0e31f7793fd241"
+          },
+          {
+            "path": "results/models/linksocial/linksocial_catboost.cbm",
+            "exists": true,
+            "sha256": "ffd1af02803264eb443daf92c99490c8858be4a720014af11513caecd9177fd3"
+          },
+          {
+            "path": "results/models/multimodal_mlp.pt",
+            "exists": true,
+            "sha256": "8c85db20c5d89aa8f376756ecbd935e93bf55a3ef266045cf0d666ff63bb8d4e"
+          }
+        ],
+        "present": 7,
+        "total": 7
+      },
+      "5": {
+        "name": "Centralized ILI \u2014 source artifacts requiring compatibility audit",
+        "artifacts": [
+          {
+            "path": "results/evaluation/phase4/attacker_evaluation.json",
+            "exists": true,
+            "sha256": "5aea558b24ef078022f6978dc9f8c4f2d0b8e2294669627d4964114aca59e894"
+          },
+          {
+            "path": "results/evaluation/phase8/ili_full/ili_scenario_comparison.csv",
+            "exists": true,
+            "sha256": "703102b2bb348329ba84fc359ea0d9116f65789bee1b53785b65d5f41e1ccbd9"
+          }
+        ],
+        "present": 2,
+        "total": 2
+      },
+      "6": {
+        "name": "Protector suite \u2014 existing protected artifacts",
+        "artifacts": [
+          {
+            "path": "results/protectors/research/fasp_v2_2_lexpanded_ppdb/linksocial_profiles_protected.parquet",
+            "exists": true,
+            "sha256": "efef14c020f449cee994d5b321d48506c1968b8be37cf0e29a6bea6b1acbc700"
+          },
+          {
+            "path": "results/protectors/research/metadata_fa_ldp/fa_ldp_eps_0.5/metadata_v2_protected.csv",
+            "exists": true,
+            "sha256": "80e511385901b6ef5f8140fe2afb56484a41620127e0f8985b1a05b1b6276fd0"
+          },
+          {
+            "path": "results/protectors/research/temporal/xsitetraj_gru_stochastic_shift_protected.parquet",
+            "exists": true,
+            "sha256": "f735e35e6ad95cd374c520515b553327bcdb7277635ce59f4d36b4f5657dc2ba"
+          },
+          {
+            "path": "results/protectors/research/behavioral/xsitetraj_gru_behavioral_protected.parquet",
+            "exists": true,
+            "sha256": "aecf0900c32c0cc5a6aeb4bdaf45331480b2308239d9c4a1c101eabd335812fb"
+          },
+          {
+            "path": "results/protectors/research/cross_platform/linksocial_pair_features_ic_protected.parquet",
+            "exists": true,
+            "sha256": "30a1700b727dceb0c2d0fd79e67d501ac4858d5cd44b9417a17238fc9e664212"
+          },
+          {
+            "path": "results/protectors/research/multimodal/xsitetraj_multimodal_representations_protected.parquet",
+            "exists": true,
+            "sha256": "a389c55cef213691594b5ea55923ead7b33a22262e25615eb875a593f91eed2f"
+          }
+        ],
+        "present": 6,
+        "total": 6
+      },
+      "7": {
+        "name": "Privacy and utility evaluation",
+        "artifacts": [
+          {
+            "path": "results/evaluation/phase8/metadata_fa_ldp_adaptive/metadata_adaptive_summary.csv",
+            "exists": true,
+            "sha256": "07e0fb541ff9c4e5b7ea96bd68a330e5535f79152abb6b6d583f3a2b7fccaef0"
+          },
+          {
+            "path": "results/evaluation/temporal_stochastic_shift_gru/seed_99/comparison.json",
+            "exists": true,
+            "sha256": "2d1b9db536dbb854d08f0e2fa82a8b00dda6f83f181f267e3618e7993e248a27"
+          }
+        ],
+        "present": 2,
+        "total": 2
+      },
+      "8": {
+        "name": "Experiment orchestration",
+        "artifacts": [
+          {
+            "path": "config/amipo_pipeline.json",
+            "exists": true,
+            "sha256": "3f5cc3a273a014377cfdcdbbea1178dcdd231c458ac780920d5f6e5720cb9720"
+          },
+          {
+            "path": "scripts/run_amipo.py",
+            "exists": true,
+            "sha256": "f20861182b150faa82bf7f83a41d8216c66e89ae152f048d98ec028999b72266"
+          }
+        ],
+        "present": 2,
+        "total": 2
+      },
+      "9": {
+        "name": "Completion and reproducibility",
+        "artifacts": [
+          {
+            "path": "README.md",
+            "exists": false,
+            "sha256": null
+          },
+          {
+            "path": "data/dataset_manifest.json",
+            "exists": true,
+            "sha256": "b647bc8f84c02fa97561e12465236ea1a0f5a32e3ee7936424585160ebc2ba47"
+          }
+        ],
+        "present": 1,
+        "total": 2
+      }
+    }
+  },
+  "finished_at": "2026-12-29T00:47:51.278770+05:30",
+  "status": "success",
+  "log_file": "results/pipeline_runs/phase4_9/20261229_004751_276469/run.log"
+}

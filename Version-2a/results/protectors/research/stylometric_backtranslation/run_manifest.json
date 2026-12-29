@@ -1,0 +1,30 @@
+{
+  "protector": "stylometric_backtranslation_pilot",
+  "input": "/home/primary-user/Desktop/AMIPO/Version-2a/data/cross_platform/linksocial/profiles.parquet",
+  "output": "/home/primary-user/Desktop/AMIPO/Version-2a/results/protectors/research/stylometric_backtranslation/linksocial_profiles_backtranslated.parquet",
+  "audit": "/home/primary-user/Desktop/AMIPO/Version-2a/results/protectors/research/stylometric_backtranslation/backtranslation_candidates.csv",
+  "seed": 42,
+  "selected_identity_count": 100,
+  "selected_profile_count": 239,
+  "english_eligible_count": 131,
+  "non_english_or_ambiguous_count": 108,
+  "accepted_candidate_count": 116,
+  "changed_profile_count": 116,
+  "content_overlap_threshold": 0.5,
+  "mean_content_overlap": 0.8785216153400727,
+  "mean_lexical_similarity": 0.9073038655589849,
+  "translation_models": {
+    "english_to_german": "/home/primary-user/.cache/huggingface/hub/models--Helsinki-NLP--opus-mt-en-de/snapshots/6183067f769a302e3861815543b9f312c71b0ca4",
+    "german_to_english": "/home/primary-user/.cache/huggingface/hub/models--Helsinki-NLP--opus-mt-de-en/snapshots/1a922f3b32a8e809e17a47d4b32142d8105924e5"
+  },
+  "selection_method": "content-word overlap with conservative English-language eligibility",
+  "training_split_only": true,
+  "validation_modified": false,
+  "test_modified": false,
+  "empty_bios_modified": false,
+  "non_bio_columns_modified": false,
+  "semantic_similarity_measured": false,
+  "fluency_measured": false,
+  "privacy_improvement_established": false,
+  "device": "cpu"
+}

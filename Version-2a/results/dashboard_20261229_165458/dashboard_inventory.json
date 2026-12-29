@@ -1,0 +1,357 @@
+{
+  "run_id": "20261229_165458",
+  "manifest_status": "completed",
+  "stages": [
+    {
+      "name": "backup existing outputs",
+      "started_at_utc": "2026-12-29T11:24:58.732770+00:00",
+      "status": "completed",
+      "resumed": false,
+      "backed_up": [
+        "results/attackers",
+        "results/models",
+        "results/protectors/research/cross_platform"
+      ],
+      "backup_root": "results/pipeline_runs/full_experiment_20261229_165458/backups",
+      "duration_seconds": 0.001,
+      "finished_at_utc": "2026-12-29T11:24:58.742736+00:00"
+    },
+    {
+      "name": "baseline attacker suite",
+      "started_at_utc": "2026-12-29T11:24:58.752616+00:00",
+      "status": "completed",
+      "resumed": false,
+      "baseline_attacker_jobs_completed": [
+        {
+          "attacker": "stylometric PAN20 + Discord",
+          "duration_seconds": 135.612
+        },
+        {
+          "attacker_job": "metadata",
+          "duration_seconds": 1.358
+        },
+        {
+          "attacker_job": "temporal_gru",
+          "duration_seconds": 97.467
+        },
+        {
+          "attacker_job": "behavioural_xsitetraj_hmm",
+          "duration_seconds": 140.092
+        },
+        {
+          "attacker_job": "behavioural_celink_hmm",
+          "duration_seconds": 133.545
+        },
+        {
+          "attacker_job": "behavioural_celink_temporal_fingerprints",
+          "duration_seconds": 690.695
+        },
+        {
+          "attacker_job": "cross_platform_xsitetraj_siamese",
+          "duration_seconds": 7.153
+        },
+        {
+          "attacker_job": "cross_platform_linksocial",
+          "duration_seconds": 103.829
+        },
+        {
+          "attacker_job": "xsitetraj_temporal_fingerprints",
+          "duration_seconds": 15.691
+        },
+        {
+          "attacker_job": "multimodal_mlp",
+          "duration_seconds": 8.34
+        }
+      ],
+      "deferred_until_after_FASP_v3": [
+        "stylometric_linksocial"
+      ],
+      "duration_seconds": 1334.866,
+      "finished_at_utc": "2026-12-29T11:47:13.618712+00:00"
+    },
+    {
+      "name": "Phase-4 baseline attacker evaluation",
+      "started_at_utc": "2026-12-29T11:47:13.619303+00:00",
+      "status": "completed",
+      "resumed": false,
+      "phase4_evaluation": "results/evaluation/phase4/attacker_evaluation.json",
+      "duration_seconds": 426.888,
+      "finished_at_utc": "2026-12-29T11:54:20.509521+00:00"
+    },
+    {
+      "name": "pre-protection ILI",
+      "started_at_utc": "2026-12-29T11:54:20.509792+00:00",
+      "status": "completed",
+      "resumed": false,
+      "pre_protection_ili": "results/evaluation/pre_protection_ili/pre_protection_ili.json",
+      "duration_seconds": 0.288,
+      "finished_at_utc": "2026-12-29T11:54:20.797679+00:00"
+    },
+    {
+      "name": "five research protectors (FA-SP PPDB output reused)",
+      "started_at_utc": "2026-12-29T11:54:20.797987+00:00",
+      "status": "completed",
+      "resumed": false,
+      "protector_manifest": "results/protectors/research/run_manifest.json",
+      "fasp_implementation": "fasp_v2_1.py",
+      "fasp_backend": "Lexpanded-PPDB",
+      "fasp_reused_existing_output": true,
+      "fasp_replacement_count": 3769,
+      "fasp_changed_profiles": 3333,
+      "duration_seconds": 115.625,
+      "finished_at_utc": "2026-12-29T11:56:16.423578+00:00"
+    },
+    {
+      "name": "MATP-v3 temporal protector profiles",
+      "started_at_utc": "2026-12-29T11:56:16.423897+00:00",
+      "status": "completed",
+      "resumed": false,
+      "profiles": [
+        "mild",
+        "moderate",
+        "strong"
+      ],
+      "seed": 20261228,
+      "duration_seconds": 80.714,
+      "finished_at_utc": "2026-12-29T11:57:37.137935+00:00"
+    },
+    {
+      "name": "five-seed FA-LDP sweep",
+      "started_at_utc": "2026-12-29T11:57:37.138330+00:00",
+      "status": "completed",
+      "resumed": false,
+      "seeds": [
+        11,
+        22,
+        33,
+        44,
+        55
+      ],
+      "epsilons": [
+        0.5,
+        1.0,
+        2.0
+      ],
+      "outputs_validated": 15,
+      "duration_seconds": 24.109,
+      "finished_at_utc": "2026-12-29T11:58:01.257147+00:00"
+    },
+    {
+      "name": "LINKSOCIAL stylometric protected evaluation",
+      "started_at_utc": "2026-12-29T11:58:01.257503+00:00",
+      "status": "completed",
+      "resumed": false,
+      "duration_seconds": 78.212,
+      "finished_at_utc": "2026-12-29T11:59:19.478888+00:00"
+    },
+    {
+      "name": "Phase-8 adaptive protected attacker evaluation",
+      "started_at_utc": "2026-12-29T11:59:19.479261+00:00",
+      "status": "completed",
+      "resumed": false,
+      "duration_seconds": 170.798,
+      "finished_at_utc": "2026-12-29T12:02:10.286972+00:00"
+    },
+    {
+      "name": "metadata FA-LDP adaptive evaluation",
+      "started_at_utc": "2026-12-29T12:02:10.287474+00:00",
+      "status": "completed",
+      "resumed": false,
+      "duration_seconds": 72.242,
+      "finished_at_utc": "2026-12-29T12:03:22.539019+00:00"
+    },
+    {
+      "name": "legacy AR(1) paired temporal evaluation",
+      "started_at_utc": "2026-12-29T12:03:22.539348+00:00",
+      "status": "completed",
+      "resumed": false,
+      "duration_seconds": 2139.329,
+      "finished_at_utc": "2026-12-29T12:39:01.877922+00:00"
+    },
+    {
+      "name": "MATP-v3 five-seed paired GRU evaluation",
+      "started_at_utc": "2026-12-29T12:39:01.878344+00:00",
+      "status": "completed",
+      "resumed": false,
+      "duration_seconds": 1877.638,
+      "finished_at_utc": "2026-12-29T13:10:19.517629+00:00"
+    },
+    {
+      "name": "Phase-8 utility diagnostics",
+      "started_at_utc": "2026-12-29T13:10:19.517956+00:00",
+      "status": "completed",
+      "resumed": false,
+      "duration_seconds": 4.804,
+      "finished_at_utc": "2026-12-29T13:10:24.331225+00:00"
+    },
+    {
+      "name": "final matched ILI (MATP-v3)",
+      "started_at_utc": "2026-12-29T13:10:24.331573+00:00",
+      "status": "completed",
+      "resumed": false,
+      "duration_seconds": 0.941,
+      "finished_at_utc": "2026-12-29T13:10:25.282505+00:00"
+    },
+    {
+      "name": "final utility report assembly",
+      "started_at_utc": "2026-12-29T13:10:25.282971+00:00",
+      "status": "completed",
+      "resumed": false,
+      "utility_report": "results/evaluation/final_amipo_utility/utility_report.json",
+      "utility_components": 19,
+      "matp_profiles": [
+        "mild",
+        "moderate",
+        "strong"
+      ],
+      "duration_seconds": 0.012,
+      "finished_at_utc": "2026-12-29T13:10:25.295922+00:00"
+    }
+  ],
+  "artifacts": [
+    {
+      "name": "Final ILI comparison",
+      "path": "results/evaluation/phase8/ili_full_matp_v3/ili_scenario_comparison.csv",
+      "kind": "csv",
+      "group": "headline",
+      "exists": true,
+      "bytes": 1987
+    },
+    {
+      "name": "Final utility report",
+      "path": "results/evaluation/final_amipo_utility/utility_report.json",
+      "kind": "json",
+      "group": "headline",
+      "exists": true,
+      "bytes": 315660
+    },
+    {
+      "name": "Phase 8 utility summary",
+      "path": "results/evaluation/phase8/phase8_utility_summary.csv",
+      "kind": "csv",
+      "group": "headline",
+      "exists": true,
+      "bytes": 1097
+    },
+    {
+      "name": "Phase 4 baseline attacker evaluation",
+      "path": "results/evaluation/phase4/attacker_evaluation.json",
+      "kind": "json",
+      "group": "attacker",
+      "exists": true,
+      "bytes": 17552
+    },
+    {
+      "name": "Phase 8 adaptive attacker suite",
+      "path": "results/evaluation/phase8/attackers/phase8_adaptive_attacker_suite.json",
+      "kind": "json",
+      "group": "attacker",
+      "exists": true,
+      "bytes": 6922
+    },
+    {
+      "name": "Metadata FA-LDP adaptive summary",
+      "path": "results/evaluation/phase8/metadata_fa_ldp_adaptive/metadata_adaptive_summary.csv",
+      "kind": "csv",
+      "group": "protector",
+      "exists": true,
+      "bytes": 479
+    },
+    {
+      "name": "Metadata FA-LDP per-seed results",
+      "path": "results/evaluation/phase8/metadata_fa_ldp_adaptive/metadata_adaptive_per_seed.csv",
+      "kind": "csv",
+      "group": "protector",
+      "exists": true,
+      "bytes": 3757
+    },
+    {
+      "name": "MATP-v3 aggregate metrics",
+      "path": "results/evaluation/temporal_matp_v3_gru/aggregate_metrics.csv",
+      "kind": "csv",
+      "group": "protector",
+      "exists": true,
+      "bytes": 7787
+    },
+    {
+      "name": "MATP-v3 profile comparison",
+      "path": "results/evaluation/temporal_matp_v3_gru/multi_profile_comparison.json",
+      "kind": "json",
+      "group": "protector",
+      "exists": true,
+      "bytes": 75602
+    },
+    {
+      "name": "Pre-protection ILI",
+      "path": "results/evaluation/pre_protection_ili/pre_protection_ili.json",
+      "kind": "json",
+      "group": "ili",
+      "exists": true,
+      "bytes": 1326
+    },
+    {
+      "name": "Research protector manifest",
+      "path": "results/protectors/research/run_manifest.json",
+      "kind": "json",
+      "group": "protector",
+      "exists": true,
+      "bytes": 3357
+    },
+    {
+      "name": "Protected privacy evidence",
+      "path": "results/evaluation/final_amipo/protector_privacy_evidence.csv",
+      "kind": "csv",
+      "group": "protector",
+      "exists": true,
+      "bytes": 2349
+    },
+    {
+      "name": "Final utility diagnostics",
+      "path": "results/evaluation/final_amipo/utility_diagnostics.csv",
+      "kind": "csv",
+      "group": "protector",
+      "exists": true,
+      "bytes": 1097
+    },
+    {
+      "name": "Balanced IC CatBoost test",
+      "path": "results/protectors/balanced_identity_compartmentalization/balanced_ic_catboost_test.csv",
+      "kind": "csv",
+      "group": "ic",
+      "exists": true,
+      "bytes": 2726
+    },
+    {
+      "name": "Balanced IC platform-pair comparison",
+      "path": "results/protectors/balanced_identity_compartmentalization/platform_pair_comparison.csv",
+      "kind": "csv",
+      "group": "ic",
+      "exists": true,
+      "bytes": 6318
+    },
+    {
+      "name": "Balanced IC summary",
+      "path": "results/protectors/balanced_identity_compartmentalization/balanced_ic_summary.json",
+      "kind": "json",
+      "group": "ic",
+      "exists": true,
+      "bytes": 24731
+    },
+    {
+      "name": "IC comparison summary",
+      "path": "results/protectors/identity_compartmentalization/comparison_summary.json",
+      "kind": "json",
+      "group": "ic",
+      "exists": true,
+      "bytes": 46861
+    }
+  ],
+  "warnings": [
+    "The run manifest records successful execution; it does not independently validate experimental design, statistical assumptions, or reproducibility.",
+    "The final ILI evidence has previously been described as partially matched. Check the status/coverage fields in the ILI report before claiming a fully matched comparison.",
+    "LINKSOCIAL ranking uses three candidates per query. It must not be described as unrestricted large-gallery retrieval.",
+    "FA-LDP epsilon values in this project are feature-level composed values; do not claim certified user-level differential privacy without a separate formal accounting proof.",
+    "A CSV row is not automatically a separate independent trial. Use the report definitions to interpret seeds, splits, and aggregation."
+  ],
+  "generated_at": "2026-12-29T20:51:57.742419+05:30"
+}

@@ -1,0 +1,55 @@
+{
+  "method": "feature_guided_stylometric_average_conservative",
+  "target_training_medians": {
+    "avg_sentence_length": 7.0,
+    "type_token_ratio": 0.9333333333333333,
+    "function_word_ratio": 0.06818181818181818,
+    "punctuation_per_token": 0.2631578947368421,
+    "uppercase_ratio": 0.08536585365853659,
+    "contraction_ratio": 0.0,
+    "avg_word_length": 5.444444444444445,
+    "first_person_ratio": 0.0,
+    "exclamation_ratio": 0.0,
+    "semicolon_ratio": 0.0,
+    "comma_ratio": 0.0,
+    "repeated_punctuation_ratio": 0.0
+  },
+  "training_mad_scales": {
+    "avg_sentence_length": 5.0,
+    "type_token_ratio": 0.06666666666666665,
+    "function_word_ratio": 0.06818181818181818,
+    "punctuation_per_token": 0.2368421052631579,
+    "uppercase_ratio": 0.05896404324867989,
+    "contraction_ratio": 0.0025136060892325313,
+    "avg_word_length": 1.0444444444444443,
+    "first_person_ratio": 0.0044584827529352,
+    "exclamation_ratio": 0.003715443640327579,
+    "semicolon_ratio": 0.0014287199314312556,
+    "comma_ratio": 0.014078232773864486,
+    "repeated_punctuation_ratio": 0.005061438358713258
+  },
+  "identity_discriminativeness_weights": {
+    "avg_sentence_length": 0.37810020182050075,
+    "type_token_ratio": 0.3784430930389995,
+    "function_word_ratio": 0.45860963460306037,
+    "punctuation_per_token": 0.3466532242369463,
+    "uppercase_ratio": 0.4336559793617675,
+    "contraction_ratio": 0.4241951019919366,
+    "avg_word_length": 0.42075292719401003,
+    "first_person_ratio": 0.4085382490135364,
+    "exclamation_ratio": 0.4066840116209495,
+    "semicolon_ratio": 0.41727890794354494,
+    "comma_ratio": 0.4239886484492351,
+    "repeated_punctuation_ratio": 0.37944529737763805
+  },
+  "config": {
+    "text_column": "bio",
+    "identity_column": "identity_id",
+    "platform_column": "platform",
+    "split_column": "split",
+    "seed": 42,
+    "max_edits_per_bio": 3,
+    "min_words_for_edit": 4,
+    "objective_tolerance": 1e-09
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "artifacts": {
+    "stylometric": {
+      "original": "data/cross_platform/linksocial/profiles.parquet",
+      "protected": "results/protectors/research/stylometric/linksocial_profiles_protected.parquet",
+      "keys": [
+        "identity_id",
+        "platform"
+      ],
+      "text_column": "bio"
+    },
+    "metadata": {
+      "original": "data/metadata/metadata_v2.csv",
+      "protected": "results/protectors/research/metadata/metadata_v2_protected.csv",
+      "keys": [
+        "pair_id"
+      ],
+      "split_column": "split",
+      "require_split": true
+    },
+    "temporal": {
+      "original": "data/sequences/xsitetraj_gru.parquet",
+      "protected": "results/protectors/research/temporal/xsitetraj_gru_temporal_protected.parquet",
+      "keys": [
+        "unified_user_id",
+        "platform"
+      ],
+      "sequence_column": "timestamps"
+    },
+    "behavioral": {
+      "original": "data/sequences/xsitetraj_gru.parquet",
+      "protected": "results/protectors/research/behavioral/xsitetraj_gru_behavioral_protected.parquet",
+      "keys": [
+        "unified_user_id",
+        "platform"
+      ]
+    },
+    "cross_platform": {
+      "original": "data/multimodal/xsitetraj_features.parquet",
+      "protected": "results/protectors/research/cross_platform/xsitetraj_user_representations_protected.parquet",
+      "keys": [
+        "unified_user_id",
+        "platform"
+      ],
+      "numeric_columns": []
+    },
+    "multimodal": {
+      "original": "data/multimodal/xsitetraj_features.parquet",
+      "protected": "results/protectors/research/multimodal/xsitetraj_multimodal_representations_protected.parquet",
+      "keys": [
+        "unified_user_id",
+        "platform"
+      ],
+      "numeric_columns": []
+    }
+  }
+}

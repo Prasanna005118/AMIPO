@@ -1,0 +1,49 @@
+[
+  {
+    "job": "stylometric_pan20_and_discord",
+    "index": 1,
+    "started_at": "2026-12-08T10:07:22.953500+00:00",
+    "status": "running",
+    "seconds": 30.97,
+    "error": null,
+    "traceback": null,
+    "artifacts": [
+      {
+        "path": "attackers/metrics/stylometric_pan20_test.json",
+        "size_bytes": 164,
+        "modified_time_ns": 1796724446685506817,
+        "sha256": "00660014a9628a0953fa155e456c14a08d1e7e4811506ac6a012473b1b2077b4",
+        "change": "modified"
+      },
+      {
+        "path": "attackers/metrics/stylometric_pan20_validation.json",
+        "size_bytes": 164,
+        "modified_time_ns": 1796724446175364257,
+        "sha256": "0708d052fa60142887a36ad62cab29768779f4ec5f32db58cf1dcf49257c33d4",
+        "change": "modified"
+      },
+      {
+        "path": "attackers/predictions/stylometric_pan20_test.parquet",
+        "size_bytes": 27736,
+        "modified_time_ns": 1796724446687096987,
+        "sha256": "4c81d7aa20541aa62116c63ea9dd149ef9779b7d4ece040b538691c8e5c94294",
+        "change": "modified"
+      },
+      {
+        "path": "attackers/predictions/stylometric_pan20_validation.parquet",
+        "size_bytes": 29476,
+        "modified_time_ns": 1796724446177089146,
+        "sha256": "e4ca07cbe5fa2131fe7b490b88627b00b7100972b7fbdf5e14595d172faacdd1",
+        "change": "modified"
+      },
+      {
+        "path": "models/stylometric_pan20.joblib",
+        "size_bytes": 38792,
+        "modified_time_ns": 1796724445656081135,
+        "sha256": "bc59adc2d36ae7c0fd72760a7e53f61b00d53bfdb8e6eba3e6aec52490631792",
+        "change": "modified"
+      }
+    ],
+    "finished_at": "2026-12-08T10:07:53.923813+00:00"
+  }
+]

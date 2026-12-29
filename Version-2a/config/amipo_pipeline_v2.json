@@ -1,0 +1,199 @@
+{
+  "project_name": "AMIPO Version-2a",
+  "log_dir": "results/pipeline_runs/phase4_9",
+  "preflight": [
+    "data/dataset_registry.py",
+    "data/unified_loader.py",
+    "data/dataset_manifest.json",
+    "config/research_protectors.yaml"
+  ],
+  "phase_checks": [
+    {
+      "phase": 4,
+      "name": "Attacker suite — existing baseline artifacts",
+      "artifacts": [
+        "results/models/stylometric_discord.joblib",
+        "results/models/stylometric_pan20.joblib",
+        "results/models/metadata_catboost.joblib",
+        "results/models/temporal_gru.pt",
+        "results/models/behavioural_hmm_enriched.joblib",
+        "results/models/linksocial/linksocial_catboost.cbm",
+        "results/models/multimodal_mlp.pt"
+      ]
+    },
+    {
+      "phase": 5,
+      "name": "Centralized ILI — source artifacts requiring compatibility audit",
+      "artifacts": [
+        "results/evaluation/phase4/attacker_evaluation.json",
+        "results/evaluation/phase8/ili_full/ili_scenario_comparison.csv"
+      ]
+    },
+    {
+      "phase": 6,
+      "name": "Protector suite — existing protected artifacts",
+      "artifacts": [
+        "results/protectors/research/fasp_v2_2_lexpanded_ppdb/linksocial_profiles_protected.parquet",
+        "results/protectors/research/metadata_fa_ldp/fa_ldp_eps_0.5/metadata_v2_protected.csv",
+        "results/protectors/research/temporal/xsitetraj_gru_stochastic_shift_protected.parquet",
+        "results/protectors/research/behavioral/xsitetraj_gru_behavioral_protected.parquet",
+        "results/protectors/research/cross_platform/linksocial_pair_features_ic_protected.parquet",
+        "results/protectors/research/multimodal/xsitetraj_multimodal_representations_protected.parquet"
+      ]
+    },
+    {
+      "phase": 7,
+      "name": "Privacy and utility evaluation",
+      "artifacts": [
+        "results/evaluation/phase8/metadata_fa_ldp_adaptive/metadata_adaptive_summary.csv",
+        "results/evaluation/temporal_stochastic_shift_gru/seed_99/comparison.json"
+      ]
+    },
+    {
+      "phase": 8,
+      "name": "Experiment orchestration",
+      "artifacts": [
+        "config/amipo_pipeline.json",
+        "scripts/run_amipo.py"
+      ]
+    },
+    {
+      "phase": 9,
+      "name": "Completion and reproducibility",
+      "artifacts": [
+        "README.md",
+        "data/dataset_manifest.json"
+      ]
+    }
+  ],
+  "stages": [
+    {
+      "id": "phase4_existing_attackers",
+      "phase": 4,
+      "kind": "inventory",
+      "default_selected": true,
+      "full_mode_selected": true,
+      "description": "Verify the existing baseline model files. Does not retrain.",
+      "requires": [],
+      "outputs": [
+        "results/models/stylometric_discord.joblib",
+        "results/models/stylometric_pan20.joblib",
+        "results/models/metadata_catboost.joblib",
+        "results/models/temporal_gru.pt",
+        "results/models/behavioural_hmm_enriched.joblib",
+        "results/models/linksocial/linksocial_catboost.cbm",
+        "results/models/multimodal_mlp.pt"
+      ],
+      "depends_on": []
+    },
+    {
+      "id": "phase4_attacker_training",
+      "phase": 4,
+      "kind": "command",
+      "default_selected": false,
+      "full_mode_selected": false,
+      "gate": "attacker",
+      "required_flag": "--allow-attacker-training",
+      "description": "Optional baseline attacker training through the existing project entry point.",
+      "command": ["{python}", "scripts/run_attackers.py"],
+      "requires": ["data/dataset_registry.py", "data/unified_loader.py"],
+      "outputs": ["results/attackers/run_summary.json"],
+      "depends_on": []
+    },
+    {
+      "id": "phase5_full_ili",
+      "phase": 5,
+      "kind": "command",
+      "default_selected": false,
+      "full_mode_selected": false,
+      "gate": "ili",
+      "required_flag": "--allow-full-ili",
+      "description": "Strict full ILI; only enable after pair_id/split and alpha_sweep provenance audit.",
+      "command": [
+        "{python}", "scripts/calculate_full_ili.py", "--project-root", ".",
+        "--temporal-query-csv", "results/evaluation/phase8/temporal_paired_full/temporal_paired_query_results.csv"
+      ],
+      "requires": [
+        "results/evaluation/phase4/attacker_evaluation.json",
+        "results/evaluation/phase8/attackers/phase8_adaptive_attacker_suite.json",
+        "results/evaluation/phase8/metadata_fa_ldp_adaptive/metadata_adaptive_summary.csv",
+        "results/evaluation/phase8/temporal_paired_full/temporal_paired_query_results.csv",
+        "results/evaluation/phase8/attackers/behavioural/behavioural_original_test_predictions.parquet",
+        "results/evaluation/phase8/attackers/behavioural/behavioural_protected_test_predictions.parquet",
+        "results/evaluation/phase8/attackers/multimodal/multimodal_original_test_predictions.parquet",
+        "results/evaluation/phase8/attackers/multimodal/multimodal_protected_test_predictions.parquet"
+      ],
+      "outputs": ["results/evaluation/phase8/ili_full/ili_scenario_comparison.csv"],
+      "depends_on": []
+    },
+    {
+      "id": "phase6_protector_generation",
+      "phase": 6,
+      "kind": "command",
+      "default_selected": false,
+      "full_mode_selected": false,
+      "gate": "protector",
+      "required_flag": "--allow-protector-reruns",
+      "description": "Optional protector generation; existing protected artifacts are preserved by default.",
+      "command": ["{python}", "scripts/run_research_protectors.py"],
+      "requires": ["config/research_protectors.yaml"],
+      "outputs": ["results/protectors/research/run_manifest.json"],
+      "depends_on": []
+    },
+    {
+      "id": "phase7_metadata_adaptive_evaluation",
+      "phase": 7,
+      "kind": "command",
+      "default_selected": false,
+      "full_mode_selected": true,
+      "description": "Evaluate already-saved metadata attacker models against existing FA-LDP outputs.",
+      "command": ["{python}", "scripts/evaluate_metadata_fa_ldp.py", "--project-root", "."],
+      "requires": [
+        "data/metadata/metadata_v2.csv",
+        "results/protectors/research/metadata_fa_ldp/repeats/seed_11/models/original_baseline/catboost.cbm",
+        "results/protectors/research/metadata_fa_ldp/repeats/seed_11/fa_ldp_eps_0.5/metadata_v2_protected.csv"
+      ],
+      "outputs": [
+        "results/evaluation/phase8/metadata_fa_ldp_adaptive/metadata_adaptive_summary.csv",
+        "results/evaluation/phase8/metadata_fa_ldp_adaptive/metadata_adaptive_report.json"
+      ],
+      "depends_on": []
+    },
+    {
+      "id": "phase7_temporal_paired_evaluation",
+      "phase": 7,
+      "kind": "command",
+      "default_selected": false,
+      "full_mode_selected": false,
+      "description": "Optional paired temporal evaluation; separate from utility-only evaluation.",
+      "command": [
+        "{python}", "scripts/evaluate_temporal_protection_paired.py",
+        "--original", "data/sequences/xsitetraj_gru.parquet",
+        "--protected", "results/protectors/research/temporal/xsitetraj_gru_temporal_protected.parquet",
+        "--output", "results/evaluation/phase8/temporal_paired_full"
+      ],
+      "requires": [
+        "data/sequences/xsitetraj_gru.parquet",
+        "results/protectors/research/temporal/xsitetraj_gru_temporal_protected.parquet"
+      ],
+      "outputs": ["results/evaluation/phase8/temporal_paired_full/temporal_paired_query_results.csv"],
+      "depends_on": []
+    },
+    {
+      "id": "phase8_diagnostics",
+      "phase": 8,
+      "kind": "command",
+      "default_selected": false,
+      "full_mode_selected": false,
+      "description": "Existing diagnostic evaluator; only runs if adaptive attacker suite is already available.",
+      "command": ["{python}", "scripts/run_phase8_evaluation.py", "--project-root", "."],
+      "requires": ["results/evaluation/phase8/attackers/phase8_adaptive_attacker_suite.json"],
+      "outputs": [
+        "results/evaluation/phase8/phase8_report.json",
+        "results/evaluation/phase8/PHASE8_REPORT.md",
+        "results/evaluation/phase8/phase8_utility_summary.csv"
+      ],
+      "depends_on": []
+    }
+  ]
+}

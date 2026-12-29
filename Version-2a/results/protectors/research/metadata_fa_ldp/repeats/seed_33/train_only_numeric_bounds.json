@@ -1,0 +1,118 @@
+{
+  "gh_log_followers": [
+    0.0,
+    8.815963560853438
+  ],
+  "gh_log_following": [
+    0.0,
+    4.727387818712341
+  ],
+  "gh_log_public_repos": [
+    0.0,
+    6.403574197934815
+  ],
+  "gh_log_public_gists": [
+    0.0,
+    5.1298987149230735
+  ],
+  "gh_bio_length": [
+    18.0,
+    157.0
+  ],
+  "gh_profile_completeness": [
+    0.25,
+    1.0
+  ],
+  "md_log_followers": [
+    0.6931471805599453,
+    7.017506142941256
+  ],
+  "md_log_following": [
+    1.3862943611198906,
+    7.218176838403408
+  ],
+  "md_log_statuses": [
+    0.0,
+    9.711600390872473
+  ],
+  "md_bio_length": [
+    0.0,
+    488.0
+  ],
+  "md_profile_completeness": [
+    0.3,
+    0.95
+  ],
+  "followers_abs_diff": [
+    0.0,
+    8.122816380293493
+  ],
+  "following_abs_diff": [
+    0.0,
+    7.218176838403408
+  ],
+  "account_age_abs_diff": [
+    0.0,
+    6590.0
+  ],
+  "account_age_relative_diff": [
+    0.0,
+    0.9739526125843402
+  ],
+  "bio_length_abs_diff": [
+    0.0,
+    438.0
+  ],
+  "bio_length_relative_diff": [
+    0.0,
+    0.9933333333333333
+  ],
+  "profile_completeness_abs_diff": [
+    0.0,
+    0.7
+  ],
+  "name_similarity_ratio": [
+    0.0,
+    1.0
+  ],
+  "name_token_jaccard": [
+    0.0,
+    1.0
+  ],
+  "bio_tfidf_char_cosine": [
+    0.0,
+    0.8093149343585383
+  ],
+  "bio_token_jaccard": [
+    0.0,
+    0.6666666666666666
+  ],
+  "gh_normalized_bio_length": [
+    0.0,
+    124.0
+  ],
+  "md_normalized_bio_length": [
+    0.0,
+    406.0
+  ],
+  "gh_external_domain_count": [
+    0.0,
+    2.0
+  ],
+  "md_external_domain_count": [
+    0.0,
+    2.0
+  ],
+  "gh_profile_update_age_days": [
+    0.32535523466435184,
+    2493.2669588893637
+  ],
+  "md_last_status_age_days": [
+    0.49272076005787036,
+    2508.4934486447687
+  ],
+  "md_account_age_days": [
+    165.49365903782407,
+    3655.493439165486
+  ]
+}

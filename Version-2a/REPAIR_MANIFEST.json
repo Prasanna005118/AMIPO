@@ -1,0 +1,31 @@
+{
+  "project": "AMIPO Version-2a",
+  "bundle_type": "corrected source and configuration overlay",
+  "files": [
+    "scripts/run_phase8_evaluation.py",
+    "scripts/run_phase8_attackers.py",
+    "scripts/evaluate_metadata_fa_ldp.py",
+    "scripts/calculate_full_ili.py",
+    "scripts/finalize_phase8.py",
+    "scripts/run_amipo.py",
+    "config/amipo_pipeline.json",
+    "scripts/run_research_protectors.py",
+    "config/research_protectors.yaml",
+    "scripts/run_attackers.py",
+    "scripts/select_attacker_configs.py",
+    "data/unified_loader.py",
+    "data/dataset_registry.py",
+    "scripts/run_fasp_v3.py",
+    "data/cross_platform/xsitetraj_schema.json"
+  ],
+  "file_count": 15,
+  "source_data_and_results_included": false,
+  "protector_outputs_modified": false,
+  "notes": [
+    "scripts/run_fasp_v3.py is included to accept explicit text configuration delegation.",
+    "data/dataset_registry.py is included because the unified loader now requires dataset-specific identity columns.",
+    "data/cross_platform/xsitetraj_schema.json is included to declare the XSiteTraj pair-feature allowlist.",
+    "Phase 7 protector stages and Phase 4/Phase 8 attacker-training stages are disabled by default.",
+    "The full_ili stage is intentionally gated until strict pair_id/split prediction provenance and Phase 4 alpha selection are verified."
+  ]
+}

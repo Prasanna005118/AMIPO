@@ -1,0 +1,32 @@
+{
+  "project_root": "/home/primary-user/Desktop/AMIPO/Version-2a",
+  "run_id": "20261229_154951",
+  "started_at_utc": "2026-12-29T10:19:51.530065+00:00",
+  "status": "dry_run",
+  "requested_order": [
+    "baseline attackers",
+    "baseline evaluation",
+    "pre-protection ILI",
+    "protectors",
+    "protected attacker evaluation",
+    "final ILI",
+    "utility"
+  ],
+  "stages": [],
+  "notes": [
+    "Phases 1-3/data preparation are not rerun.",
+    "The previously selected IC policy is applied; the policy search is not repeated.",
+    "Five integrated research protectors are run (metadata, AR(1) temporal, behavioural, cross-platform IC, multimodal); the completed FA-SP v2.1 + Lexpanded-PPDB output is reused without rerunning text protection.",
+    "The LINKSOCIAL stylometric comparison is deliberately deferred until after baseline evaluation and uses the existing FA-SP PPDB-protected profiles."
+  ],
+  "fasp_protector": {
+    "implementation": "protectors/research/fasp_v2_1.py",
+    "backend": "Lexpanded-PPDB",
+    "existing_output": "results/protectors/research/fasp_v2_2_lexpanded_ppdb/linksocial_profiles_protected.parquet",
+    "manifest": "results/protectors/research/fasp_v2_2_lexpanded_ppdb/run_manifest.json",
+    "replacement_count": 3769,
+    "reused_without_rerun": true
+  },
+  "ic_policy_key_used": "000000111111111111",
+  "finished_at_utc": "2026-12-29T10:19:51.544931+00:00"
+}

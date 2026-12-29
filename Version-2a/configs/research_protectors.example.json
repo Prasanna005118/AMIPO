@@ -1,0 +1,44 @@
+{
+  "text_anonymizer": {
+    "seed": 42,
+    "rewrite_probability": 0.0
+  },
+  "metadata_ldp": {
+    "epsilon": 1.0,
+    "numeric_columns": [
+      "followers_abs_diff"
+    ],
+    "numeric_bounds": {
+      "followers_abs_diff": [
+        0,
+        1000000
+      ]
+    },
+    "categorical_columns": []
+  },
+  "temporal_correlated": {
+    "noise_scale": 60,
+    "correlation": 0.85,
+    "seed": 42
+  },
+  "behavioral_sequence": {
+    "noise_scale": 0.05,
+    "smoothing": 0.25,
+    "seed": 42
+  },
+  "cross_platform_adversarial": {
+    "input_dim": 38,
+    "representation_dim": 32,
+    "epochs": 30
+  },
+  "multimodal_adversarial": {
+    "modality_dims": {
+      "text": 128,
+      "metadata": 32,
+      "temporal": 8,
+      "behavior": 16
+    },
+    "representation_dim": 32,
+    "epochs": 30
+  }
+}

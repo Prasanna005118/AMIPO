@@ -1,0 +1,38 @@
+{
+  "variant": "foursquare_twitter",
+  "first_platform": "foursquare",
+  "second_platform": "twitter",
+  "original_train_pairs": 2432,
+  "fit_pairs_after_filtering": 1945,
+  "validation_pairs_after_filtering": 487,
+  "test_pairs_after_filtering": 610,
+  "missing_or_empty_account_timelines": 0,
+  "threshold_selected_on_validation": 0.00044336551218293607,
+  "validation": {
+    "threshold": 0.00044336551218293607,
+    "accuracy": 0.5010266940451745,
+    "balanced_accuracy": 0.5020491803278688,
+    "precision": 0.5,
+    "recall": 1.0,
+    "f1": 0.6666666666666666,
+    "roc_auc": 0.5328206166093233,
+    "pr_auc_average_precision": 0.5177649331030088,
+    "n_pairs": 487,
+    "positive_pairs": 243,
+    "negative_pairs": 244
+  },
+  "test": {
+    "threshold": 0.00044336551218293607,
+    "accuracy": 0.5,
+    "balanced_accuracy": 0.5,
+    "precision": 0.5,
+    "recall": 0.9967213114754099,
+    "f1": 0.6659364731653888,
+    "roc_auc": 0.608008599838753,
+    "pr_auc_average_precision": 0.582339164214674,
+    "n_pairs": 610,
+    "positive_pairs": 305,
+    "negative_pairs": 305
+  },
+  "validation_note": "Validation is a stratified pair-level holdout from CELink training pairs; it is not guaranteed to be account-disjoint from the fit subset."
+}

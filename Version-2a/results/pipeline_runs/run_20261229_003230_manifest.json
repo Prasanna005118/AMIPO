@@ -1,0 +1,49 @@
+{
+  "project": "AMIPO Version-2a",
+  "run_id": "20261229_003230",
+  "started_at": "2026-12-29T00:32:30.558034+05:30",
+  "mode": "dry-run",
+  "python": "/home/primary-user/Desktop/AMIPO/Version-2a/amipo/bin/python",
+  "python_version": "3.14.10 (main, Nov 25 2026, 05:25:10) [GCC 16.2.1 20261122]",
+  "cwd": "/home/primary-user/Desktop/AMIPO/Version-2a",
+  "stages": [
+    {
+      "id": "phase8_diagnostics",
+      "group": "evaluation",
+      "command": [
+        "/home/primary-user/Desktop/AMIPO/Version-2a/amipo/bin/python",
+        "scripts/run_phase8_evaluation.py",
+        "--project-root",
+        "."
+      ],
+      "requires": [
+        "results/evaluation/phase8/attackers/phase8_adaptive_attacker_suite.json"
+      ],
+      "outputs": [
+        "results/evaluation/phase8/phase8_report.json",
+        "results/evaluation/phase8/PHASE8_REPORT.md",
+        "results/evaluation/phase8/phase8_utility_summary.csv"
+      ],
+      "input_sha256": {
+        "config/amipo_pipeline.json": "3f5cc3a273a014377cfdcdbbea1178dcdd231c458ac780920d5f6e5720cb9720",
+        "results/evaluation/phase8/attackers/phase8_adaptive_attacker_suite.json": "890404b60d86281f6f09361643db75e0ad40584ff2889917c775e48655d010b0",
+        "scripts/run_phase8_evaluation.py": "43a76dcc1210ea20a32944ac089c90a7f718a0a5bc9dfc3b2510198012aeba44"
+      },
+      "output_sha256_before": {
+        "results/evaluation/phase8/phase8_report.json": "349fdf23ee151218cf94ddf5590a1cfd931de3be9bd5a9ec376d78e515a00497",
+        "results/evaluation/phase8/PHASE8_REPORT.md": "6aea595e07971e0b530273643bc557df8acdce30dcc91c56746db083eee50001",
+        "results/evaluation/phase8/phase8_utility_summary.csv": "0916d19cc415cca59f59e5f9324633f6f68abb9e809a18a8bc0daa58d6ac0f46"
+      },
+      "status": "blocked_existing_outputs",
+      "existing_outputs": [
+        "results/evaluation/phase8/phase8_report.json",
+        "results/evaluation/phase8/PHASE8_REPORT.md",
+        "results/evaluation/phase8/phase8_utility_summary.csv"
+      ],
+      "error": "Existing outputs are immutable unless --force is supplied."
+    }
+  ],
+  "finished_at": "2026-12-29T00:32:30.558537+05:30",
+  "status": "dry_run_complete",
+  "log_file": "results/pipeline_runs/run_20261229_003230.log"
+}

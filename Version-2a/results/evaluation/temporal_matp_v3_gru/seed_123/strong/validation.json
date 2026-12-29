@@ -1,0 +1,13 @@
+{
+  "n_pairs": 2704,
+  "positive_pairs": 1352,
+  "negative_pairs": 1352,
+  "threshold": 0.5,
+  "accuracy": 0.8494822485207101,
+  "balanced_accuracy": 0.8494822485207101,
+  "precision": 0.8571428571428571,
+  "recall": 0.8387573964497042,
+  "f1": 0.8478504672897196,
+  "roc_auc": 0.9195110902979586,
+  "average_precision": 0.9088376963057111
+}

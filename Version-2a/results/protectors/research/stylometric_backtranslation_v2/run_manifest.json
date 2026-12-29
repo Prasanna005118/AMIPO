@@ -1,0 +1,27 @@
+{
+  "method": "EN-DE-EN back-translation with heuristic protected spans and multilingual embedding gate",
+  "semantic_model": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+  "semantic_threshold": 0.88,
+  "content_overlap_threshold": 0.5,
+  "length_ratio_bounds": [
+    0.6,
+    1.5
+  ],
+  "seed": 42,
+  "sampled_training_identities": 100,
+  "sampled_profiles": 262,
+  "english_candidates": 164,
+  "accepted_transformations": 113,
+  "mean_semantic_similarity": 0.9569737315177917,
+  "integrity": {
+    "non_bio_columns_unchanged": true,
+    "validation_test_unchanged": true,
+    "empty_bios_unchanged": true
+  },
+  "limitations": [
+    "Protected-span detection is heuristic, not complete NER.",
+    "Embedding cosine is a semantic proxy, not factual-equivalence proof.",
+    "Only sampled training identities are changed in this pilot; no test privacy claim.",
+    "No formal differential privacy guarantee."
+  ]
+}

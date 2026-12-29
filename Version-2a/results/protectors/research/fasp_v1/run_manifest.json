@@ -1,0 +1,85 @@
+{
+  "protector": "FA-SP v1",
+  "input": "/home/primary-user/Desktop/AMIPO/Version-2a/data/cross_platform/linksocial/profiles.parquet",
+  "output": "/home/primary-user/Desktop/AMIPO/Version-2a/results/protectors/research/fasp_v1/linksocial_profiles_protected.parquet",
+  "rows": 23187,
+  "training_rows": 16230,
+  "validation_rows": 3477,
+  "test_rows": 3480,
+  "fitted_on": "train",
+  "transformation_uses_identity_labels": false,
+  "config": {
+    "seed": 42,
+    "text_column": "bio",
+    "identity_column": "identity_id",
+    "split_column": "split",
+    "min_word_length": 4,
+    "min_token_support": 3,
+    "min_vulnerability": 0.05,
+    "max_replacements": 2,
+    "max_replacement_fraction": 0.15,
+    "min_bio_length": 20,
+    "synonyms": {
+      "love": [
+        "enjoy"
+      ],
+      "enjoy": [
+        "appreciate"
+      ],
+      "help": [
+        "assist"
+      ],
+      "helping": [
+        "assisting"
+      ],
+      "working": [
+        "building"
+      ],
+      "work": [
+        "projects"
+      ],
+      "passionate": [
+        "enthusiastic"
+      ],
+      "passion": [
+        "interest"
+      ],
+      "learning": [
+        "studying"
+      ],
+      "creating": [
+        "building"
+      ],
+      "creative": [
+        "imaginative"
+      ],
+      "developer": [
+        "programmer"
+      ],
+      "designing": [
+        "crafting"
+      ],
+      "focused": [
+        "dedicated"
+      ],
+      "interested": [
+        "keen"
+      ],
+      "exploring": [
+        "discovering"
+      ]
+    }
+  },
+  "status_counts": {
+    "unchanged": 15375,
+    "skipped": 4808,
+    "transformed": 3004
+  },
+  "statistics": {
+    "unchanged_no_candidates": 15375,
+    "transformed": 3004,
+    "skipped_empty": 4031,
+    "skipped_short": 777
+  },
+  "non_text_columns_verified": true
+}

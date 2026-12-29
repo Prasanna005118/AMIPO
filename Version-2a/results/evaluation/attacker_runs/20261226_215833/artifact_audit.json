@@ -1,0 +1,1092 @@
+{
+  "description": "Inventory of files created or modified during this run. Split hints are inferred from filenames only and must be verified against the producing code before ILI use.",
+  "artifact_count": 67,
+  "artifacts_by_family": {
+    "stylometric": [
+      {
+        "job": "stylometric_linksocial",
+        "path": "evaluation/stylometric_linksocial/adaptive/model.joblib",
+        "family": "stylometric",
+        "is_prediction_file": false,
+        "split_hint": "unspecified",
+        "is_metrics_file": true
+      },
+      {
+        "job": "stylometric_linksocial",
+        "path": "evaluation/stylometric_linksocial/adaptive/test_predictions.parquet",
+        "family": "stylometric",
+        "is_prediction_file": true,
+        "split_hint": "test",
+        "is_metrics_file": true
+      },
+      {
+        "job": "stylometric_linksocial",
+        "path": "evaluation/stylometric_linksocial/adaptive/validation_predictions.parquet",
+        "family": "stylometric",
+        "is_prediction_file": true,
+        "split_hint": "validation",
+        "is_metrics_file": true
+      },
+      {
+        "job": "stylometric_linksocial",
+        "path": "evaluation/stylometric_linksocial/baseline/model.joblib",
+        "family": "stylometric",
+        "is_prediction_file": false,
+        "split_hint": "unspecified",
+        "is_metrics_file": true
+      },
+      {
+        "job": "stylometric_linksocial",
+        "path": "evaluation/stylometric_linksocial/baseline/test_predictions.parquet",
+        "family": "stylometric",
+        "is_prediction_file": true,
+        "split_hint": "test",
+        "is_metrics_file": true
+      },
+      {
+        "job": "stylometric_linksocial",
+        "path": "evaluation/stylometric_linksocial/baseline/validation_predictions.parquet",
+        "family": "stylometric",
+        "is_prediction_file": true,
+        "split_hint": "validation",
+        "is_metrics_file": true
+      },
+      {
+        "job": "stylometric_linksocial",
+        "path": "evaluation/stylometric_linksocial/frozen/test_predictions.parquet",
+        "family": "stylometric",
+        "is_prediction_file": true,
+        "split_hint": "test",
+        "is_metrics_file": true
+      },
+      {
+        "job": "stylometric_linksocial",
+        "path": "evaluation/stylometric_linksocial/frozen/validation_predictions.parquet",
+        "family": "stylometric",
+        "is_prediction_file": true,
+        "split_hint": "validation",
+        "is_metrics_file": true
+      },
+      {
+        "job": "stylometric_linksocial",
+        "path": "evaluation/stylometric_linksocial/stylometric_linksocial_report.json",
+        "family": "stylometric",
+        "is_prediction_file": false,
+        "split_hint": "unspecified",
+        "is_metrics_file": true
+      }
+    ],
+    "metadata": [
+      {
+        "job": "metadata",
+        "path": "attackers/metrics/metadata_catboost_test.json",
+        "family": "metadata",
+        "is_prediction_file": false,
+        "split_hint": "test",
+        "is_metrics_file": true
+      },
+      {
+        "job": "metadata",
+        "path": "attackers/metrics/metadata_catboost_validation.json",
+        "family": "metadata",
+        "is_prediction_file": false,
+        "split_hint": "validation",
+        "is_metrics_file": true
+      },
+      {
+        "job": "metadata",
+        "path": "attackers/metrics/metadata_logistic_test.json",
+        "family": "metadata",
+        "is_prediction_file": false,
+        "split_hint": "test",
+        "is_metrics_file": true
+      },
+      {
+        "job": "metadata",
+        "path": "attackers/metrics/metadata_logistic_validation.json",
+        "family": "metadata",
+        "is_prediction_file": false,
+        "split_hint": "validation",
+        "is_metrics_file": true
+      },
+      {
+        "job": "metadata",
+        "path": "attackers/metrics/metadata_random_forest_test.json",
+        "family": "metadata",
+        "is_prediction_file": false,
+        "split_hint": "test",
+        "is_metrics_file": true
+      },
+      {
+        "job": "metadata",
+        "path": "attackers/metrics/metadata_random_forest_validation.json",
+        "family": "metadata",
+        "is_prediction_file": false,
+        "split_hint": "validation",
+        "is_metrics_file": true
+      },
+      {
+        "job": "metadata",
+        "path": "attackers/predictions/metadata_catboost_test.parquet",
+        "family": "metadata",
+        "is_prediction_file": true,
+        "split_hint": "test",
+        "is_metrics_file": false
+      },
+      {
+        "job": "metadata",
+        "path": "attackers/predictions/metadata_catboost_validation.parquet",
+        "family": "metadata",
+        "is_prediction_file": true,
+        "split_hint": "validation",
+        "is_metrics_file": false
+      },
+      {
+        "job": "metadata",
+        "path": "attackers/predictions/metadata_logistic_test.parquet",
+        "family": "metadata",
+        "is_prediction_file": true,
+        "split_hint": "test",
+        "is_metrics_file": false
+      },
+      {
+        "job": "metadata",
+        "path": "attackers/predictions/metadata_logistic_validation.parquet",
+        "family": "metadata",
+        "is_prediction_file": true,
+        "split_hint": "validation",
+        "is_metrics_file": false
+      },
+      {
+        "job": "metadata",
+        "path": "attackers/predictions/metadata_random_forest_test.parquet",
+        "family": "metadata",
+        "is_prediction_file": true,
+        "split_hint": "test",
+        "is_metrics_file": false
+      },
+      {
+        "job": "metadata",
+        "path": "attackers/predictions/metadata_random_forest_validation.parquet",
+        "family": "metadata",
+        "is_prediction_file": true,
+        "split_hint": "validation",
+        "is_metrics_file": false
+      },
+      {
+        "job": "metadata",
+        "path": "models/metadata_catboost.joblib",
+        "family": "metadata",
+        "is_prediction_file": false,
+        "split_hint": "unspecified",
+        "is_metrics_file": false
+      },
+      {
+        "job": "metadata",
+        "path": "models/metadata_logistic.joblib",
+        "family": "metadata",
+        "is_prediction_file": false,
+        "split_hint": "unspecified",
+        "is_metrics_file": false
+      },
+      {
+        "job": "metadata",
+        "path": "models/metadata_random_forest.joblib",
+        "family": "metadata",
+        "is_prediction_file": false,
+        "split_hint": "unspecified",
+        "is_metrics_file": false
+      }
+    ],
+    "temporal": [
+      {
+        "job": "temporal_gru",
+        "path": "attackers/metrics/temporal_gru_test.json",
+        "family": "temporal",
+        "is_prediction_file": false,
+        "split_hint": "test",
+        "is_metrics_file": true
+      },
+      {
+        "job": "temporal_gru",
+        "path": "attackers/metrics/temporal_gru_validation.json",
+        "family": "temporal",
+        "is_prediction_file": false,
+        "split_hint": "validation",
+        "is_metrics_file": true
+      },
+      {
+        "job": "temporal_gru",
+        "path": "attackers/predictions/temporal_gru_test.parquet",
+        "family": "temporal",
+        "is_prediction_file": true,
+        "split_hint": "test",
+        "is_metrics_file": false
+      },
+      {
+        "job": "temporal_gru",
+        "path": "attackers/predictions/temporal_gru_validation.parquet",
+        "family": "temporal",
+        "is_prediction_file": true,
+        "split_hint": "validation",
+        "is_metrics_file": false
+      },
+      {
+        "job": "temporal_gru",
+        "path": "models/temporal_gru.pt",
+        "family": "temporal",
+        "is_prediction_file": false,
+        "split_hint": "unspecified",
+        "is_metrics_file": false
+      },
+      {
+        "job": "xsitetraj_temporal_fingerprints",
+        "path": "attackers/temporal_fingerprints_xsitetraj/metrics_by_direction.csv",
+        "family": "temporal",
+        "is_prediction_file": false,
+        "split_hint": "unspecified",
+        "is_metrics_file": true
+      },
+      {
+        "job": "xsitetraj_temporal_fingerprints",
+        "path": "attackers/temporal_fingerprints_xsitetraj/overall_metrics.csv",
+        "family": "temporal",
+        "is_prediction_file": false,
+        "split_hint": "unspecified",
+        "is_metrics_file": true
+      },
+      {
+        "job": "xsitetraj_temporal_fingerprints",
+        "path": "attackers/temporal_fingerprints_xsitetraj/query_results.csv",
+        "family": "temporal",
+        "is_prediction_file": false,
+        "split_hint": "unspecified",
+        "is_metrics_file": false
+      },
+      {
+        "job": "xsitetraj_temporal_fingerprints",
+        "path": "attackers/temporal_fingerprints_xsitetraj/selection.json",
+        "family": "temporal",
+        "is_prediction_file": false,
+        "split_hint": "unspecified",
+        "is_metrics_file": false
+      }
+    ],
+    "behavioural_or_xsitetraj": [
+      {
+        "job": "behavioural_xsitetraj_hmm",
+        "path": "attackers/metrics/behavioural_hmm_enriched_test.json",
+        "family": "behavioural_or_xsitetraj",
+        "is_prediction_file": false,
+        "split_hint": "test",
+        "is_metrics_file": true
+      },
+      {
+        "job": "behavioural_xsitetraj_hmm",
+        "path": "attackers/metrics/behavioural_hmm_enriched_validation.json",
+        "family": "behavioural_or_xsitetraj",
+        "is_prediction_file": false,
+        "split_hint": "validation",
+        "is_metrics_file": true
+      },
+      {
+        "job": "behavioural_xsitetraj_hmm",
+        "path": "attackers/predictions/behavioural_hmm_enriched_test.parquet",
+        "family": "behavioural_or_xsitetraj",
+        "is_prediction_file": true,
+        "split_hint": "test",
+        "is_metrics_file": false
+      },
+      {
+        "job": "behavioural_xsitetraj_hmm",
+        "path": "attackers/predictions/behavioural_hmm_enriched_validation.parquet",
+        "family": "behavioural_or_xsitetraj",
+        "is_prediction_file": true,
+        "split_hint": "validation",
+        "is_metrics_file": false
+      },
+      {
+        "job": "behavioural_xsitetraj_hmm",
+        "path": "models/behavioural_hmm_enriched.joblib",
+        "family": "behavioural_or_xsitetraj",
+        "is_prediction_file": false,
+        "split_hint": "unspecified",
+        "is_metrics_file": false
+      }
+    ],
+    "cross_platform": [
+      {
+        "job": "cross_platform_xsitetraj_siamese",
+        "path": "attackers/metrics/cross_platform_siamese_test.json",
+        "family": "cross_platform",
+        "is_prediction_file": false,
+        "split_hint": "test",
+        "is_metrics_file": true
+      },
+      {
+        "job": "cross_platform_xsitetraj_siamese",
+        "path": "attackers/metrics/cross_platform_siamese_validation.json",
+        "family": "cross_platform",
+        "is_prediction_file": false,
+        "split_hint": "validation",
+        "is_metrics_file": true
+      },
+      {
+        "job": "cross_platform_xsitetraj_siamese",
+        "path": "attackers/predictions/cross_platform_siamese_test.parquet",
+        "family": "cross_platform",
+        "is_prediction_file": true,
+        "split_hint": "test",
+        "is_metrics_file": false
+      },
+      {
+        "job": "cross_platform_xsitetraj_siamese",
+        "path": "attackers/predictions/cross_platform_siamese_validation.parquet",
+        "family": "cross_platform",
+        "is_prediction_file": true,
+        "split_hint": "validation",
+        "is_metrics_file": false
+      },
+      {
+        "job": "cross_platform_xsitetraj_siamese",
+        "path": "models/cross_platform_siamese.pt",
+        "family": "cross_platform",
+        "is_prediction_file": false,
+        "split_hint": "unspecified",
+        "is_metrics_file": false
+      },
+      {
+        "job": "cross_platform_linksocial",
+        "path": "attackers/linksocial/catboost_feature_importance.csv",
+        "family": "cross_platform",
+        "is_prediction_file": false,
+        "split_hint": "unspecified",
+        "is_metrics_file": false
+      },
+      {
+        "job": "cross_platform_linksocial",
+        "path": "attackers/linksocial/comparison_summary.json",
+        "family": "cross_platform",
+        "is_prediction_file": false,
+        "split_hint": "unspecified",
+        "is_metrics_file": true
+      },
+      {
+        "job": "cross_platform_linksocial",
+        "path": "attackers/linksocial/linksocial_catboost_metrics.json",
+        "family": "cross_platform",
+        "is_prediction_file": false,
+        "split_hint": "unspecified",
+        "is_metrics_file": true
+      },
+      {
+        "job": "cross_platform_linksocial",
+        "path": "attackers/linksocial/linksocial_catboost_test_predictions.parquet",
+        "family": "cross_platform",
+        "is_prediction_file": true,
+        "split_hint": "test",
+        "is_metrics_file": false
+      },
+      {
+        "job": "cross_platform_linksocial",
+        "path": "attackers/linksocial/linksocial_catboost_validation_predictions.parquet",
+        "family": "cross_platform",
+        "is_prediction_file": true,
+        "split_hint": "validation",
+        "is_metrics_file": false
+      },
+      {
+        "job": "cross_platform_linksocial",
+        "path": "attackers/linksocial/linksocial_logistic_regression_metrics.json",
+        "family": "cross_platform",
+        "is_prediction_file": false,
+        "split_hint": "unspecified",
+        "is_metrics_file": true
+      },
+      {
+        "job": "cross_platform_linksocial",
+        "path": "attackers/linksocial/linksocial_logistic_regression_test_predictions.parquet",
+        "family": "cross_platform",
+        "is_prediction_file": true,
+        "split_hint": "test",
+        "is_metrics_file": false
+      },
+      {
+        "job": "cross_platform_linksocial",
+        "path": "attackers/linksocial/linksocial_logistic_regression_validation_predictions.parquet",
+        "family": "cross_platform",
+        "is_prediction_file": true,
+        "split_hint": "validation",
+        "is_metrics_file": false
+      },
+      {
+        "job": "cross_platform_linksocial",
+        "path": "attackers/linksocial/linksocial_profile_hmm_forward_metrics.json",
+        "family": "cross_platform",
+        "is_prediction_file": false,
+        "split_hint": "unspecified",
+        "is_metrics_file": true
+      },
+      {
+        "job": "cross_platform_linksocial",
+        "path": "attackers/linksocial/linksocial_profile_hmm_forward_test_predictions.parquet",
+        "family": "cross_platform",
+        "is_prediction_file": true,
+        "split_hint": "test",
+        "is_metrics_file": false
+      },
+      {
+        "job": "cross_platform_linksocial",
+        "path": "attackers/linksocial/linksocial_profile_hmm_forward_validation_predictions.parquet",
+        "family": "cross_platform",
+        "is_prediction_file": true,
+        "split_hint": "validation",
+        "is_metrics_file": false
+      },
+      {
+        "job": "cross_platform_linksocial",
+        "path": "attackers/linksocial/linksocial_profile_hmm_reverse_metrics.json",
+        "family": "cross_platform",
+        "is_prediction_file": false,
+        "split_hint": "unspecified",
+        "is_metrics_file": true
+      },
+      {
+        "job": "cross_platform_linksocial",
+        "path": "attackers/linksocial/linksocial_profile_hmm_reverse_test_predictions.parquet",
+        "family": "cross_platform",
+        "is_prediction_file": true,
+        "split_hint": "test",
+        "is_metrics_file": false
+      },
+      {
+        "job": "cross_platform_linksocial",
+        "path": "attackers/linksocial/linksocial_profile_hmm_reverse_validation_predictions.parquet",
+        "family": "cross_platform",
+        "is_prediction_file": true,
+        "split_hint": "validation",
+        "is_metrics_file": false
+      },
+      {
+        "job": "cross_platform_linksocial",
+        "path": "models/linksocial/linksocial_catboost.cbm",
+        "family": "cross_platform",
+        "is_prediction_file": false,
+        "split_hint": "unspecified",
+        "is_metrics_file": false
+      },
+      {
+        "job": "cross_platform_linksocial",
+        "path": "models/linksocial/linksocial_catboost.joblib",
+        "family": "cross_platform",
+        "is_prediction_file": false,
+        "split_hint": "unspecified",
+        "is_metrics_file": false
+      },
+      {
+        "job": "cross_platform_linksocial",
+        "path": "models/linksocial/linksocial_logistic_regression.joblib",
+        "family": "cross_platform",
+        "is_prediction_file": false,
+        "split_hint": "unspecified",
+        "is_metrics_file": false
+      },
+      {
+        "job": "cross_platform_linksocial",
+        "path": "models/linksocial/linksocial_profile_hmm_forward.joblib",
+        "family": "cross_platform",
+        "is_prediction_file": false,
+        "split_hint": "unspecified",
+        "is_metrics_file": false
+      },
+      {
+        "job": "cross_platform_linksocial",
+        "path": "models/linksocial/linksocial_profile_hmm_reverse.joblib",
+        "family": "cross_platform",
+        "is_prediction_file": false,
+        "split_hint": "unspecified",
+        "is_metrics_file": false
+      }
+    ],
+    "multimodal": [
+      {
+        "job": "multimodal_mlp",
+        "path": "attackers/metrics/multimodal_mlp_test.json",
+        "family": "multimodal",
+        "is_prediction_file": false,
+        "split_hint": "test",
+        "is_metrics_file": true
+      },
+      {
+        "job": "multimodal_mlp",
+        "path": "attackers/metrics/multimodal_mlp_validation.json",
+        "family": "multimodal",
+        "is_prediction_file": false,
+        "split_hint": "validation",
+        "is_metrics_file": true
+      },
+      {
+        "job": "multimodal_mlp",
+        "path": "attackers/predictions/multimodal_mlp_test.parquet",
+        "family": "multimodal",
+        "is_prediction_file": true,
+        "split_hint": "test",
+        "is_metrics_file": false
+      },
+      {
+        "job": "multimodal_mlp",
+        "path": "attackers/predictions/multimodal_mlp_validation.parquet",
+        "family": "multimodal",
+        "is_prediction_file": true,
+        "split_hint": "validation",
+        "is_metrics_file": false
+      },
+      {
+        "job": "multimodal_mlp",
+        "path": "models/multimodal_mlp.pt",
+        "family": "multimodal",
+        "is_prediction_file": false,
+        "split_hint": "unspecified",
+        "is_metrics_file": false
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "job": "stylometric_linksocial",
+      "path": "evaluation/stylometric_linksocial/adaptive/model.joblib",
+      "family": "stylometric",
+      "is_prediction_file": false,
+      "split_hint": "unspecified",
+      "is_metrics_file": true
+    },
+    {
+      "job": "stylometric_linksocial",
+      "path": "evaluation/stylometric_linksocial/adaptive/test_predictions.parquet",
+      "family": "stylometric",
+      "is_prediction_file": true,
+      "split_hint": "test",
+      "is_metrics_file": true
+    },
+    {
+      "job": "stylometric_linksocial",
+      "path": "evaluation/stylometric_linksocial/adaptive/validation_predictions.parquet",
+      "family": "stylometric",
+      "is_prediction_file": true,
+      "split_hint": "validation",
+      "is_metrics_file": true
+    },
+    {
+      "job": "stylometric_linksocial",
+      "path": "evaluation/stylometric_linksocial/baseline/model.joblib",
+      "family": "stylometric",
+      "is_prediction_file": false,
+      "split_hint": "unspecified",
+      "is_metrics_file": true
+    },
+    {
+      "job": "stylometric_linksocial",
+      "path": "evaluation/stylometric_linksocial/baseline/test_predictions.parquet",
+      "family": "stylometric",
+      "is_prediction_file": true,
+      "split_hint": "test",
+      "is_metrics_file": true
+    },
+    {
+      "job": "stylometric_linksocial",
+      "path": "evaluation/stylometric_linksocial/baseline/validation_predictions.parquet",
+      "family": "stylometric",
+      "is_prediction_file": true,
+      "split_hint": "validation",
+      "is_metrics_file": true
+    },
+    {
+      "job": "stylometric_linksocial",
+      "path": "evaluation/stylometric_linksocial/frozen/test_predictions.parquet",
+      "family": "stylometric",
+      "is_prediction_file": true,
+      "split_hint": "test",
+      "is_metrics_file": true
+    },
+    {
+      "job": "stylometric_linksocial",
+      "path": "evaluation/stylometric_linksocial/frozen/validation_predictions.parquet",
+      "family": "stylometric",
+      "is_prediction_file": true,
+      "split_hint": "validation",
+      "is_metrics_file": true
+    },
+    {
+      "job": "stylometric_linksocial",
+      "path": "evaluation/stylometric_linksocial/stylometric_linksocial_report.json",
+      "family": "stylometric",
+      "is_prediction_file": false,
+      "split_hint": "unspecified",
+      "is_metrics_file": true
+    },
+    {
+      "job": "metadata",
+      "path": "attackers/metrics/metadata_catboost_test.json",
+      "family": "metadata",
+      "is_prediction_file": false,
+      "split_hint": "test",
+      "is_metrics_file": true
+    },
+    {
+      "job": "metadata",
+      "path": "attackers/metrics/metadata_catboost_validation.json",
+      "family": "metadata",
+      "is_prediction_file": false,
+      "split_hint": "validation",
+      "is_metrics_file": true
+    },
+    {
+      "job": "metadata",
+      "path": "attackers/metrics/metadata_logistic_test.json",
+      "family": "metadata",
+      "is_prediction_file": false,
+      "split_hint": "test",
+      "is_metrics_file": true
+    },
+    {
+      "job": "metadata",
+      "path": "attackers/metrics/metadata_logistic_validation.json",
+      "family": "metadata",
+      "is_prediction_file": false,
+      "split_hint": "validation",
+      "is_metrics_file": true
+    },
+    {
+      "job": "metadata",
+      "path": "attackers/metrics/metadata_random_forest_test.json",
+      "family": "metadata",
+      "is_prediction_file": false,
+      "split_hint": "test",
+      "is_metrics_file": true
+    },
+    {
+      "job": "metadata",
+      "path": "attackers/metrics/metadata_random_forest_validation.json",
+      "family": "metadata",
+      "is_prediction_file": false,
+      "split_hint": "validation",
+      "is_metrics_file": true
+    },
+    {
+      "job": "metadata",
+      "path": "attackers/predictions/metadata_catboost_test.parquet",
+      "family": "metadata",
+      "is_prediction_file": true,
+      "split_hint": "test",
+      "is_metrics_file": false
+    },
+    {
+      "job": "metadata",
+      "path": "attackers/predictions/metadata_catboost_validation.parquet",
+      "family": "metadata",
+      "is_prediction_file": true,
+      "split_hint": "validation",
+      "is_metrics_file": false
+    },
+    {
+      "job": "metadata",
+      "path": "attackers/predictions/metadata_logistic_test.parquet",
+      "family": "metadata",
+      "is_prediction_file": true,
+      "split_hint": "test",
+      "is_metrics_file": false
+    },
+    {
+      "job": "metadata",
+      "path": "attackers/predictions/metadata_logistic_validation.parquet",
+      "family": "metadata",
+      "is_prediction_file": true,
+      "split_hint": "validation",
+      "is_metrics_file": false
+    },
+    {
+      "job": "metadata",
+      "path": "attackers/predictions/metadata_random_forest_test.parquet",
+      "family": "metadata",
+      "is_prediction_file": true,
+      "split_hint": "test",
+      "is_metrics_file": false
+    },
+    {
+      "job": "metadata",
+      "path": "attackers/predictions/metadata_random_forest_validation.parquet",
+      "family": "metadata",
+      "is_prediction_file": true,
+      "split_hint": "validation",
+      "is_metrics_file": false
+    },
+    {
+      "job": "metadata",
+      "path": "models/metadata_catboost.joblib",
+      "family": "metadata",
+      "is_prediction_file": false,
+      "split_hint": "unspecified",
+      "is_metrics_file": false
+    },
+    {
+      "job": "metadata",
+      "path": "models/metadata_logistic.joblib",
+      "family": "metadata",
+      "is_prediction_file": false,
+      "split_hint": "unspecified",
+      "is_metrics_file": false
+    },
+    {
+      "job": "metadata",
+      "path": "models/metadata_random_forest.joblib",
+      "family": "metadata",
+      "is_prediction_file": false,
+      "split_hint": "unspecified",
+      "is_metrics_file": false
+    },
+    {
+      "job": "temporal_gru",
+      "path": "attackers/metrics/temporal_gru_test.json",
+      "family": "temporal",
+      "is_prediction_file": false,
+      "split_hint": "test",
+      "is_metrics_file": true
+    },
+    {
+      "job": "temporal_gru",
+      "path": "attackers/metrics/temporal_gru_validation.json",
+      "family": "temporal",
+      "is_prediction_file": false,
+      "split_hint": "validation",
+      "is_metrics_file": true
+    },
+    {
+      "job": "temporal_gru",
+      "path": "attackers/predictions/temporal_gru_test.parquet",
+      "family": "temporal",
+      "is_prediction_file": true,
+      "split_hint": "test",
+      "is_metrics_file": false
+    },
+    {
+      "job": "temporal_gru",
+      "path": "attackers/predictions/temporal_gru_validation.parquet",
+      "family": "temporal",
+      "is_prediction_file": true,
+      "split_hint": "validation",
+      "is_metrics_file": false
+    },
+    {
+      "job": "temporal_gru",
+      "path": "models/temporal_gru.pt",
+      "family": "temporal",
+      "is_prediction_file": false,
+      "split_hint": "unspecified",
+      "is_metrics_file": false
+    },
+    {
+      "job": "behavioural_xsitetraj_hmm",
+      "path": "attackers/metrics/behavioural_hmm_enriched_test.json",
+      "family": "behavioural_or_xsitetraj",
+      "is_prediction_file": false,
+      "split_hint": "test",
+      "is_metrics_file": true
+    },
+    {
+      "job": "behavioural_xsitetraj_hmm",
+      "path": "attackers/metrics/behavioural_hmm_enriched_validation.json",
+      "family": "behavioural_or_xsitetraj",
+      "is_prediction_file": false,
+      "split_hint": "validation",
+      "is_metrics_file": true
+    },
+    {
+      "job": "behavioural_xsitetraj_hmm",
+      "path": "attackers/predictions/behavioural_hmm_enriched_test.parquet",
+      "family": "behavioural_or_xsitetraj",
+      "is_prediction_file": true,
+      "split_hint": "test",
+      "is_metrics_file": false
+    },
+    {
+      "job": "behavioural_xsitetraj_hmm",
+      "path": "attackers/predictions/behavioural_hmm_enriched_validation.parquet",
+      "family": "behavioural_or_xsitetraj",
+      "is_prediction_file": true,
+      "split_hint": "validation",
+      "is_metrics_file": false
+    },
+    {
+      "job": "behavioural_xsitetraj_hmm",
+      "path": "models/behavioural_hmm_enriched.joblib",
+      "family": "behavioural_or_xsitetraj",
+      "is_prediction_file": false,
+      "split_hint": "unspecified",
+      "is_metrics_file": false
+    },
+    {
+      "job": "cross_platform_xsitetraj_siamese",
+      "path": "attackers/metrics/cross_platform_siamese_test.json",
+      "family": "cross_platform",
+      "is_prediction_file": false,
+      "split_hint": "test",
+      "is_metrics_file": true
+    },
+    {
+      "job": "cross_platform_xsitetraj_siamese",
+      "path": "attackers/metrics/cross_platform_siamese_validation.json",
+      "family": "cross_platform",
+      "is_prediction_file": false,
+      "split_hint": "validation",
+      "is_metrics_file": true
+    },
+    {
+      "job": "cross_platform_xsitetraj_siamese",
+      "path": "attackers/predictions/cross_platform_siamese_test.parquet",
+      "family": "cross_platform",
+      "is_prediction_file": true,
+      "split_hint": "test",
+      "is_metrics_file": false
+    },
+    {
+      "job": "cross_platform_xsitetraj_siamese",
+      "path": "attackers/predictions/cross_platform_siamese_validation.parquet",
+      "family": "cross_platform",
+      "is_prediction_file": true,
+      "split_hint": "validation",
+      "is_metrics_file": false
+    },
+    {
+      "job": "cross_platform_xsitetraj_siamese",
+      "path": "models/cross_platform_siamese.pt",
+      "family": "cross_platform",
+      "is_prediction_file": false,
+      "split_hint": "unspecified",
+      "is_metrics_file": false
+    },
+    {
+      "job": "cross_platform_linksocial",
+      "path": "attackers/linksocial/catboost_feature_importance.csv",
+      "family": "cross_platform",
+      "is_prediction_file": false,
+      "split_hint": "unspecified",
+      "is_metrics_file": false
+    },
+    {
+      "job": "cross_platform_linksocial",
+      "path": "attackers/linksocial/comparison_summary.json",
+      "family": "cross_platform",
+      "is_prediction_file": false,
+      "split_hint": "unspecified",
+      "is_metrics_file": true
+    },
+    {
+      "job": "cross_platform_linksocial",
+      "path": "attackers/linksocial/linksocial_catboost_metrics.json",
+      "family": "cross_platform",
+      "is_prediction_file": false,
+      "split_hint": "unspecified",
+      "is_metrics_file": true
+    },
+    {
+      "job": "cross_platform_linksocial",
+      "path": "attackers/linksocial/linksocial_catboost_test_predictions.parquet",
+      "family": "cross_platform",
+      "is_prediction_file": true,
+      "split_hint": "test",
+      "is_metrics_file": false
+    },
+    {
+      "job": "cross_platform_linksocial",
+      "path": "attackers/linksocial/linksocial_catboost_validation_predictions.parquet",
+      "family": "cross_platform",
+      "is_prediction_file": true,
+      "split_hint": "validation",
+      "is_metrics_file": false
+    },
+    {
+      "job": "cross_platform_linksocial",
+      "path": "attackers/linksocial/linksocial_logistic_regression_metrics.json",
+      "family": "cross_platform",
+      "is_prediction_file": false,
+      "split_hint": "unspecified",
+      "is_metrics_file": true
+    },
+    {
+      "job": "cross_platform_linksocial",
+      "path": "attackers/linksocial/linksocial_logistic_regression_test_predictions.parquet",
+      "family": "cross_platform",
+      "is_prediction_file": true,
+      "split_hint": "test",
+      "is_metrics_file": false
+    },
+    {
+      "job": "cross_platform_linksocial",
+      "path": "attackers/linksocial/linksocial_logistic_regression_validation_predictions.parquet",
+      "family": "cross_platform",
+      "is_prediction_file": true,
+      "split_hint": "validation",
+      "is_metrics_file": false
+    },
+    {
+      "job": "cross_platform_linksocial",
+      "path": "attackers/linksocial/linksocial_profile_hmm_forward_metrics.json",
+      "family": "cross_platform",
+      "is_prediction_file": false,
+      "split_hint": "unspecified",
+      "is_metrics_file": true
+    },
+    {
+      "job": "cross_platform_linksocial",
+      "path": "attackers/linksocial/linksocial_profile_hmm_forward_test_predictions.parquet",
+      "family": "cross_platform",
+      "is_prediction_file": true,
+      "split_hint": "test",
+      "is_metrics_file": false
+    },
+    {
+      "job": "cross_platform_linksocial",
+      "path": "attackers/linksocial/linksocial_profile_hmm_forward_validation_predictions.parquet",
+      "family": "cross_platform",
+      "is_prediction_file": true,
+      "split_hint": "validation",
+      "is_metrics_file": false
+    },
+    {
+      "job": "cross_platform_linksocial",
+      "path": "attackers/linksocial/linksocial_profile_hmm_reverse_metrics.json",
+      "family": "cross_platform",
+      "is_prediction_file": false,
+      "split_hint": "unspecified",
+      "is_metrics_file": true
+    },
+    {
+      "job": "cross_platform_linksocial",
+      "path": "attackers/linksocial/linksocial_profile_hmm_reverse_test_predictions.parquet",
+      "family": "cross_platform",
+      "is_prediction_file": true,
+      "split_hint": "test",
+      "is_metrics_file": false
+    },
+    {
+      "job": "cross_platform_linksocial",
+      "path": "attackers/linksocial/linksocial_profile_hmm_reverse_validation_predictions.parquet",
+      "family": "cross_platform",
+      "is_prediction_file": true,
+      "split_hint": "validation",
+      "is_metrics_file": false
+    },
+    {
+      "job": "cross_platform_linksocial",
+      "path": "models/linksocial/linksocial_catboost.cbm",
+      "family": "cross_platform",
+      "is_prediction_file": false,
+      "split_hint": "unspecified",
+      "is_metrics_file": false
+    },
+    {
+      "job": "cross_platform_linksocial",
+      "path": "models/linksocial/linksocial_catboost.joblib",
+      "family": "cross_platform",
+      "is_prediction_file": false,
+      "split_hint": "unspecified",
+      "is_metrics_file": false
+    },
+    {
+      "job": "cross_platform_linksocial",
+      "path": "models/linksocial/linksocial_logistic_regression.joblib",
+      "family": "cross_platform",
+      "is_prediction_file": false,
+      "split_hint": "unspecified",
+      "is_metrics_file": false
+    },
+    {
+      "job": "cross_platform_linksocial",
+      "path": "models/linksocial/linksocial_profile_hmm_forward.joblib",
+      "family": "cross_platform",
+      "is_prediction_file": false,
+      "split_hint": "unspecified",
+      "is_metrics_file": false
+    },
+    {
+      "job": "cross_platform_linksocial",
+      "path": "models/linksocial/linksocial_profile_hmm_reverse.joblib",
+      "family": "cross_platform",
+      "is_prediction_file": false,
+      "split_hint": "unspecified",
+      "is_metrics_file": false
+    },
+    {
+      "job": "xsitetraj_temporal_fingerprints",
+      "path": "attackers/temporal_fingerprints_xsitetraj/metrics_by_direction.csv",
+      "family": "temporal",
+      "is_prediction_file": false,
+      "split_hint": "unspecified",
+      "is_metrics_file": true
+    },
+    {
+      "job": "xsitetraj_temporal_fingerprints",
+      "path": "attackers/temporal_fingerprints_xsitetraj/overall_metrics.csv",
+      "family": "temporal",
+      "is_prediction_file": false,
+      "split_hint": "unspecified",
+      "is_metrics_file": true
+    },
+    {
+      "job": "xsitetraj_temporal_fingerprints",
+      "path": "attackers/temporal_fingerprints_xsitetraj/query_results.csv",
+      "family": "temporal",
+      "is_prediction_file": false,
+      "split_hint": "unspecified",
+      "is_metrics_file": false
+    },
+    {
+      "job": "xsitetraj_temporal_fingerprints",
+      "path": "attackers/temporal_fingerprints_xsitetraj/selection.json",
+      "family": "temporal",
+      "is_prediction_file": false,
+      "split_hint": "unspecified",
+      "is_metrics_file": false
+    },
+    {
+      "job": "multimodal_mlp",
+      "path": "attackers/metrics/multimodal_mlp_test.json",
+      "family": "multimodal",
+      "is_prediction_file": false,
+      "split_hint": "test",
+      "is_metrics_file": true
+    },
+    {
+      "job": "multimodal_mlp",
+      "path": "attackers/metrics/multimodal_mlp_validation.json",
+      "family": "multimodal",
+      "is_prediction_file": false,
+      "split_hint": "validation",
+      "is_metrics_file": true
+    },
+    {
+      "job": "multimodal_mlp",
+      "path": "attackers/predictions/multimodal_mlp_test.parquet",
+      "family": "multimodal",
+      "is_prediction_file": true,
+      "split_hint": "test",
+      "is_metrics_file": false
+    },
+    {
+      "job": "multimodal_mlp",
+      "path": "attackers/predictions/multimodal_mlp_validation.parquet",
+      "family": "multimodal",
+      "is_prediction_file": true,
+      "split_hint": "validation",
+      "is_metrics_file": false
+    },
+    {
+      "job": "multimodal_mlp",
+      "path": "models/multimodal_mlp.pt",
+      "family": "multimodal",
+      "is_prediction_file": false,
+      "split_hint": "unspecified",
+      "is_metrics_file": false
+    }
+  ]
+}

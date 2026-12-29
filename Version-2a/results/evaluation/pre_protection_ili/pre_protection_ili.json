@@ -1,0 +1,39 @@
+{
+  "generated_at_utc": "2026-12-29T11:54:20.745871+00:00",
+  "status": "PRE_PROTECTION_PHASE4_BASELINE",
+  "alpha": 0.5,
+  "dataset_aggregation": "min",
+  "normalization": "baseline",
+  "cumulative_aggregation": "hybrid5",
+  "specialized_families": [
+    "stylometric",
+    "metadata",
+    "temporal",
+    "behavioural",
+    "cross_platform"
+  ],
+  "specialized_weights": {
+    "stylometric": 0.05,
+    "metadata": 0.3,
+    "temporal": 0.15,
+    "behavioural": 0.3,
+    "cross_platform": 0.2
+  },
+  "family_scores": {
+    "stylometric": 0.5884153547960099,
+    "behavioural": 0.3613485742411131,
+    "metadata": 0.6800258564964448,
+    "multimodal": 0.6991140642303433,
+    "temporal": 0.762866494640043,
+    "cross_platform": 0.7446869618338272
+  },
+  "maximum_component": 0.762866494640043,
+  "maximum_families": [
+    "temporal"
+  ],
+  "specialized_weighted_mean": 0.6052004635238397,
+  "pre_protection_ili": 68.40334790819414,
+  "phase4_evaluation": "results/evaluation/phase4/attacker_evaluation.json",
+  "methodology_config": "experiments/configs/ili_methodology.json",
+  "interpretation": "Pure Phase-4 pre-protection ILI. The final matched comparative ILI is calculated after protected-arm evaluation and may have a different matched baseline because some families use Phase-8 adaptive or MATP-v3 paired protocols."
+}

@@ -1,0 +1,38 @@
+{
+  "protector": "DeLink-inspired character-level name obfuscation",
+  "implementation_status": "adaptation_not_faithful_reproduction",
+  "input": "/home/primary-user/Desktop/AMIPO/Version-2a/data/cross_platform/linksocial/profiles.parquet",
+  "output": "/home/primary-user/Desktop/AMIPO/Version-2a/results/protectors/delink/profiles_delink_username.parquet",
+  "audit": "/home/primary-user/Desktop/AMIPO/Version-2a/results/protectors/delink/delink_audit_username.csv",
+  "fields": [
+    "username"
+  ],
+  "seed": 42,
+  "edit_rate": 0.35,
+  "max_edits_per_token": 1,
+  "bigrams_mode": "rebuild",
+  "total_profiles": 23187,
+  "changed_profiles_any_field": 7812,
+  "changed_profiles_by_field": {
+    "username": 7812
+  },
+  "eligible_tokens_by_field": {
+    "username": 23828
+  },
+  "changed_tokens_by_field": {
+    "username": 7874
+  },
+  "bigrams_rebuilt_profiles": 7812,
+  "total_audit_rows": 7812,
+  "notes": [
+    "Deterministic for a fixed seed and profile key.",
+    "No identity_id or cross-platform counterpart is used.",
+    "Only selected username/full_name fields are modified.",
+    "Changed profiles have bigrams regenerated in rebuild mode.",
+    "Unchanged profiles retain original source bigrams.",
+    "Bigrams are overlapping two-character windows generated separately for username and full_name.",
+    "Each window is case-folded, whitespace-collapsed, and stripped.",
+    "Bigrams are concatenated username first, then full_name, without deduplication.",
+    "This is a DeLink-inspired adaptation, not a faithful reproduction."
+  ]
+}

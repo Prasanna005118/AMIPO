@@ -1,0 +1,39 @@
+{
+  "experiment": "FA-SP combinatorial protection",
+  "version": 1,
+  "timestamp_utc": "2026-12-13T20:00:44.328177+00:00",
+  "input_path": "/home/primary-user/Desktop/AMIPO/Version-2a/data/cross_platform/linksocial/profiles.parquet",
+  "output_directory": "/home/primary-user/Desktop/AMIPO/Version-2a/results/protectors/research/fasp_combinations",
+  "total_profiles": 23187,
+  "available_features": [
+    "username",
+    "full_name",
+    "bio",
+    "external_url",
+    "location",
+    "picture_url"
+  ],
+  "unavailable_features": [],
+  "total_combinations": 63,
+  "combinations_by_size": {
+    "1": 6,
+    "2": 15,
+    "3": 20,
+    "4": 15,
+    "5": 6,
+    "6": 1
+  },
+  "derived_fields_recalculated": [
+    "bigrams"
+  ],
+  "protection_methods": {
+    "username": "platform-scoped deterministic pseudonymization",
+    "full_name": "platform-scoped deterministic pseudonymization",
+    "bio": "FA-SP v2",
+    "external_url": "suppression",
+    "location": "suppression",
+    "picture_url": "URL suppression only; image content unchanged"
+  },
+  "summary_path": "/home/primary-user/Desktop/AMIPO/Version-2a/results/protectors/research/fasp_combinations/combination_summary.csv",
+  "all_combinations_verified": true
+}

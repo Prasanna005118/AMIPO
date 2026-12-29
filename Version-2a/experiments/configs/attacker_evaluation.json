@@ -1,0 +1,91 @@
+{
+  "seed": 42,
+  "bootstrap_replicates": 500,
+  "dataset_aggregation": "min",
+  "specialized_families": [
+    "stylometric", "metadata", "temporal", "behavioural", "cross_platform"
+  ],
+  "family_weights": {
+    "stylometric": 1.0,
+    "metadata": 1.0,
+    "temporal": 1.0,
+    "behavioural": 1.0,
+    "cross_platform": 1.0
+  },
+  "artifacts": [
+    {
+      "family": "stylometric",
+      "dataset": "PAN20",
+      "configuration": "LinearSVM",
+      "task": "classification",
+      "path": "results/attackers/predictions/stylometric_pan20_test.parquet",
+      "primary": true
+    },
+    {
+      "family": "stylometric",
+      "dataset": "Discord",
+      "configuration": "LinearSVM",
+      "task": "classification",
+      "path": "results/attackers/predictions/stylometric_discord_test.parquet",
+      "primary": true
+    },
+    {
+      "family": "metadata",
+      "dataset": "MetadataV2",
+      "configuration": "RandomForest",
+      "task": "classification",
+      "path": "results/attackers/predictions/metadata_random_forest_test.parquet",
+      "primary": true
+    },
+    {
+      "family": "temporal",
+      "dataset": "XSiteTraj",
+      "configuration": "GRU",
+      "task": "classification",
+      "path": "results/attackers/predictions/temporal_gru_test.parquet",
+      "primary": true
+    },
+    {
+      "family": "behavioural",
+      "dataset": "XSiteTraj",
+      "configuration": "EnrichedHMM",
+      "task": "classification",
+      "path": "results/attackers/predictions/behavioural_hmm_enriched_test.parquet",
+      "primary": true,
+      "provisional": true,
+      "note": "Provisional classification proxy only. Replace with a validated behavioural retrieval metric when its full-gallery evaluation protocol is defensible."
+    },
+    {
+      "family": "cross_platform",
+      "dataset": "XSiteTraj",
+      "configuration": "Siamese",
+      "task": "ranking",
+      "path": "results/attackers/predictions/cross_platform_siamese_test.parquet",
+      "query_cols": ["platform_pair", "identity_a"],
+      "label_col": "y_true",
+      "score_col": "score",
+      "primary": true,
+      "note": "MAP is conditional on eligible queries; coverage is reported separately."
+    },
+    {
+      "family": "cross_platform",
+      "dataset": "LINKSOCIAL",
+      "configuration": "CatBoost",
+      "task": "ranking",
+      "path": "results/attackers/linksocial/linksocial_catboost_test_predictions.parquet",
+      "query_cols": ["platform_pair", "identity_a"],
+      "label_col": "label",
+      "score_col": "score",
+      "primary": true,
+      "note": "Three candidates per query. Do not interpret as unrestricted large-gallery retrieval."
+    },
+    {
+      "family": "multimodal",
+      "dataset": "XSiteTraj",
+      "configuration": "MultiBranchMLP",
+      "task": "classification",
+      "path": "results/attackers/predictions/multimodal_mlp_test.parquet",
+      "primary": true
+    }
+  ]
+}

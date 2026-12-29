@@ -1,0 +1,84 @@
+{
+  "run_id": "20261226_225642",
+  "started_at": "2026-12-26T17:26:42.716392+00:00",
+  "project_root": "/home/primary-user/Desktop/AMIPO/Version-2a",
+  "quick_mode": false,
+  "full_run": true,
+  "expected_job_count": 10,
+  "jobs": [
+    {
+      "job": "stylometric_linksocial",
+      "status": "completed",
+      "seconds": 78.83,
+      "artifact_count": 9,
+      "error": null
+    },
+    {
+      "job": "metadata",
+      "status": "completed",
+      "seconds": 0.88,
+      "artifact_count": 15,
+      "error": null
+    },
+    {
+      "job": "temporal_gru",
+      "status": "completed",
+      "seconds": 96.21,
+      "artifact_count": 5,
+      "error": null
+    },
+    {
+      "job": "behavioural_xsitetraj_hmm",
+      "status": "completed",
+      "seconds": 139.04,
+      "artifact_count": 5,
+      "error": null
+    },
+    {
+      "job": "behavioural_celink_hmm",
+      "status": "completed",
+      "seconds": 134.66,
+      "artifact_count": 12,
+      "error": null
+    },
+    {
+      "job": "behavioural_celink_temporal_fingerprints",
+      "status": "completed",
+      "seconds": 686.27,
+      "artifact_count": 73,
+      "error": null
+    },
+    {
+      "job": "cross_platform_xsitetraj_siamese",
+      "status": "completed",
+      "seconds": 7.01,
+      "artifact_count": 5,
+      "error": null
+    },
+    {
+      "job": "cross_platform_linksocial",
+      "status": "completed",
+      "seconds": 103.81,
+      "artifact_count": 19,
+      "error": null
+    },
+    {
+      "job": "xsitetraj_temporal_fingerprints",
+      "status": "completed",
+      "seconds": 15.48,
+      "artifact_count": 4,
+      "error": null
+    },
+    {
+      "job": "multimodal_mlp",
+      "status": "completed",
+      "seconds": 8.43,
+      "artifact_count": 5,
+      "error": null
+    }
+  ],
+  "finished_at": "2026-12-26T17:47:53.942482+00:00",
+  "completed_jobs": 10,
+  "failed_jobs": 0,
+  "all_jobs_completed": true
+}

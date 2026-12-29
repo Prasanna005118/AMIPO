@@ -1,0 +1,69 @@
+{
+  "experiment": "Grouped permutation importance",
+  "model": "Saved original CatBoost model",
+  "test_pairs": 411,
+  "positive_pairs": 137,
+  "negative_pairs": 274,
+  "repeats_per_group": 30,
+  "seed": 42,
+  "permutation_stratification": "platform_pair",
+  "baseline": {
+    "roc_auc": 0.9766103681602644,
+    "pr_auc": 0.9702069496845669,
+    "f1_at_original_threshold": 0.9389312977099237
+  },
+  "feature_groups": {
+    "username": [
+      "username_ratio",
+      "username_char2_jaccard",
+      "username_char2_cosine",
+      "username_token_jaccard",
+      "username_both_present",
+      "username_either_present"
+    ],
+    "full_name": [
+      "full_name_ratio",
+      "full_name_char2_jaccard",
+      "full_name_char2_cosine",
+      "full_name_token_jaccard",
+      "full_name_both_present",
+      "full_name_either_present"
+    ],
+    "bio": [
+      "bio_ratio",
+      "bio_char2_jaccard",
+      "bio_char2_cosine",
+      "bio_token_jaccard",
+      "bio_both_present",
+      "bio_either_present"
+    ],
+    "location": [
+      "location_ratio",
+      "location_char2_jaccard",
+      "location_char2_cosine",
+      "location_token_jaccard",
+      "location_both_present",
+      "location_either_present"
+    ],
+    "external_url": [
+      "external_url_domain_jaccard",
+      "external_url_domain_cosine",
+      "external_url_exact_domain_match",
+      "external_url_both_present",
+      "external_url_either_present",
+      "external_url_count_min",
+      "external_url_count_max"
+    ],
+    "bigrams": [
+      "bigrams_jaccard",
+      "bigrams_cosine",
+      "bigrams_both_present",
+      "bigrams_either_present"
+    ],
+    "picture": [
+      "picture_both_present",
+      "picture_either_present",
+      "picture_url_exact_match"
+    ]
+  }
+}

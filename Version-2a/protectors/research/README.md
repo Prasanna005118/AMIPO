@@ -1,0 +1,1 @@
+The independent protector implementations are delivered as executable scripts under `scripts/` so each can be invoked directly and audited separately. They write protected Parquet outputs under `results/protectors/research/temporal/new_candidates/` and do not overwrite the existing temporal or MATP-v3 artifacts.

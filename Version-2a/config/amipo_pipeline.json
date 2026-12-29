@@ -1,0 +1,263 @@
+{
+  "project_name": "AMIPO Version-2a",
+  "log_dir": "results/pipeline_runs",
+  "execution_policy": {
+    "protectors_enabled_by_default": false,
+    "existing_phase7_artifacts_are_immutable_inputs": true,
+    "full_mode_runs_enabled_evaluation_stages_only": true,
+    "note": "No protector, dataset-preparation, Phase 4 attacker-training, or Phase 8 adaptive-attacker-training stage is enabled by default."
+  },
+  "stages": [
+    {
+      "id": "identity_compartmentalization",
+      "group": "protection",
+      "enabled": false,
+      "description": "Historical Phase 7 IC experiment; disabled to preserve completed outputs.",
+      "command": [
+        "{python}",
+        "scripts/run_identity_protection.py",
+        "--experiment",
+        "all"
+      ],
+      "requires": [
+        "data/cross_platform/linksocial/profiles.parquet",
+        "data/cross_platform/linksocial/identity_pairs.parquet",
+        "data/cross_platform/linksocial/pair_features.parquet"
+      ],
+      "outputs": [
+        "results/protectors/identity_compartmentalization/comparison_summary.json"
+      ],
+      "depends_on": []
+    },
+    {
+      "id": "research_protectors",
+      "group": "protection",
+      "enabled": false,
+      "description": "Six Phase 7 protector integrations; disabled because Phase 7 outputs already exist.",
+      "command": [
+        "{python}",
+        "scripts/run_research_protectors.py"
+      ],
+      "requires": [
+        "config/research_protectors.yaml"
+      ],
+      "outputs": [
+        "results/protectors/research/run_manifest.json"
+      ],
+      "depends_on": []
+    },
+    {
+      "id": "attacker_suite",
+      "group": "attackers",
+      "enabled": false,
+      "description": "Phase 4 baseline generation; disabled to prevent accidental retraining/overwriting.",
+      "command": [
+        "{python}",
+        "scripts/run_attackers.py"
+      ],
+      "requires": [],
+      "outputs": [
+        "results/attackers/run_summary.json"
+      ],
+      "depends_on": []
+    },
+    {
+      "id": "phase8_adaptive_attackers",
+      "group": "attackers",
+      "enabled": false,
+      "description": "Adaptive Phase 8 training already completed; run manually only when a deliberate repeat-seed experiment is intended.",
+      "command": [
+        "{python}",
+        "scripts/run_phase8_attackers.py"
+      ],
+      "requires": [
+        "results/protectors/research/behavioral/xsitetraj_gru_behavioral_protected.parquet",
+        "results/protectors/research/multimodal/xsitetraj_multimodal_representations_protected.parquet",
+        "results/protectors/research/cross_platform/linksocial_pair_features_ic_protected.parquet"
+      ],
+      "outputs": [
+        "results/evaluation/phase8/attackers/phase8_adaptive_attacker_suite.json"
+      ],
+      "depends_on": []
+    },
+    {
+      "id": "metadata_fa_ldp_adaptive",
+      "group": "evaluation",
+      "enabled": true,
+      "description": "Evaluate already-saved metadata attacker models; does not rerun FA-LDP protector or train models.",
+      "command": [
+        "{python}",
+        "scripts/evaluate_metadata_fa_ldp.py",
+        "--project-root",
+        "."
+      ],
+      "requires": [
+        "data/metadata/metadata_v2.csv",
+        "results/protectors/research/metadata_fa_ldp/repeats/seed_11/models/original_baseline/catboost.cbm",
+        "results/protectors/research/metadata_fa_ldp/repeats/seed_11/models/original_baseline/logistic_regression.joblib",
+        "results/protectors/research/metadata_fa_ldp/repeats/seed_11/models/original_baseline/random_forest.joblib",
+        "results/protectors/research/metadata_fa_ldp/repeats/seed_11/models/fa_ldp_eps_0.5/catboost.cbm",
+        "results/protectors/research/metadata_fa_ldp/repeats/seed_11/models/fa_ldp_eps_0.5/logistic_regression.joblib",
+        "results/protectors/research/metadata_fa_ldp/repeats/seed_11/models/fa_ldp_eps_0.5/random_forest.joblib",
+        "results/protectors/research/metadata_fa_ldp/repeats/seed_11/fa_ldp_eps_0.5/metadata_v2_protected.csv",
+        "results/protectors/research/metadata_fa_ldp/repeats/seed_11/models/fa_ldp_eps_1/catboost.cbm",
+        "results/protectors/research/metadata_fa_ldp/repeats/seed_11/models/fa_ldp_eps_1/logistic_regression.joblib",
+        "results/protectors/research/metadata_fa_ldp/repeats/seed_11/models/fa_ldp_eps_1/random_forest.joblib",
+        "results/protectors/research/metadata_fa_ldp/repeats/seed_11/fa_ldp_eps_1/metadata_v2_protected.csv",
+        "results/protectors/research/metadata_fa_ldp/repeats/seed_11/models/fa_ldp_eps_2/catboost.cbm",
+        "results/protectors/research/metadata_fa_ldp/repeats/seed_11/models/fa_ldp_eps_2/logistic_regression.joblib",
+        "results/protectors/research/metadata_fa_ldp/repeats/seed_11/models/fa_ldp_eps_2/random_forest.joblib",
+        "results/protectors/research/metadata_fa_ldp/repeats/seed_11/fa_ldp_eps_2/metadata_v2_protected.csv",
+        "results/protectors/research/metadata_fa_ldp/repeats/seed_22/models/original_baseline/catboost.cbm",
+        "results/protectors/research/metadata_fa_ldp/repeats/seed_22/models/original_baseline/logistic_regression.joblib",
+        "results/protectors/research/metadata_fa_ldp/repeats/seed_22/models/original_baseline/random_forest.joblib",
+        "results/protectors/research/metadata_fa_ldp/repeats/seed_22/models/fa_ldp_eps_0.5/catboost.cbm",
+        "results/protectors/research/metadata_fa_ldp/repeats/seed_22/models/fa_ldp_eps_0.5/logistic_regression.joblib",
+        "results/protectors/research/metadata_fa_ldp/repeats/seed_22/models/fa_ldp_eps_0.5/random_forest.joblib",
+        "results/protectors/research/metadata_fa_ldp/repeats/seed_22/fa_ldp_eps_0.5/metadata_v2_protected.csv",
+        "results/protectors/research/metadata_fa_ldp/repeats/seed_22/models/fa_ldp_eps_1/catboost.cbm",
+        "results/protectors/research/metadata_fa_ldp/repeats/seed_22/models/fa_ldp_eps_1/logistic_regression.joblib",
+        "results/protectors/research/metadata_fa_ldp/repeats/seed_22/models/fa_ldp_eps_1/random_forest.joblib",
+        "results/protectors/research/metadata_fa_ldp/repeats/seed_22/fa_ldp_eps_1/metadata_v2_protected.csv",
+        "results/protectors/research/metadata_fa_ldp/repeats/seed_22/models/fa_ldp_eps_2/catboost.cbm",
+        "results/protectors/research/metadata_fa_ldp/repeats/seed_22/models/fa_ldp_eps_2/logistic_regression.joblib",
+        "results/protectors/research/metadata_fa_ldp/repeats/seed_22/models/fa_ldp_eps_2/random_forest.joblib",
+        "results/protectors/research/metadata_fa_ldp/repeats/seed_22/fa_ldp_eps_2/metadata_v2_protected.csv",
+        "results/protectors/research/metadata_fa_ldp/repeats/seed_33/models/original_baseline/catboost.cbm",
+        "results/protectors/research/metadata_fa_ldp/repeats/seed_33/models/original_baseline/logistic_regression.joblib",
+        "results/protectors/research/metadata_fa_ldp/repeats/seed_33/models/original_baseline/random_forest.joblib",
+        "results/protectors/research/metadata_fa_ldp/repeats/seed_33/models/fa_ldp_eps_0.5/catboost.cbm",
+        "results/protectors/research/metadata_fa_ldp/repeats/seed_33/models/fa_ldp_eps_0.5/logistic_regression.joblib",
+        "results/protectors/research/metadata_fa_ldp/repeats/seed_33/models/fa_ldp_eps_0.5/random_forest.joblib",
+        "results/protectors/research/metadata_fa_ldp/repeats/seed_33/fa_ldp_eps_0.5/metadata_v2_protected.csv",
+        "results/protectors/research/metadata_fa_ldp/repeats/seed_33/models/fa_ldp_eps_1/catboost.cbm",
+        "results/protectors/research/metadata_fa_ldp/repeats/seed_33/models/fa_ldp_eps_1/logistic_regression.joblib",
+        "results/protectors/research/metadata_fa_ldp/repeats/seed_33/models/fa_ldp_eps_1/random_forest.joblib",
+        "results/protectors/research/metadata_fa_ldp/repeats/seed_33/fa_ldp_eps_1/metadata_v2_protected.csv",
+        "results/protectors/research/metadata_fa_ldp/repeats/seed_33/models/fa_ldp_eps_2/catboost.cbm",
+        "results/protectors/research/metadata_fa_ldp/repeats/seed_33/models/fa_ldp_eps_2/logistic_regression.joblib",
+        "results/protectors/research/metadata_fa_ldp/repeats/seed_33/models/fa_ldp_eps_2/random_forest.joblib",
+        "results/protectors/research/metadata_fa_ldp/repeats/seed_33/fa_ldp_eps_2/metadata_v2_protected.csv",
+        "results/protectors/research/metadata_fa_ldp/repeats/seed_44/models/original_baseline/catboost.cbm",
+        "results/protectors/research/metadata_fa_ldp/repeats/seed_44/models/original_baseline/logistic_regression.joblib",
+        "results/protectors/research/metadata_fa_ldp/repeats/seed_44/models/original_baseline/random_forest.joblib",
+        "results/protectors/research/metadata_fa_ldp/repeats/seed_44/models/fa_ldp_eps_0.5/catboost.cbm",
+        "results/protectors/research/metadata_fa_ldp/repeats/seed_44/models/fa_ldp_eps_0.5/logistic_regression.joblib",
+        "results/protectors/research/metadata_fa_ldp/repeats/seed_44/models/fa_ldp_eps_0.5/random_forest.joblib",
+        "results/protectors/research/metadata_fa_ldp/repeats/seed_44/fa_ldp_eps_0.5/metadata_v2_protected.csv",
+        "results/protectors/research/metadata_fa_ldp/repeats/seed_44/models/fa_ldp_eps_1/catboost.cbm",
+        "results/protectors/research/metadata_fa_ldp/repeats/seed_44/models/fa_ldp_eps_1/logistic_regression.joblib",
+        "results/protectors/research/metadata_fa_ldp/repeats/seed_44/models/fa_ldp_eps_1/random_forest.joblib",
+        "results/protectors/research/metadata_fa_ldp/repeats/seed_44/fa_ldp_eps_1/metadata_v2_protected.csv",
+        "results/protectors/research/metadata_fa_ldp/repeats/seed_44/models/fa_ldp_eps_2/catboost.cbm",
+        "results/protectors/research/metadata_fa_ldp/repeats/seed_44/models/fa_ldp_eps_2/logistic_regression.joblib",
+        "results/protectors/research/metadata_fa_ldp/repeats/seed_44/models/fa_ldp_eps_2/random_forest.joblib",
+        "results/protectors/research/metadata_fa_ldp/repeats/seed_44/fa_ldp_eps_2/metadata_v2_protected.csv",
+        "results/protectors/research/metadata_fa_ldp/repeats/seed_55/models/original_baseline/catboost.cbm",
+        "results/protectors/research/metadata_fa_ldp/repeats/seed_55/models/original_baseline/logistic_regression.joblib",
+        "results/protectors/research/metadata_fa_ldp/repeats/seed_55/models/original_baseline/random_forest.joblib",
+        "results/protectors/research/metadata_fa_ldp/repeats/seed_55/models/fa_ldp_eps_0.5/catboost.cbm",
+        "results/protectors/research/metadata_fa_ldp/repeats/seed_55/models/fa_ldp_eps_0.5/logistic_regression.joblib",
+        "results/protectors/research/metadata_fa_ldp/repeats/seed_55/models/fa_ldp_eps_0.5/random_forest.joblib",
+        "results/protectors/research/metadata_fa_ldp/repeats/seed_55/fa_ldp_eps_0.5/metadata_v2_protected.csv",
+        "results/protectors/research/metadata_fa_ldp/repeats/seed_55/models/fa_ldp_eps_1/catboost.cbm",
+        "results/protectors/research/metadata_fa_ldp/repeats/seed_55/models/fa_ldp_eps_1/logistic_regression.joblib",
+        "results/protectors/research/metadata_fa_ldp/repeats/seed_55/models/fa_ldp_eps_1/random_forest.joblib",
+        "results/protectors/research/metadata_fa_ldp/repeats/seed_55/fa_ldp_eps_1/metadata_v2_protected.csv",
+        "results/protectors/research/metadata_fa_ldp/repeats/seed_55/models/fa_ldp_eps_2/catboost.cbm",
+        "results/protectors/research/metadata_fa_ldp/repeats/seed_55/models/fa_ldp_eps_2/logistic_regression.joblib",
+        "results/protectors/research/metadata_fa_ldp/repeats/seed_55/models/fa_ldp_eps_2/random_forest.joblib",
+        "results/protectors/research/metadata_fa_ldp/repeats/seed_55/fa_ldp_eps_2/metadata_v2_protected.csv"
+      ],
+      "outputs": [
+        "results/evaluation/phase8/metadata_fa_ldp_adaptive/metadata_adaptive_summary.csv",
+        "results/evaluation/phase8/metadata_fa_ldp_adaptive/metadata_adaptive_report.json"
+      ],
+      "depends_on": []
+    },
+    {
+      "id": "phase8_diagnostics",
+      "group": "evaluation",
+      "enabled": true,
+      "description": "Generate diagnostics from existing Phase 7/8 artifacts; no protector or attacker training.",
+      "command": [
+        "{python}",
+        "scripts/run_phase8_evaluation.py",
+        "--project-root",
+        "."
+      ],
+      "requires": [
+        "results/evaluation/phase8/attackers/phase8_adaptive_attacker_suite.json"
+      ],
+      "outputs": [
+        "results/evaluation/phase8/phase8_report.json",
+        "results/evaluation/phase8/PHASE8_REPORT.md",
+        "results/evaluation/phase8/phase8_utility_summary.csv"
+      ],
+      "depends_on": [
+        "phase8_adaptive_attackers"
+      ]
+    },
+    {
+      "id": "temporal_paired_evaluation",
+      "group": "evaluation",
+      "enabled": false,
+      "description": "Optional paired temporal query evaluation; disabled until explicitly approved.",
+      "command": [
+        "{python}",
+        "scripts/evaluate_temporal_protection_paired.py",
+        "--original",
+        "data/sequences/xsitetraj_gru.parquet",
+        "--protected",
+        "results/protectors/research/temporal/xsitetraj_gru_temporal_protected.parquet",
+        "--output",
+        "results/evaluation/phase8/temporal_paired_full"
+      ],
+      "requires": [
+        "data/sequences/xsitetraj_gru.parquet",
+        "results/protectors/research/temporal/xsitetraj_gru_temporal_protected.parquet"
+      ],
+      "outputs": [
+        "results/evaluation/phase8/temporal_paired_full/temporal_paired_query_results.csv"
+      ],
+      "depends_on": []
+    },
+    {
+      "id": "full_ili",
+      "group": "evaluation",
+      "enabled": false,
+      "description": "Temporarily gated: strict ILI now requires refreshed Phase 8 prediction files carrying pair_id/split provenance, plus a verified Phase 4 alpha_sweep row for the selected alpha. Enable only after those artifacts pass the audit.",
+      "command": [
+        "{python}",
+        "scripts/calculate_full_ili.py",
+        "--project-root",
+        ".",
+        "--temporal-query-csv",
+        "results/evaluation/phase8/temporal_paired_full/temporal_paired_query_results.csv"
+      ],
+      "requires": [
+        "results/evaluation/phase4/attacker_evaluation.json",
+        "results/evaluation/phase8/attackers/phase8_adaptive_attacker_suite.json",
+        "results/evaluation/phase8/metadata_fa_ldp_adaptive/metadata_adaptive_summary.csv",
+        "results/evaluation/phase8/temporal_paired_full/temporal_paired_query_results.csv",
+        "results/evaluation/phase8/attackers/behavioural/behavioural_original_test_predictions.parquet",
+        "results/evaluation/phase8/attackers/behavioural/behavioural_protected_test_predictions.parquet",
+        "results/evaluation/phase8/attackers/multimodal/multimodal_original_test_predictions.parquet",
+        "results/evaluation/phase8/attackers/multimodal/multimodal_protected_test_predictions.parquet"
+      ],
+      "outputs": [
+        "results/evaluation/phase8/ili_full/ili_scenario_comparison.csv"
+      ],
+      "depends_on": [
+        "metadata_fa_ldp_adaptive",
+        "phase8_adaptive_attackers",
+        "temporal_paired_evaluation"
+      ]
+    }
+  ],
+  "notes": [
+    "Full mode is safe by default: Phase 7 protectors and Phase 4/Phase 8 attacker training are disabled.",
+    "The Phase 8 adaptive attacker outputs already on disk may predate the new strict pair_id/split fields; the full ILI stage is therefore gated until refreshed artifacts are verified.",
+    "Do not enable full_ili or adaptive attacker training until the source and artifact audit confirms the local Phase 4/8 provenance."
+  ]
+}

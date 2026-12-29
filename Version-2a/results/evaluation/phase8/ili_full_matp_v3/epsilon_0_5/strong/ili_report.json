@@ -1,0 +1,182 @@
+{
+  "generated_at_utc": "2026-12-29T13:10:25.135537+00:00",
+  "status": "SIX_FAMILY_SLOTS_PRESENT_PARTIAL_MATCHED_PROTECTED_EVIDENCE",
+  "six_family_slots_present": true,
+  "complete_family_coverage": false,
+  "matched_protected_evidence_complete": false,
+  "strict_protocol_homogeneity": false,
+  "alpha": 0.5,
+  "dataset_aggregation": "min",
+  "normalization": "baseline",
+  "cumulative_aggregation": "hybrid5",
+  "specialized_families": [
+    "stylometric",
+    "metadata",
+    "temporal",
+    "behavioural",
+    "cross_platform"
+  ],
+  "specialized_weights": {
+    "stylometric": 0.05,
+    "metadata": 0.3,
+    "temporal": 0.15,
+    "behavioural": 0.3,
+    "cross_platform": 0.2
+  },
+  "metadata_epsilon": 0.5,
+  "metadata_seed_count": 5,
+  "temporal_profile": "strong",
+  "temporal_seed_count": 5,
+  "baseline": {
+    "ili": 74.34907649004516,
+    "maximum_component": 0.7689875462410293,
+    "maximum_families": [
+      "temporal"
+    ],
+    "specialized_weighted_mean": 0.7179939835598739,
+    "family_scores": {
+      "stylometric": 0.5884153547960099,
+      "metadata": 0.6800258564964448,
+      "temporal": 0.7689875462410293,
+      "behavioural": 0.7342664485607339,
+      "cross_platform": 0.7446869618338272,
+      "multimodal": 0.7329599973159139
+    }
+  },
+  "protected": {
+    "ili": 64.54335063522885,
+    "maximum_component": 0.76348569633736,
+    "maximum_families": [
+      "temporal"
+    ],
+    "specialized_weighted_mean": 0.527381316367217,
+    "family_scores": {
+      "stylometric": 0.5884153547960099,
+      "metadata": 0.05650339379807449,
+      "temporal": 0.76348569633736,
+      "behavioural": 0.7251642789020823,
+      "cross_platform": 0.7446869618338272,
+      "multimodal": 0.2065772896442723
+    }
+  },
+  "delta_protected_minus_baseline": -9.805725854816316,
+  "absolute_reduction_points": 9.805725854816316,
+  "lower_is_better": true,
+  "coverage": {
+    "stylometric": {
+      "status": "included_no_improvement_assumed",
+      "reason": "FASP v3 is LINKSOCIAL-bio-only; no compatible protected PAN20/Discord task."
+    },
+    "metadata": {
+      "status": "updated_five_seed_adaptive_FA_LDP",
+      "metric": "normalized_leakage",
+      "baseline_leakage": 0.6800258564964448
+    },
+    "behavioural": {
+      "status": "updated_matched_adaptive_phase8",
+      "metric": "normalized_macro_f1",
+      "original_macro_f1": 0.8228442990404893,
+      "protected_macro_f1": 0.8167761859347216,
+      "chance_baseline": 0.3333333333333333,
+      "n_test": 2464
+    },
+    "cross_platform": {
+      "status": "updated_LINKSOCIAL_MAP_XSiteTraj_held_at_Phase4",
+      "chance_baseline": 0.6111111111111109,
+      "original_linksocial_leakage": 0.9464285714285714,
+      "protected_linksocial_leakage": 0.9193349753694579,
+      "xsite_phase4_leakage": 0.7446869618338272,
+      "aggregation": "min across LINKSOCIAL and XSiteTraj"
+    },
+    "multimodal": {
+      "status": "updated_matched_adaptive_phase8",
+      "metric": "normalized_macro_f1",
+      "original_macro_f1": 0.8219733315439426,
+      "protected_macro_f1": 0.47105152642951487,
+      "chance_baseline": 0.3333333333333333,
+      "n_test": 2464
+    },
+    "temporal": {
+      "status": "updated_matched_temporal_matp_v3_gru",
+      "baseline_leakage_mean": 0.7689875462410293,
+      "baseline_leakage_std": 0.011742145298728746,
+      "protected_leakage_mean": 0.76348569633736,
+      "protected_leakage_std": 0.017367572372326685,
+      "n_seeds": 5,
+      "per_seed": [
+        {
+          "seed": 42,
+          "chance_macro_f1": 0.3333333333333333,
+          "baseline_macro_f1": 0.8414047012177853,
+          "protected_macro_f1": 0.8423029595246814,
+          "baseline_normalized_leakage": 0.7621070518266778,
+          "protected_normalized_leakage": 0.7634544392870221,
+          "delta_protected_minus_baseline": 0.0013473874603442404,
+          "n_test_pairs": 2464
+        },
+        {
+          "seed": 123,
+          "chance_macro_f1": 0.3333333333333333,
+          "baseline_macro_f1": 0.8494262379734976,
+          "protected_macro_f1": 0.8506327195574752,
+          "baseline_normalized_leakage": 0.7741393569602464,
+          "protected_normalized_leakage": 0.7759490793362128,
+          "delta_protected_minus_baseline": 0.0018097223759664383,
+          "n_test_pairs": 2464
+        },
+        {
+          "seed": 2026,
+          "chance_macro_f1": 0.3333333333333333,
+          "baseline_macro_f1": 0.8375512126206734,
+          "protected_macro_f1": 0.8425199503168121,
+          "baseline_normalized_leakage": 0.7563268189310102,
+          "protected_normalized_leakage": 0.7637799254752182,
+          "delta_protected_minus_baseline": 0.007453106544208055,
+          "n_test_pairs": 2464
+        },
+        {
+          "seed": 7,
+          "chance_macro_f1": 0.3333333333333333,
+          "baseline_macro_f1": 0.8576811265106528,
+          "protected_macro_f1": 0.8527644488408004,
+          "baseline_normalized_leakage": 0.7865216897659791,
+          "protected_normalized_leakage": 0.7791466732612006,
+          "delta_protected_minus_baseline": -0.007375016504778564,
+          "n_test_pairs": 2464
+        },
+        {
+          "seed": 99,
+          "chance_macro_f1": 0.3333333333333333,
+          "baseline_macro_f1": 0.8438952091474887,
+          "protected_macro_f1": 0.8233989095514309,
+          "baseline_normalized_leakage": 0.7658428137212331,
+          "protected_normalized_leakage": 0.7350983643271464,
+          "delta_protected_minus_baseline": -0.030744449394086715,
+          "n_test_pairs": 2464
+        }
+      ],
+      "attacker": "paired Siamese-GRU; macro-F1 normalized against per-seed majority-class macro-F1",
+      "pairing": "same test pair_index and labels for baseline/protected within each seed",
+      "profile": "strong",
+      "warning": "MATP-v3 is a stochastic heuristic, not a formal DP mechanism."
+    }
+  },
+  "method_notes": [
+    "User-selected baseline normalization, hybrid5 aggregation, min dataset aggregation, and specialized weights are retained.",
+    "Temporal uses the latest MATP-v3 paired Siamese-GRU evaluation; baseline/protected share test pair indices per seed.",
+    "Temporal leakage uses macro-F1 normalized against each seed's majority-class macro-F1 chance baseline.",
+    "Mild, moderate, and strong MATP-v3 profiles are reported separately; no profile is selected automatically.",
+    "Stylometric is held at Phase-4 baseline because FASP v3's LINKSOCIAL biography task is not compatible with PAN20/Discord.",
+    "Cross-platform combines LINKSOCIAL MAP with unchanged XSiteTraj Phase-4 leakage using min aggregation.",
+    "Behavioural and multimodal use matched Phase-8 adaptive predictions; metadata uses the five-seed FA-LDP summary.",
+    "All six slots are populated, but protected evidence is incomplete and attacker protocols differ; this is not a homogeneous common-attacker benchmark.",
+    "MATP-v3 is experimental and has no formal differential-privacy guarantee."
+  ],
+  "source_files": [
+    "results/evaluation/phase4/attacker_evaluation.json",
+    "results/evaluation/phase8/attackers/phase8_adaptive_attacker_suite.json",
+    "results/evaluation/phase8/metadata_fa_ldp_adaptive/metadata_adaptive_summary.csv",
+    "results/evaluation/temporal_matp_v3_gru/multi_profile_comparison.json",
+    "experiments/configs/ili_methodology.json"
+  ]
+}

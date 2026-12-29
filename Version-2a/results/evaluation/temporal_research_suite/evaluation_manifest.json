@@ -1,0 +1,28 @@
+{
+  "arms": [
+    "baseline",
+    "grid_6h",
+    "gap_reorder",
+    "gap_order_shuffle",
+    "hour_weekday_shuffle_diagnostic",
+    "matp_v3_mild",
+    "matp_v3_moderate",
+    "matp_v3_strong"
+  ],
+  "seeds": [
+    42,
+    123,
+    2026,
+    7,
+    99
+  ],
+  "epochs": 12,
+  "batch_size": 64,
+  "device": "cpu",
+  "notes": [
+    "All arms use same deterministic pair indices per seed.",
+    "GRU is independently retrained on each arm (adaptive evaluation).",
+    "GBM is a summary-statistics attacker, not equivalent to GRU.",
+    "No transformer attacker is included in this first toolkit version."
+  ]
+}

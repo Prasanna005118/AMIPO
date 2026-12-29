@@ -1,0 +1,5 @@
+AMIPO Phase 4–9 | run=20261229_004751_276469 | mode=safe
+[VERIFIED] phase4_existing_attackers
+Manifest: results/pipeline_runs/phase4_9/20261229_004751_276469/run_manifest.json
+Report: results/pipeline_runs/phase4_9/20261229_004751_276469/phase4_9_report.md
+Final status: success

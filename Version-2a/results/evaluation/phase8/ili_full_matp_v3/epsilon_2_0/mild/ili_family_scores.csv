@@ -1,0 +1,7 @@
+family,baseline_normalized_leakage,protected_normalized_leakage,delta_protected_minus_baseline,coverage_status
+behavioural,0.7342664485607339,0.7251642789020823,-0.009102169658651516,updated_matched_adaptive_phase8
+cross_platform,0.7446869618338272,0.7446869618338272,0.0,updated_LINKSOCIAL_MAP_XSiteTraj_held_at_Phase4
+metadata,0.6800258564964448,0.330689617110548,-0.34933623938589675,updated_five_seed_adaptive_FA_LDP
+multimodal,0.7329599973159139,0.2065772896442723,-0.5263827076716416,updated_matched_adaptive_phase8
+stylometric,0.5884153547960099,0.5884153547960099,0.0,included_no_improvement_assumed
+temporal,0.7689875462410293,0.7745837163826759,0.005596170141646595,updated_matched_temporal_matp_v3_gru

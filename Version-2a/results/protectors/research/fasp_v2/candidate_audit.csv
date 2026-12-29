@@ -1,0 +1,224 @@
+token,score,identity_frequency,cross_platform_support,observed_pos,stopword,lesk_senses_found,candidate_synonyms,candidate_count
+photographer,0.011929032796295687,556,244,"NN,NNP,RB",False,4,lensman,1
+designer,0.010035855322829145,481,193,"NN,NNP",False,5,decorator,1
+social,0.009864485729917214,869,251,"JJ,NNP",False,5,mixer; sociable; societal,3
+digital,0.009859247435903495,768,235,"JJ,NNP",False,1,,0
+marketing,0.009845992517029452,891,254,"NN,NNP",False,5,merchandising; selling,2
+media,0.009081965721496905,1085,263,"NNP,NNS",False,5,medium,1
+geek,0.00806207649322163,385,142,"NN,NNP",False,5,,0
+blogger,0.0076806205782194705,398,137,"NN,NNP",False,5,,0
+writer,0.0069743923205575755,403,125,"NN,NNP",False,5,author,1
+entrepreneur,0.006062635676159293,260,93,"NN,NNP",False,5,enterpriser,1
+husband,0.006021352418627813,240,90,"NN,NNP",False,5,hubby,1
+artist,0.0056936798965651824,266,88,"JJ,NN,NNP",False,4,,0
+developer,0.005611264097904783,336,94,"NN,NNP,VBP",False,4,,0
+tech,0.0056062923928609275,398,100,"JJ,NN,NNP",False,4,,0
+founder,0.00556391979037678,481,107,"NN,NNP",False,5,laminitis,1
+director,0.0054648108266997135,742,128,NNP,False,5,manager,1
+author,0.00540645407195866,180,74,"NN,NNP",False,5,writer,1
+music,0.005366102667196147,423,98,"NN,NNP",False,5,,0
+father,0.0052561265265205735,216,76,"NN,NNP",False,5,begetter,1
+design,0.004996861535249018,492,97,"NN,NNP",False,5,designing,1
+with,0.004957484838570364,576,103,IN,True,0,,0
+photography,0.004943219605996155,361,85,NNP,False,5,,0
+life,0.004644597250032676,503,91,"NN,NNP",False,5,liveliness; spirit; sprightliness,3
+lover,0.004410815896596727,363,76,"NN,NNP",False,5,buff; devotee; fan,3
+editor,0.0041718816613503466,298,67,"NN,NNP",False,5,,0
+consultant,0.004171161081025883,449,78,NNP,False,5,adviser; advisor,2
+travel,0.0041102749644839585,272,64,"NN,NNP,VBZ",False,5,traveling; travelling,2
+creative,0.004104523934792318,353,70,"JJ,NNP",False,1,originative,1
+graphic,0.004046224056660867,210,58,"JJ,NNP",False,5,,0
+engineer,0.0040315801292116725,262,62,NNP,False,5,technologist,1
+coffee,0.004019880935273354,158,53,"NN,NNP",False,5,java,1
+food,0.0037218923016787762,245,56,"NN,NNP",False,5,nutrient,1
+speaker,0.0037007884721769824,149,48,"NN,NNP",False,5,loudspeaker; talker; utterer; verbaliser; verbalizer,5
+enthusiast,0.0036945296580454773,237,55,"NN,NNP,VBD",False,4,partisan; partizan,2
+manager,0.003531636955111816,836,88,"NN,NNP",False,5,coach; director; handler,3
+strategist,0.003508691069165258,248,53,"JJ,NN,NNP",False,4,strategian,1
+technology,0.0034118298996149944,435,63,"NN,NNP",False,5,engineering,1
+business,0.0033813868248489653,553,69,NNP,False,5,concern,1
+world,0.003283438981217738,270,51,"NN,NNP",False,5,cosmos; creation; domain; existence; macrocosm; reality; universe,7
+people,0.0032521909816833824,201,46,"NNP,NNS",False,5,citizenry; mass; masses; multitude,4
+things,0.0031986190691937495,243,48,"NNP,NNS",False,5,thing,1
+love,0.0031772928235785326,404,57,"NN,VBP",False,5,,0
+wife,0.0030298876421297376,107,36,"NN,NNP",False,5,,0
+journalist,0.0030105800328607837,122,37,"NN,NNP",False,5,,0
+nerd,0.002834548162676576,138,36,"JJ,NN,RB",False,2,dweeb; grind; swot; wonk,4
+musician,0.0028320081957138293,99,33,"JJ,NN,NNP",False,4,instrumentalist; player,2
+producer,0.0027663823823792493,216,40,"NN,NNP",False,5,manufacturer,1
+software,0.0027357744026409907,242,41,"NN,NNP",False,5,package,1
+coach,0.002720410284754176,130,34,"NN,NNP",False,5,handler; manager,2
+foodie,0.002710486219913017,80,30,"NN,NNP",False,5,epicure; epicurean; gastronome; gourmet,4
+video,0.00270352573372991,148,35,"NN,NNP",False,5,,0
+gamer,0.0027026336821903483,119,33,"NN,NNP",False,0,,0
+about,0.002618603670772441,427,48,IN,True,0,,0
+filmmaker,0.0025681492090872376,75,28,NNP,False,5,,0
+teacher,0.002544415888747974,118,31,"JJ,NN,NNP",False,4,instructor,1
+http,0.002528625723815643,811,62,"NN,VBP",False,3,,0
+co-founder,0.002504146493087956,212,36,NNP,False,0,,0
+professional,0.0024617192220322062,224,36,"JJ,NN,NNP",False,5,master,1
+internet,0.002400182965703919,202,34,NNP,False,5,cyberspace; net,2
+periodista,0.0023798532878384557,43,23,NNP,False,0,,0
+community,0.002365102886707186,345,40,"NN,NNP",False,5,,0
+from,0.002332326404620443,243,35,IN,True,0,,0
+living,0.0023249570430304164,224,34,"NN,NNP,VBG",False,5,aliveness; animation; life; live,4
+student,0.0023225320472901475,165,31,"NN,NNP",False,5,educatee; pupil,2
+online,0.0023184871056513585,226,34,"JJ,NNP",False,1,,0
+radio,0.0022565084914788207,110,27,"NN,NNP",False,5,radiocommunication; wireless,2
+make,0.0022194819902978755,153,29,"NNP,VB",False,5,brand; create,2
+illustrator,0.002188343208057628,52,22,"NN,NNP",False,5,,0
+real,0.002172934102905531,110,26,"JJ,NNP",False,5,existent,1
+lifestyle,0.0021558012961785836,82,24,"JJ,NNP",False,4,,0
+since,0.0021315111995459527,86,24,IN,False,0,,0
+your,0.002099018240457619,208,30,PRP$,True,0,,0
+passionate,0.002089359714332241,110,25,"JJ,NN,NNP",False,1,,0
+based,0.002088915071553926,128,26,"VBD,VBN",False,5,base; establish; found; ground,4
+junkie,0.0020434087509184976,71,22,"NN,NNP",False,5,addict; freak; junky; nut,4
+pastor,0.0020059456380898686,50,20,NNP,False,5,curate; minister; parson; rector,4
+traveler,0.001973823893982366,99,23,"NN,NNP,VBD",False,4,traveller,1
+branding,0.0019657240332549477,55,20,"NN,NNP,VBG",False,5,brand; stigmatisation; stigmatization,3
+proud,0.0019484787672846035,87,22,"NN,NNP",False,0,,0
+good,0.0019457185266577935,144,25,"JJ,NNP",False,5,,0
+former,0.0019073168598393471,95,22,"JJ,NNP",False,5,,0
+product,0.0019057769531981078,178,26,"NN,NNP",False,5,intersection; merchandise; ware,3
+estate,0.0018602065835269048,56,19,NNP,False,5,,0
+more,0.0018539223079601607,171,25,"JJR,NNP,RBR",True,5,,0
+marketer,0.0017978299273350897,120,22,"NN,NNP",False,5,seller; trafficker; vender; vendor,4
+like,0.0017975960596776956,190,25,"IN,VBP",False,2,care; wish,2
+live,0.0017858013825090943,169,24,"JJ,NNP,VBP",False,3,unrecorded,1
+actor,0.0017674257925089666,42,17,"NN,NNP",False,5,doer; histrion; player; thespian; worker,5
+family,0.001749554148834488,133,22,"NN,NNP,RB",False,4,category; class; kin; kinsperson,4
+apple,0.0017475781913775742,92,20,"NN,NNP",False,5,,0
+time,0.0017338623502111401,187,24,"NN,NNP",False,5,sentence,1
+beer,0.0017268556758816365,78,19,"NN,NNP",False,5,,0
+sports,0.001716368603462927,99,20,"NNP,NNS",False,5,athletics; sport; sportsman; sportswoman; summercater,5
+socialmedia,0.0017161103851834948,120,21,"NN,NNP",False,0,,0
+addict,0.0017120893866963383,100,20,"NN,NNP,VBP",False,5,freak; hook; junkie; junky; nut,5
+expert,0.0017036566118700024,102,20,"NN,NNP,VBP",False,4,,0
+strategy,0.001699359032630229,148,22,"NN,NNP",False,5,scheme,1
+freelance,0.001695379784957091,230,25,"NN,NNP",False,5,freelancer; independent,2
+girl,0.0016874463663072126,86,19,"NN,NNP",False,5,girlfriend,1
+wine,0.0016841595869981827,53,17,"NN,NNP,VBP",False,5,,0
+owner,0.0016786622781130049,400,30,"NN,NNP",False,5,proprietor,1
+host,0.0016714877714657929,110,20,"NN,NNP",False,5,emcee,1
+film,0.001631300040735551,145,21,NNP,False,5,flick; movie; pic; picture,4
+runner,0.0016278099483864542,62,17,"NN,NNP",False,5,contrabandist; offset; smuggler; stolon,4
+maker,0.0016262917319478103,80,18,"NN,NNP",False,5,almighty; creator; divine; godhead; jehovah; lord; shaper,7
+fitness,0.0016185201934012855,48,16,"NN,NNP",False,5,seaworthiness,1
+blog,0.001606857747349174,128,20,"NNP,VBP",False,5,,0
+that,0.0015998713705839718,212,23,"DT,IN,WDT",True,0,,0
+news,0.0015991073666795838,107,19,"NN,NNP",False,5,newsworthiness,1
+realtor,0.0015909859807614504,38,15,NNP,False,5,,0
+global,0.0015699124603752194,115,19,"JJ,NNP",False,0,,0
+content,0.0015443551535264366,176,21,"JJ,NN,NNP",False,5,contented,1
+change,0.0015375612784800734,61,16,"NN,NNP,VB",False,5,alteration; commute; convert; exchange; modification,5
+culture,0.0015359421912840429,80,17,"NN,NNP",False,5,civilisation; civilization,2
+vegan,0.0015262233313686703,33,14,"NN,NNP",False,5,,0
+human,0.0015149438210648688,107,18,"JJ,NNP",False,5,homo; man,2
+experience,0.0015140464809609378,85,17,"NN,NNP",False,5,,0
+fashion,0.0014933884947032198,90,17,"NN,NNP",False,5,manner; mode; style; way,4
+chief,0.001485645478760135,170,20,"JJ,NNP",False,4,chieftain; head; headman,3
+podcaster,0.0014801047732132325,54,15,"NN,NNP",False,0,,0
+educator,0.0014742930249412106,55,15,"NN,NNP",False,5,pedagog; pedagogue,2
+startups,0.0014626107539651954,41,14,"NNP,NNS",False,5,inauguration; startup,2
+passion,0.0014585770666493629,77,16,NN,False,5,cacoethes; heat; mania; warmth,4
+jesus,0.0014486063491190601,43,14,NNP,False,5,christ; deliverer; redeemer; savior; saviour,5
+native,0.0014418411112508893,44,14,"JJ,NNP",False,5,aboriginal; aborigine; indigen; indigene,4
+wordpress,0.001441463698575069,61,15,NNP,False,0,,0
+game,0.0014363028956351066,62,15,"NN,NNP",False,5,,0
+specialist,0.0014359878653773558,259,22,"JJ,NN,NNP",False,4,specialiser; specializer,2
+advisor,0.0014164478095284596,66,15,NNP,False,5,adviser; consultant,2
+christian,0.0014131878981890795,88,16,"NN,NNP",False,5,,0
+development,0.0014049822310131562,240,21,"NN,NNP",False,5,growing; growth; maturation; ontogenesis; ontogeny,5
+trainer,0.0014017820075916043,91,16,"NN,NNP",False,5,,0
+para,0.0013835742570375048,96,16,NN,False,5,parity,1
+visual,0.0013730948827703417,99,16,NNP,False,0,,0
+mobile,0.0013715409057721347,126,17,"JJ,NNP",False,5,,0
+helping,0.0013706785352303509,56,14,VBG,False,5,aid; help; serve,3
+science,0.0013573807389589817,306,22,"NN,NNP,VBP",False,4,,0
+london,0.0013473758101116148,82,15,NNP,False,5,,0
+just,0.0013439315869459803,167,18,RB,True,5,but; merely; only; simply,4
+follower,0.0013404878536771299,29,12,"JJR,NN,NNP",False,4,,0
+architect,0.0013396958448458566,84,15,"NN,NNP",False,5,designer,1
+executive,0.0013348240617313155,171,18,NNP,False,5,,0
+communications,0.0013292590154879793,284,21,"NNP,NNPS",False,5,,0
+partner,0.0013075126744255198,120,16,NNP,False,5,mate; spouse,2
+loves,0.0013072339496596349,93,15,"NNS,VBZ",False,5,love,1
+optimist,0.0013021420221162212,21,11,NNP,False,5,,0
+professor,0.0013003510233117713,71,14,"NN,NNP",False,5,prof,1
+head,0.0012940230369745908,156,17,"NN,NNP",False,5,caput,1
+gmail,0.001280889247789729,101,15,NN,False,0,,0
+public,0.0012801930751784357,130,16,"JJ,NNP",False,5,populace; world,2
+cyclist,0.0012794913599452396,37,12,"NN,NNP",False,5,bicycler; bicyclist; wheeler,3
+work,0.0012780775587237683,163,17,"NN,NNP",False,5,study; workplace,2
+advocate,0.0012762549333181928,77,14,"JJ,NNP,VBP",False,4,advocator; exponent; proponent; recommend; urge,5
+games,0.0012686332498774253,79,14,"NNP,NNPS,NNS",False,5,game,1
+church,0.001267911280790361,57,13,NNP,False,5,,0
+dreamer,0.0012631327451314133,58,13,"NN,NNP,VB",False,4,escapist,1
+yoga,0.0012626284262557816,25,11,"NN,NNP",False,5,,0
+brand,0.001262453184220724,107,15,"NN,NNP",False,5,blade; firebrand; marque; steel; sword,5
+than,0.0012584345248095746,59,13,"IN,NNP",True,0,,0
+night,0.0012538139645879396,60,13,"NN,NNP",False,5,dark; nighttime,2
+google,0.001247855973707301,112,15,NNP,False,5,,0
+multimedia,0.0012468618078501843,85,14,NNP,False,5,,0
+beauty,0.0012416625849591943,43,12,"NN,NNP",False,5,beaut; dish; knockout; looker; lulu; mantrap; peach; ravisher; smasher; stunner; sweetheart,11
+craft,0.0012301924903158413,45,12,"NN,NNP,VB,VBP",False,5,trade,1
+vida,0.0012234467291207347,67,13,"FW,NN",False,0,,0
+thinker,0.0012192106354436,47,12,"NN,NNP",False,5,,0
+chef,0.0011923190016709566,34,11,"NN,NNP",False,5,,0
+storyteller,0.0011888185319987171,53,12,"NN,NNP",False,5,narrator; teller,2
+sales,0.0011885163830081078,170,16,NNS,False,5,,0
+learning,0.001181532830866383,78,13,"NNP,VBG",False,5,acquisition; learn; read; study; take,5
+user,0.0011794344199529683,55,12,"NN,NNP",False,5,,0
+data,0.0011745440286289742,80,13,"NNP,NNS",False,5,datum; information,2
+programmer,0.001170379643806487,57,12,NNP,False,5,coder,1
+arte,0.001160734586997794,39,11,"FW,NNP",False,0,,0
+aficionado,0.001160734586997794,39,11,"IN,NN,NNP,VBD",False,3,,0
+youtube,0.0011513738170318112,87,13,"NN,NNP,VB",False,0,,0
+most,0.0011490423165080852,62,12,"JJS,RBS",True,5,about; almost; near; nearly; nigh; virtually,6
+christ,0.0011478440238688924,25,10,NNP,False,5,deliverer; jesus; redeemer; savior; saviour,5
+photos,0.0011417850326246389,156,15,"JJ,NN,NNS",False,4,exposure; photo; photograph; pic; picture,5
+mind,0.0011381907028792616,43,11,"NN,NNP",False,5,brain; head; nous; psyche,4
+events,0.0011255684462823305,68,12,"NNP,NNS",False,5,event,1
+studio,0.0011212870071312287,97,13,NNP,False,5,,0
+heart,0.0011181955263516335,70,12,"NN,NNP",False,5,bosom,1
+beach,0.0011176097491566333,47,11,"NN,NNP",False,5,,0
+scientist,0.0011170732113976083,29,10,"NN,NNP",False,5,,0
+relations,0.0011101040147510983,101,13,"NNP,NNPS,NNS",False,5,coition; coitus; congress; copulation; dealings; intercourse; relation,7
+great,0.001107516706912986,73,12,"JJ,NNP",False,1,,0
+creator,0.0011073767977155017,102,13,"NN,NNP",False,5,almighty; divine; godhead; jehovah; lord; maker,6
+youtuber,0.0010965787712898516,32,10,NNP,False,0,,0
+indie,0.0010965787712898516,32,10,"FW,JJ,NNP",False,2,,0
+nature,0.0010939327999870223,77,12,"NN,NNP",False,5,,0
+award,0.001090159522406193,33,10,NNP,False,5,awarding; prize,2
+photo,0.0010687386924430149,85,12,"NN,NNP",False,5,exposure; photograph; pic; picture,4
+year,0.0010662427999543664,37,10,NN,False,5,,0
+techie,0.0010662427999543664,37,10,"JJ,NN,NNP",False,4,tekki,1
+amante,0.0010662427999543664,37,10,"FW,NN,NNP",False,0,,0
+technologist,0.0010662427999543664,37,10,"NN,NNP",False,5,engineer,1
+master,0.001065666030449663,156,14,NNP,False,5,maestro,1
+researcher,0.0010648292133004092,59,11,"NN,NNP",False,5,investigator,1
+commercial,0.0010606573205076335,38,10,"JJ,NNP",False,5,,0
+best,0.0010598909236418097,88,12,NNP,False,5,,0
+francisco,0.0010570733789550505,61,11,NNP,False,0,,0
+diseñador,0.0010567863562034843,22,9,"NN,NNP",False,0,,0
+comunicación,0.0010552132609070854,39,10,"FW,NN,NNP",False,0,,0
+innovation,0.0010513365056937032,91,12,"NN,NNP",False,5,conception; design; excogitation; invention,4
+animator,0.001051281736458584,11,8,"NN,NNP",False,5,energiser; energizer; vitaliser; vitalizer,4
+disney,0.0010499036363646034,40,10,NNP,False,5,,0
+podcast,0.0010495638036170584,63,11,"JJ,NN,NNP",False,0,,0
+wedding,0.001040649848491524,24,9,"NN,NNP,VBG",False,5,conjoin; espouse; hymeneals; marry; nuptials; wed,6
+winning,0.001040649848491524,24,9,"NNP,VBG",False,5,win,1
+leader,0.001040354650821462,95,12,"NN,NNP",False,5,,0
+consultor,0.0010347188207993285,43,10,NNP,False,0,,0
+adventures,0.0010347188207993285,43,10,"NNP,NNS,VBZ",False,5,adventure; chance; escapade; gamble; hazard; risk,6
+member,0.0010324144968921732,98,12,"NN,NNP",False,5,,0
+president,0.0010276381759695683,136,13,NNP,False,5,,0
+chicago,0.0010251604085965342,45,10,NNP,False,5,boodle; michigan; newmarket; stops,4
+where,0.0010205359536248715,46,10,"NNP,WRB",True,0,,0
+wars,0.001012895892199512,14,8,"NNP,NNS",False,5,war; warfare,2
+follow,0.0010117736338620526,144,13,"NNP,VB,VBP",False,3,,0
+avid,0.0010115751208758035,48,10,"NN,NNP",False,0,,0
+arts,0.001005081777232545,191,14,"NNP,NNS",False,5,art; artwork; graphics; humanities,4
+story,0.0010029728190449343,50,10,"NN,NNP",False,5,narration; narrative; tale,3
+bass,0.0010017937760661657,15,8,"NN,NNP",False,5,,0

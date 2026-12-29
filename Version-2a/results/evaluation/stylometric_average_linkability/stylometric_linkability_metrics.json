@@ -1,0 +1,106 @@
+{
+  "status": "success",
+  "experiment": "LINKSOCIAL bio-only stylometric cross-platform linkability",
+  "model": "StandardScaler + balanced LogisticRegression",
+  "profile_stylometric_features": 98,
+  "pair_features": 294,
+  "profile_rows": 23187,
+  "pair_rows": 69561,
+  "changed_bios": 6073,
+  "split_pair_counts": {
+    "train": 48690,
+    "test": 10440,
+    "validation": 10431
+  },
+  "class_counts": {
+    "train": {
+      "0": 32460,
+      "1": 16230
+    },
+    "validation": {
+      "0": 6954,
+      "1": 3477
+    },
+    "test": {
+      "0": 6960,
+      "1": 3480
+    }
+  },
+  "protocols": {
+    "original_baseline": {
+      "validation_best_f1": 0.5095229115594946,
+      "validation": {
+        "threshold": 0.4207615224560845,
+        "accuracy": 0.5012942191544435,
+        "balanced_accuracy": 0.570247339660627,
+        "precision": 0.3790152896619442,
+        "recall": 0.7771067011791775,
+        "f1": 0.5095229115594946,
+        "roc_auc": 0.6316847827570453,
+        "pr_auc_average_precision": 0.502777263692875,
+        "positive_prediction_rate": 0.6834435816316748,
+        "positive_label_rate": 0.3333333333333333
+      },
+      "test": {
+        "threshold": 0.4207615224560845,
+        "accuracy": 0.507375478927203,
+        "balanced_accuracy": 0.579382183908046,
+        "precision": 0.3844978469231838,
+        "recall": 0.7954022988505747,
+        "f1": 0.5184005993070512,
+        "roc_auc": 0.6486265936715551,
+        "pr_auc_average_precision": 0.5196531158943223,
+        "positive_prediction_rate": 0.6895593869731801,
+        "positive_label_rate": 0.3333333333333333
+      }
+    },
+    "frozen_attacker_on_protected": {
+      "threshold_source": "original validation",
+      "test": {
+        "threshold": 0.4207615224560845,
+        "accuracy": 0.5046934865900383,
+        "balanced_accuracy": 0.5774425287356322,
+        "precision": 0.3830405311938027,
+        "recall": 0.7956896551724137,
+        "f1": 0.5171351199925297,
+        "roc_auc": 0.646937673404677,
+        "pr_auc_average_precision": 0.5177431698839912,
+        "positive_prediction_rate": 0.6924329501915709,
+        "positive_label_rate": 0.3333333333333333
+      }
+    },
+    "adaptive_attacker_on_protected": {
+      "validation_best_f1": 0.5113952195664258,
+      "validation": {
+        "threshold": 0.4169703728447857,
+        "accuracy": 0.4943917169974116,
+        "balanced_accuracy": 0.5692407247627265,
+        "precision": 0.3772037720377204,
+        "recall": 0.7937877480586712,
+        "f1": 0.5113952195664258,
+        "roc_auc": 0.6318681232329233,
+        "pr_auc_average_precision": 0.5027250877835863,
+        "positive_prediction_rate": 0.7014667817083693,
+        "positive_label_rate": 0.3333333333333333
+      },
+      "test": {
+        "threshold": 0.4169703728447857,
+        "accuracy": 0.49789272030651344,
+        "balanced_accuracy": 0.5748563218390804,
+        "precision": 0.3804613297150611,
+        "recall": 0.8057471264367816,
+        "f1": 0.5168663594470047,
+        "roc_auc": 0.6463017530387105,
+        "pr_auc_average_precision": 0.5187245845749858,
+        "positive_prediction_rate": 0.7059386973180076,
+        "positive_label_rate": 0.3333333333333333
+      }
+    }
+  },
+  "limitations": [
+    "Short profile-bio stylometry, not long-document authorship attribution.",
+    "Only handcrafted style features and function-word frequencies are used; content words, usernames, names, URLs and metadata are excluded.",
+    "Frozen and adaptive results are both required to assess protection.",
+    "This is one controlled attacker, not proof against all attackers."
+  ]
+}

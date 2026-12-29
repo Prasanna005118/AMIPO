@@ -1,0 +1,3021 @@
+source,bio_token_frequency,candidate_count,candidate_examples
+marketing,2628,1,commercialization
+digital,1910,1,numerical
+school,1546,1,schools
+en,1202,1,fr
+business,1111,1,enterprise
+design,1089,1,layout
+founder,1064,1,founding
+developer,998,1,developers
+life,942,2,al-hayat | living
+technology,875,2,technological | technologies
+music,873,1,musical
+art,733,1,arts
+all,667,1,every
+new,663,1,news
+communications,567,1,communication
+science,567,2,sciences | scientific
+management,547,2,administration | managing
+entrepreneur,535,1,contractor
+graphic,530,1,chart
+world,494,1,global
+food,476,1,foods
+father,465,1,dad
+group,465,1,panel
+online,448,1,on-line
+not,435,1,n't
+living,384,2,life | live
+product,383,2,proceeds | products
+dad,381,3,daddy | father | papa
+institute,377,1,institut
+professional,377,3,occupational | professionals | vocational
+content,375,1,contents
+fan,369,1,blower
+people,368,1,persons
+arts,359,1,art
+engineering,346,1,genius
+assistant,344,1,deputy
+project,337,1,draft
+communication,328,1,communications
+like,320,1,similar
+student,319,1,students
+own,311,1,clean
+more,305,1,plus
+head,300,1,chief
+chief,292,1,head
+just,292,1,only
+live,283,1,living
+president,282,3,chair | chairman | chairperson
+education,277,1,educational
+film,271,2,films | movie
+real,269,3,actual | genuine | true
+services,267,1,service
+good,266,1,right
+photos,261,2,photographs | pictures
+intern,260,1,trainee
+work,259,1,working
+mom,258,3,mama | mommy | mother
+coordinator,256,1,co-ordinator
+seo,250,1,xu
+family,245,1,families
+english,240,1,french
+tv,236,1,television
+city,230,1,town
+partner,224,1,partners
+technical,212,1,techniques
+news,210,1,new
+officer,209,2,agent | personnel
+relations,208,2,relationship | relationships
+brand,204,2,mark | trademark
+production,203,1,filing
+wife,203,1,woman
+global,201,2,comprehensive | world
+expert,193,1,experts
+research,193,1,search
+out,192,1,outside
+sports,189,2,sport | sporting
+member,186,1,members
+advertising,184,1,publicity
+experience,184,1,experiences
+working,181,1,work
+trainer,173,1,trainers
+center,165,1,centre
+former,157,2,ex | old
+multimedia,157,1,multi-media
+culture,154,1,cultural
+support,154,1,supporting
+since,153,1,because
+views,153,1,opinions
+always,151,1,still
+home,150,1,homepage
+other,150,1,others
+help,145,1,assist
+best,143,1,better
+wine,143,1,vin
+girl,140,1,daughter
+sr,140,1,rs
+opinions,138,2,opinion | views
+managing,137,1,management
+find,136,1,finding
+advisor,133,2,adviser | counsellor
+nature,128,2,character | kind
+north,128,1,northern
+only,128,1,just
+service,128,1,services
+writing,128,1,written
+customer,127,1,client
+pictures,127,2,images | photos
+program,126,1,programme
+full,124,1,fully
+great,124,1,big
+training,124,1,train
+take,123,1,taking
+administration,122,1,management
+board,121,1,council
+researcher,121,1,investigator
+big,120,2,great | large
+change,118,2,changes | changing
+cto,118,1,ctos
+sciences,118,1,science
+some,118,1,certain
+south,118,1,southern
+little,117,1,small
+principal,114,1,main
+happy,113,1,pleased
+area,111,2,field | zone
+pastor,111,1,pasteur
+rock,111,1,roche
+ui,109,1,iu
+history,108,1,story
+night,107,1,evening
+political,107,2,policy | politics
+actor,106,1,player
+west,106,1,western
+evangelist,103,1,evangelista
+technologies,100,1,technology
+think,100,2,believe | thinking
+security,98,1,safety
+better,97,1,best
+old,97,1,former
+politics,97,1,political
+never,95,1,ever
+space,91,1,spatial
+hard,90,1,version
+person,90,1,persons
+vice,89,1,deputy
+movies,88,1,films
+soy,88,1,soybean
+agent,87,1,officer
+mother,87,1,mom
+player,86,1,actor
+beach,85,1,beaches
+explorer,85,2,browser | explore
+search,83,1,research
+animal,81,1,animals
+mac,78,1,pimp
+story,78,1,history
+east,77,3,al-awsat | eastern | timor
+si,77,1,tr
+southern,77,1,south
+independent,76,1,independence
+fr,74,1,en
+small,74,1,little
+commercial,73,1,trade
+email,73,1,e-mail
+phd,73,1,doctoral
+law,72,2,act | right
+office,71,1,bureau
+pop,71,1,pops
+words,71,1,phrase
+app,70,2,apa | ppa
+cloud,70,1,clouds
+place,70,1,location
+say,70,1,tell
+freak,68,1,monster
+market,68,1,markets
+movie,68,1,film
+building,67,1,construction
+campus,67,1,campuses
+dance,67,1,dancing
+every,67,2,all | each
+indonesia,67,1,indonesian
+ex,66,1,former
+french,66,1,english
+street,66,2,rue | streets
+taking,66,1,take
+interested,65,1,concerned
+italy,65,1,italian
+creating,64,1,create
+talent,64,1,talents
+volunteer,64,1,volunteers
+youth,64,1,young
+curator,63,1,conservative
+green,63,3,ecological | greens | verde
+lab,63,1,laboratory
+traveller,63,1,voyageur
+create,62,1,creating
+staff,62,1,personnel
+bank,61,1,banking
+others,61,1,other
+part,61,1,party
+crazy,60,1,insane
+daily,60,2,day-to-day | everyday
+name,60,1,behalf
+private,60,1,privy
+believe,59,2,believing | think
+many,59,1,numerous
+plus,58,1,more
+products,58,1,product
+wedding,58,1,marriage
+sc,57,1,hc
+theatre,57,1,theater
+audiovisual,56,1,audio-visual
+bay,56,2,baie | wan
+japan,56,1,japanese
+really,56,1,truly
+right,56,3,droit | good | law
+use,56,1,utilization
+channel,55,1,canal
+doctor,55,1,physician
+football,55,1,soccer
+party,55,1,part
+sociology,55,1,sociologie
+department,54,1,ministry
+young,53,1,youth
+application,52,3,demand | implementation | request
+cultural,52,1,culture
+enterprise,52,1,business
+australia,51,1,australian
+earth,51,1,land
+language,51,2,languages | linguistic
+carolina,50,1,caroline
+mass,50,1,massive
+mountain,50,1,mountainous
+occasional,50,1,casual
+commerce,49,1,trade
+companies,49,3,businesses | enterprises | firms
+films,49,2,film | movies
+link,49,1,connection
+hotel,48,1,hotels
+investor,48,1,investors
+records,48,2,documents | record
+western,48,1,west
+hi,47,2,hello | hey
+smart,47,1,intelligent
+television,47,1,tv
+call,46,1,appeal
+civil,46,1,civilian
+dc,46,1,cc
+magic,46,1,magical
+positive,46,1,actively
+tell,46,1,say
+because,45,1,since
+between,45,1,among
+cooking,45,1,kitchen
+institut,45,1,institute
+official,45,1,formal
+organizer,45,1,organiser
+partners,45,1,partner
+true,45,2,genuine | real
+back,44,1,return
+country,44,1,countries
+educational,44,1,education
+electrical,44,1,electric
+interests,44,1,interest
+kind,44,2,nature | type
+various,44,2,different | miscellaneous
+current,43,1,present
+girls,43,1,daughter
+reviewer,43,1,examiner
+syracuse,43,1,siracusa
+thinking,43,1,think
+end,42,1,purpose
+ict,42,1,icts
+together,42,1,whole
+woman,42,1,wife
+businesses,41,2,companies | enterprises
+centre,41,1,center
+id,41,1,identifier
+japanese,41,1,japan
+limited,41,1,restricted
+ministry,41,1,department
+model,41,1,types
+print,41,1,printing
+short,41,1,brief
+soccer,41,1,football
+these,41,1,such
+client,40,1,customer
+crm,40,1,mrc
+daddy,40,2,dad | papa
+hello,40,1,hi
+hospital,40,1,hospitals
+insurance,40,1,assurance
+still,40,2,always | yet
+driver,39,1,controller
+jakarta,39,1,djakarta
+practice,39,1,practices
+tourism,39,1,tourist
+trade,39,3,commerce | commercial | trading
+animals,38,1,animal
+career,38,1,careers
+labs,38,1,laboratories
+less,38,1,least
+rep,38,1,peen
+town,38,1,city
+argentina,37,1,argentine
+child,37,1,children
+environmental,37,1,environment
+experiences,37,2,experience | experiments
+hill,37,1,shan
+hotels,37,1,hotel
+humor,37,1,humour
+mama,37,1,mom
+need,37,1,necessity
+picture,37,1,image
+asia,36,1,asian
+before,36,2,after | prior
+farm,36,1,agricultural
+images,36,1,pictures
+library,36,1,libraries
+reviews,36,1,examinations
+sport,36,1,sports
+type,36,2,kind | typical
+bike,35,1,motorcycle
+fast,35,2,quick | rapid
+major,35,1,main
+resident,35,1,residents
+success,35,1,achievement
+certificate,34,1,certificates
+daughter,34,2,girl | girls
+enterprises,34,2,businesses | companies
+give,34,1,giving
+qa,34,1,aq
+australian,33,1,australia
+champion,33,1,champ
+drink,33,1,glass
+field,33,1,area
+homes,33,1,houses
+mechanical,33,1,mechanics
+word,33,1,term
+baptist,32,1,baptiste
+buy,32,1,purchase
+consumer,32,1,consumers
+founding,32,2,founder | founders
+jewelry,32,1,jewellery
+mathematics,32,2,math | mathematical
+northern,32,1,north
+past,32,1,last
+chair,31,1,president
+china,31,1,chinese
+freedom,31,1,liberty
+last,31,1,past
+monkey,31,1,ape
+painting,31,1,paint
+paper,31,1,document
+purpose,31,1,end
+resources,31,1,resource
+schools,31,1,school
+tag,31,1,label
+add,30,1,insert
+body,30,1,organ
+favorite,30,1,favourite
+often,30,1,frequently
+ordinary,30,1,regular
+philippines,30,1,philippine
+record,30,1,records
+switzerland,30,1,swiss
+chairman,29,1,president
+different,29,1,various
+direct,29,1,directly
+explore,29,1,explorer
+fc,29,1,cf
+image,29,1,picture
+matter,29,2,issue | question
+process,29,2,processes | treatment
+theater,29,1,theatre
+cal,28,1,cals
+council,28,1,board
+everyday,28,1,daily
+everyone,28,1,everybody
+fundamental,28,1,basic
+interest,28,1,interests
+languages,28,1,language
+lifelong,28,1,life-long
+milano,28,1,milan
+monster,28,1,freak
+phone,28,1,telephone
+policy,28,2,policies | political
+rebel,28,1,rebels
+resort,28,1,instance
+watch,28,1,monitor
+amazon,27,1,amazonian
+buffalo,27,1,bison
+construction,27,1,building
+custom,27,1,customized
+marine,27,2,maritime | navy
+mark,27,2,brand | trademark
+mommy,27,1,mom
+off,27,1,stop
+portfolio,27,1,wallet
+restaurant,27,1,restaurants
+same,27,1,even
+single,27,1,unique
+stop,27,1,off
+trainee,27,1,intern
+after,26,2,before | following
+auto,26,1,automatic
+candidate,26,1,candidates
+documentary,26,1,documentaries
+editing,26,1,edit
+electric,26,1,electrical
+faith,26,1,fe
+flash,26,1,flash-forward
+italian,26,1,italy
+legal,26,1,lawful
+relationship,26,1,relations
+renaissance,26,1,rebirth
+children,25,1,child
+clients,25,1,customers
+each,25,1,every
+hs,25,1,sh
+inbound,25,1,incoming
+kitchen,25,1,cooking
+navy,25,1,marine
+posts,25,1,positions
+published,25,1,issued
+someone,25,1,somebody
+transformation,25,1,processing
+voc,25,1,vocs
+whisky,25,1,whiskey
+yes,25,1,yeah
+yet,25,1,still
+contractor,24,1,entrepreneur
+ever,24,1,never
+flight,24,1,vol
+observer,24,1,observers
+papa,24,2,dad | daddy
+property,24,2,goods | ownership
+weather,24,1,meteorological
+adviser,23,2,advisor | counsellor
+alpha,23,1,alfa
+buyer,23,1,purchaser
+changing,23,1,change
+character,23,1,nature
+core,23,1,basic
+enough,23,2,sufficient | sufficiently
+gold,23,1,golden
+gymnasium,23,1,gym
+imaging,23,1,imagery
+land,23,2,earth | lands
+machine,23,1,machinery
+musical,23,1,music
+toys,23,1,toy
+trends,23,1,tendencies
+anchor,22,1,cribbing
+clerk,22,1,registrar
+concept,22,1,notion
+eastern,22,2,east | timor
+genius,22,1,engineering
+milan,22,1,milano
+motorcycle,22,2,bike | motorcycles
+plan,22,1,pattern
+resource,22,1,resources
+sm,22,1,fs
+tunis,22,1,tunisia
+unique,22,1,single
+yang,22,1,yeung
+advisory,21,1,consultative
+astronomy,21,1,astronomical
+average,21,1,medium
+cafe,21,1,paye
+don,21,2,donation | gift
+employee,21,1,employees
+engine,21,1,motor
+hey,21,1,hi
+infrastructure,21,1,infrastructures
+iowa,21,1,lowa
+main,21,2,major | principal
+museum,21,1,museums
+promoter,21,1,proponent
+sd,21,1,dd
+shit,21,1,fuck
+tw,21,1,rbt
+usually,21,2,generally | normally
+whiskey,21,1,whisky
+bla,20,1,blah
+built,20,1,constructed
+cc,20,1,dc
+ce,20,1,ces
+chemical,20,1,chemicals
+deputy,20,2,assistant | vice
+hand,20,1,hands
+metal,20,2,metallic | metals
+mt,20,1,tm
+nutrition,20,1,nutritional
+sevilla,20,1,seville
+vc,20,1,cr
+bfa,19,1,afb
+creation,19,1,establishment
+federation,19,1,russian
+finding,19,1,find
+foods,19,1,food
+fundraising,19,1,fund-raising
+glass,19,1,drink
+growing,19,1,increasing
+liberty,19,1,freedom
+nonprofit,19,1,non-profit
+optimization,19,1,optimizing
+point,19,1,points
+printing,19,1,print
+progressive,19,1,gradual
+santo,19,1,sao
+selling,19,1,sale
+stage,19,1,phase
+start,19,1,begin
+tn,19,2,amt | tns
+tools,19,1,instruments
+unit,19,1,unity
+africa,18,1,african
+bureau,18,1,office
+dancing,18,1,dance
+espa,18,1,dpsr
+hate,18,2,hates | hatred
+hot,18,1,warm
+jewellery,18,1,jewelry
+label,18,1,tag
+merchant,18,1,marchand
+mon,18,1,monday
+opinion,18,1,opinions
+pixel,18,1,pixels
+recruiting,18,1,recruitment
+skiing,18,1,ski
+traffic,18,1,trafficking
+trust,18,1,confidence
+agricultural,17,2,agriculture | farm
+almost,17,2,nearly | virtually
+assurance,17,1,insurance
+behavior,17,1,behaviour
+cities,17,1,towns
+climber,17,1,mountaineer
+color,17,1,colour
+commission,17,1,committee
+contract,17,1,contracts
+defense,17,1,defence
+drinking,17,1,potable
+even,17,2,same | until
+excellence,17,1,excellency
+foreign,17,2,alien | aliens
+fund,17,1,funds
+granada,17,1,grenada
+gym,17,1,gymnasium
+hands,17,1,hand
+huge,17,1,enormous
+intelligent,17,1,smart
+lake,17,1,lac
+mumbai,17,1,bombay
+northwest,17,1,north-west
+organization,17,1,organisation
+paradise,17,2,heaven | paradis
+pixels,17,1,pixel
+promotion,17,1,promoting
+safety,17,1,security
+swiss,17,2,francs | switzerland
+unless,17,1,except
+answer,16,2,reply | response
+canal,16,1,channel
+casual,16,1,occasional
+chinese,16,1,china
+customers,16,1,clients
+drinks,16,1,beverages
+environment,16,1,environmental
+especially,16,1,particularly
+forces,16,1,troops
+gender,16,1,sex
+genetics,16,1,genetic
+improve,16,1,improving
+logistics,16,2,logistic | logistical
+mainly,16,1,primarily
+malaysia,16,1,malaysian
+matters,16,2,issues | questions
+ministries,16,1,departments
+mo,16,1,mb
+organizational,16,1,organisational
+religion,16,1,religious
+scientific,16,1,science
+shoes,16,1,footwear
+telecommunications,16,1,telecommunication
+test,16,1,testing
+apparel,15,1,clothing
+cfo,15,1,dpf
+cio,15,1,bic
+columbus,15,1,colomb
+death,15,1,dead
+deep,15,1,profound
+duke,15,1,duc
+dynamic,15,1,dynamics
+features,15,1,characteristics
+humanist,15,1,humanistic
+important,15,1,significant
+investment,15,1,investments
+kg,15,1,kilograms
+links,15,1,linkages
+note,15,1,footnote
+opportunities,15,1,opportunity
+pontificia,15,1,pontifical
+porto,15,1,puerto
+recruitment,15,1,recruiting
+reserve,15,1,reservation
+restaurants,15,1,restaurant
+results,15,1,outcomes
+risk,15,1,risks
+serious,15,2,grave | severe
+title,15,1,heading
+box,14,1,case
+butterfly,14,1,papillon
+ceu,14,1,uec
+comma,14,1,coma
+conductor,14,1,bandleader
+countries,14,1,country
+dba,14,1,cob
+dead,14,1,death
+double,14,1,dual
+following,14,1,after
+giving,14,1,give
+goal,14,1,objective
+hero,14,1,heroes
+journal,14,1,newspaper
+laboratory,14,1,lab
+logic,14,1,logical
+manufacturing,14,1,manufacture
+medium,14,1,average
+motor,14,1,engine
+oil,14,1,petroleum
+ops,14,1,paho
+port,14,2,harbour | puerto
+presence,14,1,attendee
+prevention,14,1,preventing
+promoting,14,2,promote | promotion
+review,14,2,consideration | examination
+secret,14,1,secrecy
+sell,14,1,sale
+server,14,1,servers
+simply,14,1,merely
+started,14,1,began
+status,14,1,statute
+taiwan,14,1,taiwanese
+technological,14,1,technology
+trading,14,1,trade
+whole,14,2,entire | together
+act,13,1,law
+adult,13,1,adults
+aging,13,1,ageing
+asian,13,1,asia
+bath,13,1,bain
+beard,13,1,barbe
+biological,13,1,organic
+break,13,1,breaking
+clean,13,1,own
+clinical,13,1,clinic
+closet,13,1,cupboard
+complex,13,1,complicated
+cr,13,1,vc
+crime,13,2,crimes | offence
+emergency,13,1,urgent
+humanity,13,2,humankind | mankind
+large,13,1,big
+math,13,1,mathematics
+mtb,13,1,dtm
+ok,13,1,okay
+opportunity,13,3,chance | occasion | opportunities
+organizations,13,1,organisations
+partnership,13,1,partnerships
+parts,13,1,parties
+physician,13,1,doctor
+present,13,1,current
+processing,13,2,transformation | treatment
+programme,13,2,program | programmes
+providing,13,1,provide
+relationships,13,1,relations
+revenue,13,2,income | revenues
+ski,13,1,skiing
+sleep,13,1,sleeping
+smo,13,1,emo
+soft,13,1,mild
+torino,13,1,turin
+transportation,13,1,transport
+until,13,1,even
+wealth,13,1,richness
+wood,13,1,timber
+attorney,12,1,prosecutor
+ball,12,1,bullet
+banking,12,1,bank
+channels,12,1,canals
+committee,12,1,commission
+controller,12,2,comptroller | driver
+crafts,12,1,handicrafts
+criminal,12,1,penal
+equality,12,1,equal
+eso,12,1,nwb
+extremadura,12,1,estremadura
+fe,12,1,faith
+hec,12,1,ech
+honor,12,1,honour
+hub,12,2,concentrator | cube
+internal,12,1,domestic
+israel,12,1,israeli
+located,12,1,situated
+marriage,12,1,wedding
+mfa,12,1,amf
+organic,12,1,biological
+partnerships,12,1,partnership
+programs,12,1,programmes
+registered,12,1,recorded
+spread,12,1,propagation
+techniques,12,1,technical
+telecommunication,12,1,telecommunications
+transport,12,2,carriage | transportation
+vocational,12,1,professional
+wide,12,1,broad
+yeah,12,1,yes
+zaragoza,12,1,saragossa
+base,11,1,basis
+ben,11,1,bin
+bmw,11,1,braemar
+breaking,11,1,break
+bridge,11,1,jumper
+castle,11,1,chateau
+centers,11,1,centres
+classical,11,2,classic | conventional
+clear,11,1,clearly
+conservative,11,1,curator
+dealer,11,1,concessionaire
+ea,11,1,ee
+experts,11,1,expert
+fusion,11,1,merger
+gifts,11,1,donations
+grey,11,1,gray
+historical,11,1,historic
+holy,11,1,sacred
+issues,11,2,matters | questions
+lee,11,1,li
+li,11,1,lee
+loan,11,1,loans
+markets,11,1,market
+maybe,11,1,perhaps
+muslim,11,1,muslims
+newspaper,11,1,journal
+ol,11,1,oc
+pay,11,1,pays
+pontifical,11,1,pontificia
+professionals,11,1,professional
+regular,11,1,ordinary
+residence,11,1,residency
+revolution,11,1,revolutionary
+sale,11,2,sell | selling
+sas,11,1,airlock
+stand,11,1,stance
+stone,11,1,pierre
+supporting,11,1,support
+testing,11,2,test | tests
+abc,10,1,cba
+african,10,1,africa
+ahmedabad,10,1,ahmadabad
+alexander,10,1,alexandre
+alien,10,1,foreign
+awareness,10,1,awareness-raising
+balance,10,1,equilibrium
+card,10,2,cards | map
+choose,10,1,select
+classes,10,1,categories
+classic,10,1,classical
+clothing,10,2,apparel | clothes
+colors,10,1,colours
+ct,10,1,tc
+deo,10,1,edo
+diving,10,1,dive
+download,10,1,downloading
+ee,10,1,ea
+einstein,10,1,einie
+elite,10,1,elites
+evening,10,1,night
+examiner,10,1,reviewer
+forest,10,2,forestry | forests
+glory,10,1,gloria
+improvement,10,1,improving
+insane,10,1,crazy
+location,10,1,place
+maps,10,1,cards
+marcom,10,1,comar
+materials,10,1,material
+mathematical,10,1,mathematics
+memories,10,1,souvenirs
+mentoring,10,1,mentorship
+million,10,1,millions
+monitor,10,1,watch
+navarra,10,1,navarre
+non-profit,10,2,nonprofit | not-for-profit
+northeastern,10,1,northeast
+norway,10,1,norwegian
+norwegian,10,1,norway
+packaging,10,1,packing
+photographs,10,1,photos
+provider,10,1,supplier
+puerto,10,2,port | porto
+questions,10,2,issues | matters
+robotics,10,1,robotic
+saber,10,1,sabir
+sculptor,10,1,carver
+sneakers,10,1,infiltrators
+southwestern,10,1,southwest
+strange,10,1,odd
+tr,10,1,si
+ability,9,1,capacity
+adm,9,1,adms
+adrenaline,9,1,adrenalin
+adults,9,1,adult
+aim,9,1,objective
+among,9,1,between
+assist,9,1,help
+basic,9,2,core | fundamental
+cad,9,1,dac
+camping,9,1,campground
+case,9,2,box | cases
+cgi,9,1,fmi
+chance,9,2,luck | opportunity
+chapel,9,1,chapelle
+charity,9,1,charitable
+coastal,9,1,inshore
+common,9,1,joint
+completely,9,1,totally
+conflict,9,1,conflicts
+convent,9,1,nunnery
+cp,9,1,cop
+democratic,9,1,democracy
+developers,9,1,developer
+dna,9,1,adn
+drug,9,1,drugs
+easily,9,1,readily
+everybody,9,1,everyone
+extra,9,1,additional
+fight,9,1,struggle
+filipino,9,1,philippine
+gas,9,1,gases
+gift,9,1,don
+goals,9,1,objectives
+golden,9,2,gold | kim
+gun,9,1,weapon
+implementation,9,2,application | implementing
+kayaking,9,1,kayak
+kings,9,1,reyes
+knight,9,1,chevalier
+laboratories,9,1,labs
+lesbian,9,1,lesbians
+manar,9,1,al-manar
+material,9,1,materials
+monitoring,9,1,surveillance
+mutual,9,1,reciprocal
+napoli,9,1,naples
+nigeria,9,1,nigerian
+odd,9,1,strange
+patriots,9,1,patriotes
+points,9,1,point
+promote,9,1,promoting
+publicity,9,1,advertising
+purple,9,1,violet
+rather,9,1,somewhat
+recreation,9,2,leisure | recreational
+respect,9,2,compliance | observance
+riot,9,1,anti-riot
+rs,9,1,sr
+sex,9,2,gender | sexual
+snaps,9,1,snapshots
+southeastern,9,1,southeast
+statistics,9,1,statistical
+such,9,1,these
+swim,9,1,swimming
+tc,9,1,ct
+thai,9,1,thailand
+thailand,9,1,thai
+topics,9,3,items | subjects | themes
+transplant,9,1,transplantation
+tutorials,9,1,walkthroughs
+advantage,8,1,benefit
+adventist,8,1,adventists
+analog,8,1,analogue
+bartender,8,2,barkeep | barman
+beaches,8,1,beach
+beijing,8,1,peking
+biotechnology,8,1,biotech
+carpe,8,1,carp
+clouds,8,1,cloud
+comprehensive,8,1,global
+connection,8,1,link
+effective,8,1,efficient
+equal,8,1,equality
+feminista,8,1,femenista
+firefighter,8,1,fireman
+funding,8,1,financing
+galicia,8,1,galician
+gandhi,8,1,ghandi
+generally,8,1,usually
+genes,8,1,gene
+ghost,8,1,phantom
+grandpa,8,1,grandfather
+hubs,8,1,concentrators
+instruments,8,1,tools
+interdisciplinary,8,1,inter-disciplinary
+islam,8,1,al-islam
+jewish,8,2,jew | jews
+korea,8,1,korean
+leisure,8,1,recreation
+lia,8,1,reb
+libraries,8,1,library
+lico,8,2,licos | sfr
+likely,8,1,probable
+map,8,1,card
+maya,8,1,mayan
+modeling,8,1,modelling
+motorcycles,8,1,motorcycle
+oc,8,1,ol
+organiser,8,1,organizer
+outside,8,1,out
+paint,8,1,painting
+parties,8,1,parts
+permanent,8,1,standing
+pma,8,1,agp
+provide,8,1,providing
+responsibility,8,2,liability | responsibilities
+russian,8,1,federation
+sewing,8,1,couture
+sh,8,1,hs
+ssc,8,1,cbhss
+students,8,2,pupils | student
+totally,8,1,completely
+tra,8,1,emr
+train,8,1,training
+turin,8,1,torino
+turtle,8,1,turtles
+vehicle,8,1,vehicles
+waste,8,1,wastes
+agriculture,7,2,agricultural | farming
+antwerp,7,1,antwerpen
+apis,7,1,api
+assessment,7,1,evaluation
+authors,7,1,perpetrators
+automatic,7,1,auto
+basis,7,1,base
+bello,7,1,belo
+bombay,7,1,mumbai
+botanical,7,1,botany
+cartoons,7,1,caricatures
+ces,7,1,ce
+co-ordinator,7,1,coordinator
+commentary,7,1,comment
+comments,7,2,observations | remarks
+compact,7,1,covenant
+compliance,7,2,conformity | respect
+comptroller,7,1,controller
+confidence,7,1,trust
+contents,7,1,content
+controls,7,1,checks
+cost,7,1,costs
+crystal,7,1,cristal
+cso,7,1,chf
+cultures,7,1,crops
+deeply,7,1,profoundly
+delivering,7,1,unite
+demand,7,1,application
+destiny,7,1,fate
+disciple,7,1,keymaster
+disease,7,2,diseases | illness
+doctoral,7,1,phd
+document,7,1,paper
+error,7,1,mistake
+euro,7,2,eur | euros
+families,7,1,family
+fishing,7,1,fisheries
+foundry,7,1,smelter
+francophile,7,1,francophiles
+gem,7,1,eme
+gene,7,1,genes
+glad,7,1,pleased
+guatemala,7,1,guatemalan
+harvest,7,1,harvesting
+hive,7,1,beehive
+imc,7,1,bmi
+indonesian,7,1,indonesia
+intercultural,7,2,cross-cultural | inter-cultural
+investigator,7,1,researcher
+itb,7,1,dgi
+kittens,7,1,catkins
+laptop,7,2,notebook | portable
+levels,7,1,categories
+magical,7,1,magic
+mainz,7,1,mayence
+measure,7,1,extent
+method,7,1,approach
+momentum,7,1,impetus
+muscle,7,2,muscles | muscular
+northeast,7,2,north-east | northeastern
+petrol,7,1,gasoline
+phones,7,1,telephones
+positions,7,1,posts
+psic,7,1,pstc
+pte,7,1,ewp
+recordings,7,1,registrations
+rule,7,1,article
+sacred,7,1,holy
+sae,7,1,erms
+salem,7,1,salim
+sand,7,1,sable
+screen,7,1,display
+sec,7,1,dry
+seller,7,2,salesperson | vendor
+ship,7,1,vessel
+southwest,7,2,south-west | southwestern
+stylish,7,1,sleek
+textile,7,1,textiles
+theme,7,1,topic
+tourist,7,1,tourism
+toward,7,1,towards
+toy,7,1,toys
+trend,7,1,tendency
+uae,7,2,emirates | emirian
+updates,7,1,upgrades
+vietnam,7,1,vietnamese
+virtualization,7,1,virtualisation
+vote,7,1,voting
+weight,7,1,weights
+written,7,1,writing
+abdul,6,2,abd | abdel
+accident,6,1,accidents
+algonquin,6,1,algonquins
+approach,6,1,method
+april,6,1,avril
+artisans,6,1,craftsmen
+backend,6,1,back-end
+bedford,6,1,oceanography
+begin,6,1,start
+bioinformatics,6,1,bio-informatics
+biotech,6,1,biotechnology
+bitch,6,1,slut
+bunny,6,1,rabbit
+buyers,6,1,purchasers
+cambodia,6,1,cambodian
+ccm,6,1,jcc
+cell,6,2,cells | cellular
+clinic,6,1,clinical
+comment,6,1,commentary
+commissions,6,1,committees
+cookies,6,1,biscuits
+court,6,1,tribunal
+couture,6,1,sewing
+cpo,6,1,ohc
+dive,6,1,diving
+dynamics,6,1,dynamic
+ecosystem,6,1,ecosystems
+edit,6,1,editing
+efficiency,6,1,effectiveness
+element,6,1,elements
+equity,6,1,fairness
+esl,6,1,lec
+fate,6,1,destiny
+fatherhood,6,1,paternity
+fighting,6,1,combating
+fog,6,1,mist
+fora,6,1,forums
+friday,6,1,fri
+fruit,6,1,fruits
+fuck,6,1,shit
+gap,6,1,gaps
+girona,6,1,gerona
+goose,6,1,geese
+grandma,6,1,grandmother
+groove,6,1,slot
+gs,6,1,sg
+haiti,6,1,haitian
+hybrid,6,1,hybrids
+inquiry,6,1,investigation
+interim,6,1,provisional
+juice,6,2,juices | jus
+korean,6,1,korea
+leaf,6,1,foliar
+license,6,1,licence
+loss,6,1,losses
+lp,6,2,sq | sqs
+mars,6,1,march
+maximize,6,1,maximise
+mixer,6,1,switcher
+multitasking,6,1,multi-tasking
+newsletter,6,1,bulletin
+obviously,6,1,clearly
+patch,6,1,patches
+patent,6,1,patents
+pb,6,1,bp
+preschool,6,1,pre-school
+presentation,6,1,submission
+protection,6,1,protecting
+purchase,6,1,buy
+question,6,2,issue | matter
+rabbit,6,1,bunny
+return,6,1,back
+rich,6,1,wealthy
+rogue,6,1,snape
+roller,6,1,rollers
+roman,6,1,romaine
+rpg,6,1,rbj
+salt,6,1,sal
+sexual,6,1,sex
+shares,6,1,actions
+sierra,6,1,leone
+somewhat,6,2,fairly | rather
+specific,6,1,concrete
+standards,6,1,norms
+steam,6,1,vapour
+subjects,6,1,topics
+swimming,6,1,swim
+symphony,6,1,symphonique
+synth,6,1,synthesizer
+talents,6,1,talent
+thirst,6,1,thirsty
+towards,6,1,toward
+truly,6,1,really
+tuscany,6,1,toscana
+unity,6,1,unit
+useful,6,1,helpful
+valuable,6,1,precious
+adaptive,5,1,adaptable
+advisors,5,1,advisers
+afraid,5,1,scared
+aid,5,1,assistance
+alexandre,5,1,alexander
+alps,5,1,alpes
+analytical,5,1,analytic
+apa,5,1,app
+aq,5,1,qa
+areas,5,2,fields | zones
+asu,5,1,uss
+attention,5,1,caution
+bangladesh,5,1,bangladeshi
+barbecue,5,1,barbeque
+benjamin,5,1,binyamin
+bern,5,1,berne
+beverage,5,1,beverages
+bff,5,1,odr
+bin,5,2,ben | ibn
+bird,5,1,birds
+birds,5,1,bird
+boat,5,1,vessel
+boating,5,1,nautique
+bookstore,5,1,bookshop
+bugs,5,1,insects
+cable,5,1,wire
+careers,5,1,career
+cco,5,1,bcc
+chain,5,1,string
+changes,5,1,change
+circus,5,1,cirque
+cola,5,1,queue
+colours,5,1,colors
+compass,5,1,compas
+conservatory,5,1,conservatoire
+cross-cultural,5,1,intercultural
+cse,5,1,cst
+dangerous,5,1,hazardous
+debate,5,1,discussion
+diamond,5,1,diamonds
+dock,5,1,wharf
+dry,5,1,sec
+ebooks,5,1,e-books
+efficient,5,1,effective
+egg,5,1,eggs
+endless,5,2,interminable | never-ending
+ethics,5,1,ethical
+fair,5,1,equitable
+fall,5,1,autumn
+fields,5,1,areas
+finally,5,1,lastly
+format,5,1,formatting
+frog,5,1,grenouille
+fuel,5,1,fuels
+funds,5,1,fund
+ged,5,1,fg
+glu,5,1,gloop
+goods,5,1,property
+gothic,5,1,goth
+grandfather,5,1,grandpa
+grandmother,5,1,grandma
+grant,5,1,subsidy
+gray,5,1,grey
+grounds,5,1,reasons
+hasan,5,1,hassan
+hd,5,1,high-definition
+heroes,5,1,hero
+honorary,5,1,honourary
+hood,5,1,under-hood
+illness,5,1,disease
+inspector,5,1,detective
+intense,5,1,intensive
+investments,5,1,investment
+iris,5,1,lris
+ivy,5,1,lvy
+keyboard,5,1,keypad
+kiev,5,1,kyiv
+kindergarten,5,1,kindergartens
+kuwait,5,1,kuwaiti
+limits,5,1,limitations
+low,5,1,weak
+manuel,5,1,manual
+mapper,5,1,allocator
+maritime,5,1,marine
+month,5,1,months
+motherhood,5,1,maternity
+multi-media,5,1,multimedia
+multidisciplinary,5,1,multi-disciplinary
+museums,5,1,museum
+mythic,5,1,mythical
+nails,5,1,fingernails
+naples,5,1,napoli
+navigator,5,1,browser
+necessary,5,2,needed | required
+ngo,5,1,ngos
+npo,5,1,npos
+organized,5,1,organised
+originally,5,1,initially
+package,5,2,packages | packet
+padova,5,1,padua
+pakistan,5,1,pakistani
+particularly,5,1,especially
+pearls,5,1,beads
+planes,5,1,aircraft
+providers,5,1,suppliers
+qualified,5,1,skilled
+recipient,5,1,beneficiary
+recorder,5,1,burner
+refugee,5,1,refugees
+register,5,1,registry
+rent,5,1,rental
+rental,5,2,lease | rent
+report,5,1,rapport
+risks,5,1,risk
+rp,5,1,mop
+saturday,5,1,sat
+section,5,1,article
+select,5,2,choose | selecting
+sme,5,1,smes
+smell,5,1,odour
+solve,5,1,resolve
+somebody,5,1,someone
+steps,5,1,measures
+stores,5,1,shops
+streets,5,1,street
+substitute,5,1,substituting
+sup,5,1,ncm
+tasmania,5,1,tasmanian
+tattoo,5,1,tattooing
+tendencies,5,1,trends
+terror,5,2,terrorism | terrorist
+tiger,5,1,tigers
+township,5,1,canton
+trademark,5,2,brand | mark
+types,5,2,kinds | model
+vas,5,1,sav
+verde,5,1,green
+wire,5,1,cable
+zone,5,1,area
+accelerator,4,1,throttle
+actual,4,1,real
+alias,4,1,aliases
+amc,4,1,cga
+anarchy,4,1,lawlessness
+api,4,1,apis
+arab,4,1,arabic
+arabic,4,1,arab
+assassin,4,1,murderer
+assessor,4,1,evaluator
+astronautics,4,1,astronautical
+att,4,1,tta
+audit,4,2,auditing | verification
+authorized,4,1,authorised
+autumn,4,1,fall
+backpack,4,1,rucksack
+bangladeshi,4,1,bangladesh
+belo,4,1,bello
+breathing,4,1,respiration
+broad,4,1,wide
+browser,4,2,explorer | navigator
+brs,4,1,sab
+buck,4,1,buckbeak
+bullet,4,1,ball
+calendar,4,1,timetable
+carnivore,4,1,carnivorous
+cartographer,4,1,mapmaker
+ccna,4,1,naac
+cdi,4,1,idc
+cdt,4,1,hac
+cellular,4,1,cell
+centennial,4,1,centenary
+ceramics,4,1,ceramic
+certain,4,1,some
+cesar,4,1,sezer
+champ,4,1,champion
+civ,4,1,vic
+cleaning,4,2,clean-up | cleansing
+co-op,4,1,coop
+complicated,4,1,complex
+consultation,4,1,consultations
+container,4,1,containers
+cro,4,1,cros
+customized,4,1,custom
+dac,4,1,cad
+dec,4,1,ced
+dent,4,1,tooth
+detective,4,1,inspector
+display,4,1,screen
+distributed,4,1,circulated
+donor,4,1,donors
+draftsman,4,1,draftsperson
+dual,4,1,double
+e-mail,4,1,email
+efforts,4,1,effort
+eh,4,1,huh
+entire,4,1,whole
+evaluation,4,1,assessment
+evangelical,4,1,evangelic
+evidence,4,1,proof
+exhibition,4,2,exhibit | exposure
+expression,4,1,term
+fairly,4,1,somewhat
+firms,4,1,companies
+flower,4,1,fleur
+fluid,4,1,liquid
+francophone,4,2,francophones | french-speaking
+ghent,4,1,gent
+glasses,4,1,goggles
+grants,4,1,subsidies
+gravity,4,2,seriousness | severity
+grt,4,1,trb
+hates,4,1,hate
+helpful,4,1,useful
+hi-tech,4,1,high-tech
+historic,4,1,historical
+hunt,4,1,hunting
+hunting,4,1,hunt
+iae,4,1,eai
+ifc,4,1,sfi
+import,4,1,importation
+improving,4,2,improve | improvement
+inch,4,1,inches
+income,4,2,earnings | revenue
+inm,4,1,nmis
+inn,4,1,iuu
+instant,4,1,instantaneous
+interfaith,4,1,interreligious
+investors,4,1,investor
+irm,4,1,mri
+itc,4,1,itcs
+jesuit,4,1,jesuits
+juliet,4,1,juliette
+kayak,4,1,kayaking
+kyiv,4,1,kiev
+lanka,4,1,lankan
+lankan,4,1,lanka
+laser,4,1,lasers
+lease,4,1,rental
+lighting,4,1,illumination
+lights,4,1,lamps
+liver,4,1,hepatic
+loved,4,1,liked
+luggage,4,1,baggage
+mallorca,4,1,majorca
+march,4,1,mars
+marriott,4,1,marriot
+marseille,4,1,marseilles
+massive,4,1,mass
+mcc,4,1,cmc
+members,4,1,member
+meow,4,1,meows
+mgm,4,1,gmm
+microphone,4,1,mic
+mistake,4,1,error
+mistakes,4,1,errors
+muhammad,4,3,mohamed | mohammad | mohammed
+multichannel,4,1,multi-channel
+nazi,4,1,nazis
+nea,4,1,pbn
+newbie,4,1,probie
+okay,4,1,ok
+olive,4,1,oliva
+orchard,4,1,verger
+orchestra,4,1,orchestre
+oro,4,1,bgc
+pants,4,1,trousers
+passport,4,1,passports
+pattern,4,1,plan
+penang,4,1,pinang
+philippine,4,2,filipino | philippines
+phillies,4,1,velez
+pierre,4,1,stone
+pipe,4,1,tube
+polite,4,1,poli
+postdoctoral,4,1,post-doctoral
+precious,4,1,valuable
+precision,4,1,accuracy
+processes,4,1,process
+puzzle,4,1,jigsaw
+rahman,4,1,al-rahman
+rail,4,1,railway
+rate,4,1,rates
+realtime,4,1,real-time
+recreational,4,1,recreation
+registry,4,1,register
+religious,4,1,religion
+relocation,4,1,resettlement
+remodeling,4,1,remodelling
+reply,4,2,answer | response
+response,4,2,answer | reply
+revolving,4,1,renewable
+sao,4,1,santo
+scholarship,4,1,scholarships
+sdm,4,1,mds
+shaker,4,1,shakir
+sheep,4,1,ovine
+sicily,4,1,sicilia
+skilled,4,1,qualified
+sleeping,4,1,sleep
+snapshot,4,1,snapshots
+soil,4,1,soils
+solely,4,1,exclusively
+specialized,4,1,specialised
+spending,4,1,expenditure
+standing,4,1,permanent
+strictly,4,1,strict
+struggle,4,1,fight
+suit,4,1,costume
+tactical,4,1,tactics
+tamil,4,1,tamils
+tax,4,2,taxation | taxes
+tool,4,1,instrument
+toscana,4,1,tuscany
+trainers,4,2,instructors | trainer
+transition,4,1,transitional
+treatment,4,2,process | processing
+tuesday,4,1,tue
+unfortunately,4,2,regrettably | sadly
+update,4,2,updating | upgrade
+utility,4,1,usefulness
+version,4,2,hard | printable
+vic,4,1,civ
+vicente,4,1,vincent
+vin,4,1,wine
+visa,4,1,visas
+vol,4,1,flight
+volunteering,4,1,volunteerism
+witch,4,1,sorceress
+yerevan,4,1,erevan
+abu,3,1,abul
+acc,3,1,vac
+accelerate,3,1,expedite
+accelerated,3,1,expedited
+achievement,3,1,success
+acoustic,3,1,acoustics
+adas,3,1,adass
+afa,3,2,afas | mof
+ahmed,3,1,ahmad
+aliens,3,2,foreign | foreigners
+alta,3,1,alb
+ambrose,3,1,wing-sum
+analogue,3,1,analog
+analyze,3,1,analyse
+appalachian,3,1,appalachians
+ara,3,1,iam
+archaeological,3,1,archeological
+archives,3,1,archived
+argentine,3,2,argentina | argentinean
+asa,3,1,saa
+aspen,3,1,poplar
+auntie,3,1,aunt
+banana,3,1,bananas
+barman,3,1,bartender
+beaver,3,1,castor
+behaviour,3,1,behavior
+benefit,3,1,advantage
+blocks,3,1,blocs
+boats,3,1,vessels
+boca,3,1,bucca
+bod,3,1,dbo
+bought,3,1,purchased
+bpo,3,1,ggp
+brave,3,1,courageous
+breastfeeding,3,1,breast-feeding
+burner,3,1,recorder
+bus,3,1,buses
+butcher,3,1,boucher
+cadet,3,1,cadets
+cadre,3,1,cadres
+canton,3,2,guangdong | township
+cards,3,2,card | maps
+caution,3,2,attention | prudence
+cdo,3,1,cdos
+cees,3,1,eehc
+centres,3,1,centers
+cfp,3,1,pcp
+churches,3,1,iglesias
+cia,3,1,cla
+citadel,3,1,citadelle
+ck,3,1,czk
+claims,3,1,claim
+cmc,3,1,mcc
+cmd,3,1,mdc
+conspiracy,3,1,plot
+coop,3,1,co-op
+coordination,3,1,coordinating
+coyote,3,1,coyotes
+credits,3,1,appropriations
+cube,3,1,hub
+cups,3,1,mugs
+curie,3,1,curia
+damage,3,2,harm | injury
+defence,3,1,defense
+democracy,3,1,democratic
+dialogue,3,1,dialog
+dinner,3,1,supper
+dio,3,1,oid
+disaster,3,2,catastrophe | disasters
+disc,3,1,disk
+discos,3,1,discotheques
+dmt,3,1,lma
+doc,3,1,rfso
+dol,3,2,dlo | olb
+drives,3,1,units
+dts,3,2,sdr | sdrs
+durable,3,1,lasting
+dynamo,3,1,dinamo
+ecotourism,3,1,eco-tourism
+ehealth,3,1,e-health
+elena,3,1,helena
+els,3,1,sle
+emi,3,1,ime
+enemies,3,1,enemy
+enhancing,3,1,strengthening
+establishment,3,2,creation | institution
+ethical,3,1,ethics
+evangelism,3,1,evangelization
+except,3,1,unless
+exclusively,3,1,solely
+experiments,3,1,experiences
+export,3,2,exporting | exports
+fcb,3,1,fwb
+fcu,3,1,ucf
+fed,3,1,edf
+fountain,3,1,fontaine
+fribourg,3,1,freiburg
+frontier,3,1,border
+fully,3,2,full | wholly
+gaia,3,1,gaea
+gc,3,1,goc
+genealogy,3,1,genealogical
+ghandi,3,1,gandhi
+goodbye,3,2,bye | good-bye
+gq,3,1,qm
+gravy,3,1,sauce
+gui,3,1,mistletoe
+halliburton,3,1,haliburton
+heat,3,1,thermal
+heaven,3,2,paradis | paradise
+hindu,3,1,hindus
+hippo,3,1,hippopotamus
+hoffman,3,1,hoffmann
+horned,3,1,alouette
+humour,3,1,humor
+hwa,3,1,hua
+idc,3,1,cdi
+ill,3,1,sick
+imagery,3,1,imaging
+independence,3,1,independent
+insert,3,1,add
+institution,3,1,establishment
+intimidation,3,1,bullying
+investigation,3,1,inquiry
+involvement,3,1,participation
+isabel,3,1,lsabel
+items,3,1,topics
+iu,3,1,ui
+kami,3,1,kamei
+khalid,3,1,khaled
+killer,3,1,murderer
+kim,3,1,golden
+km,3,2,kilometers | kilometres
+labels,3,1,tags
+laine,3,1,wool
+lc,3,1,lcs
+least,3,1,less
+letter,3,1,charter
+leuven,3,1,louvain
+lfc,3,1,cft
+linguistic,3,1,language
+loading,3,1,load
+logistic,3,2,logistical | logistics
+lyon,3,1,lyons
+lys,3,1,lilies
+manual,3,2,handbook | manuel
+marrakech,3,1,marrakesh
+mclane,3,1,mcclane
+mdm,3,1,rmd
+mechanics,3,1,mechanical
+mermaid,3,1,siren
+mic,3,1,microphone
+milk,3,1,dairy
+millions,3,1,million
+moines,3,1,monks
+months,3,1,month
+mountaineer,3,1,climber
+mpa,3,2,mpas | zpm
+mrs,3,1,madam
+multicultural,3,1,multi-cultural
+multinational,3,1,multi-national
+naga,3,1,al-naga
+nanjing,3,1,nanking
+nazareth,3,1,al-nasera
+nbcc,3,2,ccnb | cnbc
+nearly,3,1,almost
+negative,3,1,adverse
+nia,3,1,isas
+nicholas,3,1,nicolas
+nigerian,3,1,nigeria
+non-linear,3,1,nonlinear
+nur,3,1,nour
+observations,3,2,comments | remarks
+oif,3,1,iof
+organisation,3,1,organization
+organisations,3,1,organizations
+pac,3,1,cip
+padua,3,1,padova
+palace,3,1,palais
+particle,3,1,particulate
+pel,3,1,elp
+petroleum,3,1,oil
+phantom,3,1,ghost
+phase,3,1,stage
+pig,3,1,pork
+pike,3,1,brochet
+ping,3,1,pyeong
+plates,3,1,plaques
+plot,3,1,conspiracy
+plugins,3,1,plug-ins
+plums,3,1,prunes
+pmp,3,1,pgr
+policies,3,1,policy
+ppa,3,1,app
+ppl,3,1,ladp
+practices,3,1,practice
+price,3,2,prices | prize
+prisma,3,1,prism
+protector,3,1,saver
+psycho,3,1,psychopath
+quarter,3,1,term
+quick,3,2,fast | rapid
+railway,3,2,rail | railways
+reasons,3,1,grounds
+reboot,3,1,restart
+reduce,3,1,reducing
+regularly,3,1,periodically
+robotic,3,1,robotics
+rooms,3,1,chambers
+rudolf,3,1,rudolph
+saco,3,1,acas
+sal,3,1,salt
+sat,3,1,saturday
+sauce,3,1,gravy
+seasons,3,1,saisons
+seeds,3,1,seed
+sensitive,3,1,delicate
+setup,3,1,configuration
+shalom,3,1,shaloum
+sitter,3,1,babysitter
+sle,3,1,els
+smg,3,1,mga
+sofa,3,1,couch
+southeast,3,3,south-east | south-eastern | southeastern
+spatial,3,1,space
+spd,3,2,dbps | docup
+sporting,3,1,sports
+sq,3,1,lp
+stalk,3,1,peduncle
+stamp,3,1,stamps
+stress,3,2,emphasise | stresses
+string,3,1,chain
+supplier,3,1,provider
+surveillance,3,1,monitoring
+tac,3,2,tach | tacs
+tank,3,1,reservoir
+targets,3,1,objectives
+taxes,3,1,tax
+tehran,3,1,teheran
+temporary,3,1,provisional
+terms,3,2,conditions | expressions
+terrorist,3,2,terror | terrorists
+tf,3,1,vl
+thursday,3,1,thu
+tigers,3,1,tiger
+tm,3,1,mt
+tns,3,1,tn
+tufts,3,1,clumps
+ucf,3,1,fcu
+ufc,3,1,cfu
+ulysses,3,2,odysseus | ulysse
+unicorn,3,1,licorne
+upm,3,1,ufm
+usg,3,1,sga
+vapor,3,1,vapour
+vehicles,3,1,vehicle
+veterinary,3,1,veterinarian
+vf,3,1,fv
+vice-chair,3,1,vice-president
+vice-president,3,3,vice-chair | vice-chairman | vice-chairperson
+violin,3,1,fiddle
+voyeur,3,1,peeper
+vtr,3,3,trvs | twv | vtrs
+wealthy,3,1,rich
+weights,3,1,weight
+welfare,3,1,well-being
+wong,3,1,huang
+xb,3,1,extrabudgetary
+youngest,3,1,younger
+abd,2,2,abdel | abdul
+abilities,2,1,capacities
+according,2,1,pursuant
+actions,2,1,shares
+actively,2,1,positive
+actors,2,1,players
+adaptable,2,1,adaptive
+advisers,2,1,advisors
+aha,2,1,haas
+ain,2,1,ina
+airs,2,1,sari
+alfa,2,1,alpha
+alg,2,1,aig
+all-in-one,2,2,aio | multifunction
+allows,2,1,enables
+amas,2,1,cmsa
+analyse,2,1,analyze
+anatolian,2,1,anatolia
+answers,2,2,replies | responses
+anthem,2,1,hymn
+anti-virus,2,1,antivirus
+antiques,2,1,antiquities
+antisocial,2,1,anti-social
+antwerpen,2,1,antwerp
+arbitrator,2,2,adjudicator | arbiter
+archive,2,1,archiving
+article,2,2,rule | section
+assault,2,1,aggression
+atr,2,1,rta
+attract,2,1,attracting
+august,2,1,aug
+back-end,2,1,backend
+barn,2,1,grange
+basset,2,1,basit
+bdm,2,1,tdb
+beekeeping,2,2,apiculture | bee-keeping
+berne,2,1,bern
+bf,2,1,lfb
+bia,2,1,lfi
+bigfoot,2,1,sasquatch
+billing,2,2,bill-to | invoicing
+billy,2,1,biily
+birthday,2,1,anniversary
+biscuits,2,1,cookies
+blah,2,1,bla
+blast,2,1,explosion
+block,2,1,bloc
+blonde,2,1,blond
+bmi,2,1,imc
+bnc,2,1,nlc
+borders,2,3,border | boundaries | frontiers
+bottles,2,1,cylinders
+boundaries,2,1,borders
+brief,2,1,short
+brugge,2,1,bruges
+btt,2,1,tto
+budget,2,1,budgetary
+bunnies,2,1,rabbits
+cactus,2,1,cacti
+calcutta,2,1,kolkata
+caledonian,2,1,caledonia
+candle,2,1,bougie
+capacity,2,3,ability | capability | capacities
+caricatures,2,1,cartoons
+carillo,2,1,carrillo
+carpet,2,1,rug
+cascade,2,1,cascading
+cbc,2,1,src
+cdc,2,1,dcc
+cdw,2,1,cep
+cedo,2,1,cedos
+cellar,2,1,basement
+cello,2,1,violoncello
+cells,2,1,cell
+centenary,2,1,centennial
+cf,2,1,fc
+cfc,2,2,cfcs | swc
+chen,2,1,chan
+chrome,2,1,chrome-plated
+chs,2,1,shc
+cim,2,1,cisg
+claim,2,1,claims
+clothes,2,1,clothing
+cmv,2,1,cvmp
+cob,2,1,dba
+cocoa,2,1,cacao
+colour,2,1,color
+combat,2,1,combating
+composers,2,1,compositeurs
+concierge,2,1,janitor
+concrete,2,1,specific
+condiments,2,1,seasonings
+consumers,2,1,consumer
+containers,2,1,container
+converged,2,1,convergent
+convince,2,1,persuade
+cop,2,1,cp
+corn,2,1,maize
+counsellor,2,2,adviser | advisor
+cpi,2,1,ipc
+cpp,2,1,rpc
+cree,2,1,crees
+crees,2,1,cree
+csa,2,2,apf | asc
+cui,2,1,choi
+dairy,2,1,milk
+dalmatian,2,1,dalmatia
+darling,2,1,honey
+deadly,2,2,fatal | lethal
+desa,2,1,daes
+detlev,2,1,detleve
+diagnostics,2,1,diagnoses
+dialog,2,1,dialogue
+disabilities,2,1,disability
+dmg,2,1,ggi
+domestic,2,1,internal
+dp,2,1,rfp
+dramatist,2,1,playwright
+dropout,2,1,drop-out
+drugs,2,2,drug | medicines
+dsc,2,1,sdc
+dsm,2,1,msw
+dus,2,1,dhs
+dvd,2,1,dvds
+ecological,2,1,green
+effectiveness,2,1,efficiency
+efficiently,2,1,effectively
+effort,2,1,efforts
+ela,2,1,rle
+election,2,2,elections | electoral
+elevation,2,1,altitude
+eligible,2,1,competent
+elt,2,1,elts
+eme,2,1,gem
+employees,2,2,employee | officials
+encourage,2,1,encouraging
+encouraging,2,1,encourage
+erbil,2,1,arbil
+estonian,2,1,kroon
+excessive,2,1,undue
+exhibit,2,2,exhibition | exposure
+expensive,2,1,costly
+extent,2,1,measure
+fab,2,1,fob
+facilities,2,1,installations
+fahad,2,1,fahd
+falun,2,1,gong
+farhat,2,1,farahat
+faro,2,1,headlight
+fatal,2,1,deadly
+favourite,2,1,favorite
+fbi,2,1,fbl
+fca,2,1,cif
+feelings,2,1,sentiments
+fia,2,2,aif | iaf
+file,2,1,files
+financing,2,1,funding
+fins,2,1,flippers
+firearms,2,1,firearm
+flock,2,1,herd
+forbidden,2,1,prohibited
+founders,2,1,founding
+fp,2,1,pf
+fraternity,2,1,brotherhood
+freeze,2,1,freezing
+freiburg,2,1,fribourg
+fsc,2,2,csf | fcs
+gaga,2,1,geagea
+gba,2,1,tasc
+gent,2,1,ghent
+genuine,2,2,real | true
+globalization,2,1,globalisation
+glove,2,1,gant
+gong,2,1,falun
+grange,2,1,barn
+grassland,2,1,prairie
+guangdong,2,1,canton
+guidance,2,1,orientation
+haas,2,1,aha
+habitat,2,1,habitats
+hambali,2,1,hanbali
+hamza,2,1,hamzah
+harm,2,2,damage | injury
+hash,2,1,hashing
+heading,2,1,title
+heads,2,1,chiefs
+helena,2,1,elena
+helix,2,1,propeller
+homemade,2,1,home-made
+honey,2,1,darling
+hua,2,1,hwa
+hunan,2,1,honam
+hunger,2,1,famine
+iam,2,1,ara
+iberoamericana,2,1,ibero-american
+ida,2,1,adi
+ilia,2,1,ilya
+imac,2,1,cmap
+implied,2,1,implicit
+impressionist,2,1,impressionistic
+ina,2,1,ain
+inches,2,1,inch
+incredible,2,1,unbelievable
+incubation,2,1,hatching
+inevitable,2,1,unavoidable
+infection,2,1,infections
+infusion,2,1,perfusion
+instrument,2,1,tool
+intentionally,2,1,deliberately
+intermediate,2,1,intermediary
+intervention,2,1,interference
+ismail,2,1,ismael
+isolation,2,1,insulation
+jeddah,2,2,jidda | jiddah
+jew,2,1,jewish
+jj,2,1,dd
+kam,2,1,kam-chuen
+kar,2,1,karr
+kathmandu,2,1,katmandu
+kinds,2,1,types
+kota,2,1,kuta
+kpi,2,1,kpis
+lac,2,1,lake
+lam,2,1,lin
+lana,2,1,wool
+layout,2,1,design
+lenses,2,1,lentils
+licence,2,1,license
+lilies,2,1,lys
+limo,2,1,limousine
+liquid,2,2,fluid | liquids
+liu,2,1,lau
+logical,2,1,logic
+loon,2,1,huard
+loyalist,2,1,loyalists
+luck,2,1,chance
+lute,2,1,leatherback
+macau,2,1,macao
+macro,2,1,macros
+macros,2,1,macro
+madeleine,2,2,magdalen | magdalene
+mammal,2,1,mammals
+mapping,2,1,cartography
+marion,2,1,marianne
+marmalade,2,1,marmelade
+maxim,2,1,maxime
+mb,2,1,mo
+mct,2,1,tbm
+mediator,2,1,ombudsman
+medieval,2,1,mediaeval
+mercenary,2,1,mercenaries
+mib,2,1,mibs
+mice,2,1,mouse
+mido,2,1,meado
+mild,2,1,soft
+minimal,2,1,minimum
+mir,2,1,mir-hossein
+mixing,2,1,mixture
+mj,2,1,doj
+mohamed,2,3,mohammad | mohammed | muhammad
+monday,2,1,mon
+monkeys,2,1,apes
+moustache,2,1,mustache
+msw,2,1,dsm
+mts,2,1,std
+muscular,2,1,muscle
+napkin,2,1,towel
+nave,2,1,nef
+ndh,2,1,nhr
+needed,2,1,necessary
+nemo,2,1,lymo
+nepalese,2,1,nepali
+neural,2,1,neuronal
+nge,2,2,esn | nse
+nichols,2,1,nicols
+non-conventional,2,1,unconventional
+normally,2,1,usually
+north-west,2,1,northwest
+not-for-profit,2,1,non-profit
+notebooks,2,1,laptops
+nour,2,2,noor | nur
+nst,2,1,tsn
+objective,2,2,aim | goal
+obt,2,1,bto
+ohs,2,2,osh | sst
+orchid,2,1,orchids
+orientation,2,1,guidance
+ot,2,1,eo
+outcomes,2,1,results
+oyster,2,1,oysters
+packing,2,1,packaging
+paintings,2,1,paints
+pam,2,1,wfp
+parish,2,1,paroisse
+participation,2,1,involvement
+pasta,2,1,pulp
+paste,2,1,pasting
+payment,2,1,payments
+pci,2,1,ibd
+pearl,2,1,perle
+perhaps,2,1,maybe
+personnel,2,2,officer | staff
+perspectives,2,1,prospects
+pes,2,1,pse
+pfc,2,1,pfcs
+phonogram,2,1,phonograms
+pickles,2,1,gherkins
+pinang,2,1,penang
+pinion,2,1,sprocket
+plate,2,1,plaque
+players,2,1,actors
+poitiers,2,1,poitier
+ponce,2,1,pontius
+porn,2,1,porno
+portable,2,1,laptop
+potato,2,1,potatoes
+pov,2,2,povs | vdp
+powder,2,1,powdered
+prairie,2,2,grassland | prairies
+prayer,2,1,prayers
+prayers,2,1,prayer
+prejudice,2,1,injury
+presented,2,1,submitted
+pressing,2,1,urgent
+prices,2,1,price
+primarily,2,1,mainly
+prize,2,1,price
+profound,2,1,deep
+programmes,2,2,programme | programs
+prospects,2,1,perspectives
+puget,2,1,basin-puget
+pulp,2,1,pasta
+purse,2,1,bag
+rams,2,1,ramiz
+ranger,2,1,rangers
+rangers,2,1,ranger
+rarely,2,1,seldom
+rates,2,1,rate
+real-time,2,1,realtime
+rebels,2,2,insurgents | rebel
+recorded,2,1,registered
+reg,2,1,erw
+reinvent,2,1,re-invent
+renewable,2,1,revolving
+renewal,2,1,renewing
+reptile,2,1,reptiles
+required,2,1,necessary
+residency,2,1,residence
+resilience,2,1,resiliency
+result,2,1,outcome
+revolutionary,2,1,revolution
+rga,2,1,rgas
+ricker,2,1,reeker
+rmc,2,1,cmr
+rockets,2,1,missiles
+roommate,2,2,flatmate | roomie
+rouge,2,1,khmer
+rsi,2,1,irs
+rta,2,1,atr
+rubber,2,1,goma
+rue,2,1,street
+rug,2,1,carpet
+sable,2,1,sand
+sadly,2,1,unfortunately
+salesperson,2,1,seller
+salty,2,1,salted
+sardinia,2,1,sardegna
+sasquatch,2,1,bigfoot
+satellite,2,1,satellites
+saver,2,1,protector
+scared,2,1,afraid
+scarlet,2,1,pigtoe
+scc,2,1,ncc
+screw,2,1,bolt
+sculptures,2,1,carvings
+sdc,2,1,dsc
+self-defense,2,1,self-defence
+selfcare,2,1,self-care
+semantic,2,1,semantics
+severe,2,2,grave | serious
+seville,2,1,sevilla
+sfr,2,1,lico
+sg,2,1,gs
+shaper,2,1,modeler
+ships,2,1,vessels
+shops,2,1,stores
+sip,2,1,sips
+siren,2,1,mermaid
+snapshots,2,2,snaps | snapshot
+sociologie,2,1,sociology
+sorceress,2,1,witch
+specialised,2,1,specialized
+squadron,2,1,sqn
+squirrel,2,1,chipmunk
+ssp,2,1,pss
+statements,2,1,declarations
+statistical,2,1,statistics
+stepfather,2,2,father-in-law | stepdad
+surveyor,2,1,surveyors
+swahili,2,1,kiswahili
+sync,2,2,synchronization | synchronize
+syrian,2,1,syria
+tablet,2,1,compressed
+tactics,2,1,tactical
+tags,2,1,labels
+tardis,2,1,tardls
+tavern,2,1,taverne
+taxi,2,2,cab | taxis
+teenagers,2,1,adolescents
+term,2,4,expression | mandate | quarter | word
+thu,2,1,thursday
+tiago,2,1,thiago
+tirol,2,1,tyrol
+tiroler,2,1,tyrolean
+tod,2,1,tsd
+toilet,2,1,washroom
+ton,2,1,tonne
+tooth,2,1,dent
+towel,2,1,napkin
+transformers,2,1,processors
+transylvania,2,1,transylvanian
+trucks,2,1,lorries
+tsinghua,2,1,qinghua
+tube,2,1,pipe
+turtles,2,1,turtle
+tva,2,1,vat
+uca,2,1,aaus
+undeclared,2,1,unreported
+unpredictable,2,1,unforeseeable
+unstable,2,1,volatile
+upgrade,2,1,update
+ursuline,2,1,ursulines
+vacancies,2,1,vacancy
+vault,2,1,vaulting
+vce,2,1,ecv
+vendor,2,1,seller
+verbal,2,2,verbale | verbales
+verification,2,1,audit
+vessel,2,2,boat | ship
+victim,2,1,victims
+vietnamese,2,1,vietnam
+vincent,2,1,vicente
+virus,2,1,viruses
+volunteerism,2,1,volunteering
+weapons,2,1,arms
+wed,2,1,wednesday
+wet,2,2,humid | moist
+wolverine,2,1,carcajou
+woods,2,1,bretton
+yi,2,1,ethiopic
+yoon,2,1,yun
+aal,1,1,lpoa
+abdullah,1,1,abdallah
+abi,1,1,ubay
+absence,1,1,lack
+acadien,1,1,acadian
+accomplishments,1,1,achievements
+accordance,1,1,conformity
+accurate,1,1,exact
+acg,1,1,cga
+acl,1,1,acls
+acorns,1,1,tassels
+acv,1,1,cav
+adjudicator,1,1,arbitrator
+ael,1,1,eyl
+affiliates,1,1,subsidiaries
+afs,1,1,sfo
+agi,1,1,mga
+aircraft,1,1,planes
+ait,1,1,aci
+aiu,1,1,isocarp
+ala,1,1,alaa
+aljazeera,1,1,al-jazeera
+almer,1,1,murr
+amal,1,1,salm
+amara,1,1,amarah
+amir,1,1,emir
+amman,1,1,oman
+ammunition,1,1,munitions
+anaesthesia,1,1,anesthesia
+anaesthetist,1,1,anesthesiologist
+analytic,1,1,analytical
+anatolia,1,1,anatolian
+andalucia,1,1,andalusia
+andrei,1,1,andrej
+annex,1,2,appendix | schedule
+anniversary,1,1,birthday
+antagonist,1,1,antagonistic
+antarctic,1,1,antarctica
+antarctica,1,1,antarctic
+anti-social,1,1,antisocial
+ape,1,1,monkey
+apl,1,2,lpa | mta
+apolitical,1,1,non-political
+appraiser,1,1,evaluator
+appropriate,1,1,suitable
+arbiter,1,1,arbitrator
+arbitration,1,1,arbitral
+archdiocese,1,1,archbishopric
+argentinean,1,1,argentine
+arrangement,1,1,arrangements
+asam,1,1,assam
+asc,1,1,csa
+asm,1,1,dso
+assistance,1,1,aid
+assumptions,1,1,hypotheses
+atn,1,2,ntd | ntds
+attracting,1,1,attract
+automate,1,1,automating
+avril,1,1,april
+awal,1,1,awwal
+axis,1,1,shaft
+ayta,1,1,aaita
+azerbaijan,1,1,azerbaijani
+bader,1,1,badr
+baf,1,2,bafs | fba
+bag,1,1,purse
+ban,1,1,prohibition
+bananas,1,1,banana
+banned,1,1,prohibited
+barbeque,1,1,barbecue
+barber,1,1,barbier
+basque,1,1,vasco
+battlefield,1,1,battleground
+bcc,1,1,cco
+bcf,1,2,bcfs | fbc
+beads,1,1,pearls
+beams,1,1,girders
+beats,1,1,defeats
+bec,1,2,beak | oci
+belarusian,1,1,belarussian
+benedict,1,1,benedicto
+beneficiary,1,1,recipient
+benefits,1,1,advantages
+berger,1,1,shepherd
+betel,1,1,beth-el
+beverages,1,2,beverage | drinks
+bfi,1,1,ofi
+bgd,1,1,gdo
+bic,1,1,cio
+bisexual,1,1,bisexuales
+blends,1,1,mixtures
+bloc,1,1,block
+blueberries,1,1,blueberry
+bobble,1,1,gable
+bolts,1,1,screws
+boogeyman,1,1,bogeyman
+border,1,2,borders | frontier
+botany,1,1,botanical
+bowel,1,1,intestinal
+bp,1,1,pb
+brewery,1,1,brasserie
+brine,1,1,saumure
+broader,1,1,wider
+brokerage,1,1,brokering
+buddhist,1,2,buddhism | buddhists
+bugle,1,1,bugler
+bulletin,1,1,newsletter
+camaraderie,1,1,comradeship
+candlestick,1,1,chandelier
+canoeing,1,1,canoe
+carnivorous,1,2,carnivore | carnivores
+caroline,1,1,carolina
+carver,1,1,sculptor
+cases,1,1,case
+catastrophe,1,1,disaster
+cba,1,1,abc
+cbi,1,1,cbl
+ccnb,1,1,nbcc
+cda,1,1,ytd
+ced,1,1,dec
+ceip,1,1,cipe
+centrifugal,1,1,centrifuge
+cera,1,1,candelilla
+cft,1,1,lfc
+cga,1,2,acg | amc
+chai,1,1,wanchai
+chalice,1,1,calyx
+chameleon,1,1,shape-shifter
+championship,1,1,championships
+chan,1,1,chen
+characteristics,1,1,features
+charter,1,1,letter
+chemicals,1,1,chemical
+cheng,1,1,zheng
+chiefs,1,1,heads
+chorus,1,1,choir
+cht,1,1,tcs
+cilantro,1,1,coriander
+cir,1,1,ric
+circ,1,1,iarc
+civilization,1,2,civilisation | civilizations
+cla,1,1,cia
+climbers,1,1,mountaineers
+cmi,1,1,ijc
+cns,1,1,nscs
+co-chair,1,2,co-chairman | co-chairperson
+coffin,1,1,casket
+coherence,1,1,consistency
+collier,1,1,necklace
+coma,1,1,comma
+commodities,1,1,commodity
+compas,1,1,compass
+complemented,1,1,supplemented
+comrades,1,1,comrade
+concerned,1,1,interested
+conditioning,1,1,conditioner
+conditions,1,1,terms
+configuration,1,2,settings | setup
+conflicts,1,1,conflict
+consistency,1,1,coherence
+consistent,1,1,coherent
+consultative,1,1,advisory
+controversial,1,1,contentious
+cooperation,1,1,co-operation
+cordillera,1,1,cordilleran
+cores,1,1,carrots
+costs,1,1,cost
+cottonwood,1,1,poplar
+courageous,1,1,brave
+covenant,1,2,compact | pact
+cpst,1,1,cstp
+crayons,1,1,pencils
+cristal,1,1,crystal
+croatian,1,1,croat
+csn,1,1,cntu
+ctr,1,1,prl
+damien,1,1,damian
+darwish,1,1,dervis
+day-to-day,1,1,daily
+dca,1,1,loac
+dcc,1,1,cdc
+dd,1,2,jj | sd
+ddm,1,1,mdd
+delete,1,1,remove
+dep,1,1,ped
+departments,1,1,ministries
+dependency,1,1,dependence
+depp,1,1,deeb
+descent,1,1,ancestry
+described,1,1,describes
+diab,1,1,diyab
+diamonds,1,1,diamond
+diffusion,1,1,dissemination
+directly,1,1,direct
+disability,1,1,disabilities
+disasters,1,2,catastrophes | disaster
+disclosure,1,1,proactive
+discussion,1,1,debate
+diseases,1,2,disease | illnesses
+disposal,1,1,elimination
+disruptors,1,1,disrupters
+dissertation,1,1,thesis
+distinct,1,1,separate
+disturbing,1,1,worrying
+dmr,1,1,mfdd
+doctors,1,1,physicians
+documentaries,1,1,documentary
+documents,1,1,records
+donut,1,1,doughnut
+dpa,1,1,cca
+draco,1,1,drago
+drivers,1,1,controllers
+drops,1,1,gouttes
+dsb,1,1,osd
+dse,1,1,fsd
+dsp,1,1,dsps
+dss,1,1,ssd
+dtc,1,1,dtcs
+dtm,1,1,mtb
+dunkirk,1,1,dunkerque
+dvds,1,1,dvd
+e-health,1,1,ehealth
+ebe,1,1,wbm
+ece,1,1,unece
+edrp,1,1,pmu
+efc,1,1,scf
+eff,1,1,fep
+effectively,1,1,efficiently
+eggs,1,1,egg
+eho,1,1,ahm
+eis,1,1,eia
+ekg,1,1,ecg
+electoral,1,1,election
+elements,1,1,element
+eliminate,1,1,remove
+ellipsis,1,1,ellipses
+emails,1,1,e-mails
+emin,1,1,emina
+emirates,1,1,uae
+emo,1,1,smo
+emp,1,2,emps | iem
+ensure,1,2,ensuring | guarantee
+ensuring,1,1,ensure
+enzyme,1,1,enzymatic
+eo,1,1,ot
+epr,1,1,prt
+erw,1,1,reg
+etching,1,1,engraving
+eurasia,1,1,eurasian
+evaluator,1,2,appraiser | assessor
+evenly,1,1,uniformly
+exhibitions,1,1,exhibits
+exhibits,1,1,exhibitions
+expenses,1,2,expenditure | expenditures
+explosion,1,1,blast
+explosive,1,1,explosives
+exposure,1,2,exhibit | exhibition
+extracts,1,1,excerpts
+extracurricular,1,1,extra-curricular
+eyeball,1,1,eyebail
+fabric,1,1,tissue
+facilitating,1,1,facilitate
+fahd,1,1,fahad
+fairies,1,1,faeries
+fatigue,1,1,tiredness
+fea,1,1,fcy
+fiber,1,1,fibre
+fiddle,1,1,violin
+fighters,1,2,combatants | militants
+files,1,1,file
+filing,1,2,deposit | production
+fishery,1,1,fisheries
+fitters,1,1,installers
+fj,1,1,yf
+flavored,1,1,flavoured
+flooding,1,2,flood | floods
+floods,1,1,flooding
+fono,1,1,phono
+fontaine,1,1,fountain
+footwear,1,1,shoes
+foreseeable,1,1,predictable
+forestry,1,1,forest
+forests,1,1,forest
+foreword,1,1,preface
+freaks,1,1,monsters
+freedoms,1,1,liberties
+frequently,1,1,often
+frontiers,1,1,borders
+frontline,1,1,front-line
+fs,1,2,msds | sm
+fst,1,1,tsps
+fuse,1,1,fuses
+galactica,1,1,galactlca
+gcd,1,1,gci
+gci,1,1,gcd
+gda,1,1,gdas
+gdf,1,1,sfm
+gee,1,1,ege
+generalizations,1,1,generalisations
+genomic,1,1,genomics
+genomics,1,1,genomic
+geographic,1,1,geographical
+geologic,1,1,geological
+geophysics,1,1,geophysical
+ggp,1,1,bpo
+giza,1,1,gizeh
+gizmo,1,1,giz
+gloria,1,1,glory
+gmb,1,1,gmbs
+gmo,1,1,gmos
+gonzalez,1,1,gonzales
+gorge,1,1,throat
+goshen,1,1,gosen
+grain,1,1,grains
+grandkids,1,1,grandchildren
+graph,1,1,chart
+gravestone,1,1,headstone
+grenada,1,2,granada | grenade
+grenadier,1,2,berglax | roughhead
+grille,1,2,louver | parrilla
+grouchy,1,1,grumpy
+grumpy,1,1,grouchy
+gti,1,1,iwg
+gtm,1,1,jwg
+guadalupe,1,1,guadeloupe
+gust,1,1,rafale
+gymnastics,1,1,gymnastic
+haitian,1,1,haiti
+hakim,1,2,al-hakim | hakeem
+hannover,1,1,hanover
+harold,1,1,hiccup
+hassan,1,1,hasan
+hatred,1,1,hate
+hatta,1,1,hata
+hc,1,1,sc
+headphones,1,1,headset
+hematology,1,1,haematology
+herd,1,1,flock
+hexadecimal,1,1,hex
+hide,1,1,conceal
+himalaya,1,1,himalayas
+hoffmann,1,1,hoffman
+home-made,1,1,homemade
+horticultural,1,1,horticulture
+horticulture,1,1,horticultural
+hospitals,1,1,hospital
+housekeeper,1,1,governess
+houses,1,1,homes
+huang,1,1,wong
+huda,1,1,hoda
+huh,1,1,eh
+hun,1,1,hoon
+hurtado,1,1,hurtdo
+hussein,1,1,hussain
+hydro,1,1,hydroelectric
+icd,1,1,dci
+icl,1,1,lsc
+icsi,1,1,cich
+ifm,1,1,mfis
+illumination,1,1,lighting
+imad,1,1,emad
+ime,1,1,emi
+immediate,1,1,immediately
+implementing,1,1,implementation
+inadequate,1,1,insufficient
+inca,1,1,cnib
+incapable,1,1,unable
+increasing,1,1,growing
+indexation,1,1,indexing
+individualist,1,1,individualistic
+infamous,1,1,notorious
+injury,1,3,damage | harm | prejudice
+inq,1,1,nqi
+insect,1,1,insects
+insects,1,2,bugs | insect
+insulation,1,1,isolation
+intensive,1,1,intense
+interbank,1,1,inter-bank
+intermediary,1,1,intermediate
+inti,1,1,nrti
+ionic,1,1,ion
+ipc,1,1,cpi
+ips,1,1,spi
+iraq,1,1,iraqi
+irrespective,1,1,regardless
+irritating,1,1,irritant
+irs,1,1,rsi
+isa,1,1,iaph
+ismael,1,1,ismail
+isp,1,1,isps
+issa,1,1,eissa
+ito,1,1,oti
+itv,1,1,tvi
+ius,1,1,uis
+janitor,1,1,concierge
+jeanne,1,1,jannet
+jeweller,1,1,jeweler
+jock,1,1,jocl
+joint,1,1,common
+jounieh,1,1,juniyah
+judgement,1,1,judgment
+jus,1,1,juice
+kazakhstan,1,1,kazakstan
+khaled,1,1,khalid
+kimberley,1,1,kimberly
+kimberly,1,1,kimberley
+kinetic,1,1,kinetics
+koe,1,1,kow
+kpis,1,1,kpi
+kv,1,1,vkt
+lack,1,1,absence
+laila,1,1,leila
+lands,1,1,land
+lasting,1,1,durable
+lau,1,1,liu
+laurentian,1,2,laurentides | laurentien
+lbs,1,1,lb
+leak,1,1,leakage
+leased,1,1,rented
+left-wing,1,1,leftist
+lehman,1,1,lehmann
+lethal,1,1,deadly
+leukaemia,1,1,leukemia
+leukemia,1,1,leukaemia
+liability,1,1,responsibility
+life-long,1,1,lifelong
+liked,1,1,loved
+limon,1,1,silt
+lin,1,1,lam
+livable,1,1,habitable
+loans,1,1,loan
+login,1,1,logon
+logistical,1,2,logistic | logistics
+loins,1,1,lanyards
+lollipop,1,1,pacifier
+lombardia,1,1,lombardy
+losses,1,1,loss
+ltc,1,2,cta | flc
+luay,1,1,louai
+lunch,1,1,luncheon
+lupine,1,1,lupin
+lvy,1,1,ivy
+macao,1,1,macau
+machinery,1,1,machine
+magdalen,1,1,madeleine
+magdalene,1,1,madeleine
+maintain,1,1,maintaining
+maintaining,1,1,maintain
+malaysian,1,1,malaysia
+mandatory,1,1,compulsory
+mandela,1,1,mandilla
+mansion,1,1,manoir
+manufacture,1,1,manufacturing
+marianne,1,1,marion
+marijuana,1,1,marihuana
+marko,1,1,markl
+matar,1,1,mattar
+mattress,1,1,mattresses
+maulana,1,1,moulana
+mayan,1,1,maya
+mdc,1,1,cmd
+mdd,1,1,ddm
+mediators,1,1,ombudsmen
+mennonite,1,1,mennonites
+mer,1,1,fpe
+merely,1,1,simply
+mermaids,1,1,sirens
+meteor,1,1,meteorite
+metrics,1,1,metric
+mgt,1,1,tgm
+microfinance,1,1,micro-finance
+minerals,1,1,mineral
+miniature,1,1,thumbnail
+minority,1,1,minorities
+miro,1,1,miiro
+miscellaneous,1,1,various
+missile,1,1,missiles
+mittens,1,1,mitts
+mixture,1,1,mixing
+moc,1,1,mocs
+moe,1,1,eom
+mohammed,1,3,mohamed | mohammad | muhammad
+mohawk,1,1,mohawks
+molt,1,3,molting | moult | moulting
+monsters,1,1,freaks
+mop,1,1,rp
+morgue,1,1,mortuary
+moss,1,1,foam
+mouse,1,1,mice
+mri,1,1,irm
+msl,1,1,nmm
+multilingual,1,1,multi-lingual
+multiracial,1,1,multi-racial
+multisport,1,1,multi-sport
+mushrooms,1,1,fungi
+mvc,1,1,vmc
+mystical,1,2,mustique | mystique
+mythical,1,1,mythic
+nabeel,1,1,nabil
+nabil,1,1,nabeel
+nado,1,1,nados
+naser,1,1,nasser
+nationalist,1,1,nationalistic
+navigation,1,1,navigational
+ncm,1,1,sup
+ndc,1,2,mcdv | mcdvs
+necessity,1,1,need
+negotiation,1,1,negotiating
+neighbors,1,1,neighbours
+neighbour,1,1,neighbor
+neoliberal,1,1,neo-liberal
+nepali,1,1,nepalese
+neuroscience,1,1,neurosciences
+nevertheless,1,1,however
+newsletters,1,1,bulletins
+ngos,1,1,ngo
+nicolas,1,1,nicholas
+nicols,1,1,nichols
+nihilist,1,1,nihilistic
+nlc,1,1,bnc
+noble,1,1,lofty
+noc,1,1,nocs
+non-destructive,1,1,nondestructive
+noor,1,1,nour
+normandie,1,1,normandy
+notebook,1,1,laptop
+nubia,1,1,nuba
+numerous,1,1,many
+nunnery,1,1,convent
+nutrient,1,1,nutrients
+nutrients,1,1,nutrient
+nutritional,1,1,nutrition
+nwa,1,1,nwas
+obj,1,1,subj
+objectives,1,2,goals | targets
+obstetrical,1,1,obstetric
+occupational,1,1,professional
+oceanography,1,1,bedford
+officially,1,1,formally
+ohm,1,1,ohms
+ombudsman,1,1,mediator
+on-line,1,1,online
+onc,1,1,cno
+opis,1,1,opi
+opo,1,1,abp
+organ,1,1,body
+organisational,1,1,organizational
+orl,1,1,bdl
+orphans,1,1,orphaned
+orthopaedic,1,1,orthopedic
+osman,1,2,othman | uthman
+oti,1,1,ito
+ottoman,1,1,usmani
+outcast,1,1,pariah
+packed,1,1,packaged
+packets,1,1,packages
+paediatrics,1,1,pediatrics
+paho,1,1,ops
+paints,1,1,paintings
+pairs,1,1,couples
+palestine,1,1,palestinian
+palmyra,1,1,palmira
+pals,1,1,epla
+pan-american,1,1,panamericana
+panamericana,1,1,pan-american
+panel,1,3,group | pane | panels
+panels,1,1,panel
+paragraph,1,1,subsection
+parrilla,1,2,grille | parilla
+partially,1,1,partly
+pasteur,1,1,pastor
+payments,1,1,payment
+pays,1,1,pay
+pdt,1,1,pahs
+pedestrian,1,1,pedestrians
+pediatric,1,1,paediatric
+pediatrics,1,1,paediatrics
+penal,1,1,criminal
+periodically,1,1,regularly
+permits,1,1,permissions
+persons,1,2,people | person
+perspiration,1,1,transpiration
+persuasive,1,1,convincing
+pia,1,1,pias
+picker,1,1,selector
+piedmont,1,1,piemonte
+piemonte,1,1,piedmont
+pk,1,1,pharmacokinetic
+plato,1,1,platon
+playwright,1,1,dramatist
+plugin,1,1,plug-in
+pmb,1,1,cgp
+pmr,1,1,rmp
+poli,1,1,polite
+polygon,1,1,polygone
+pony,1,1,prancing
+poplar,1,2,aspen | cottonwood
+post-modern,1,1,postmodern
+post-war,1,1,postwar
+potatoes,1,1,potato
+ppi,1,1,ipp
+ppp,1,1,ppps
+pre-school,1,2,pre-primary | preschool
+predictable,1,1,foreseeable
+preliminary,1,1,initial
+prior,1,1,before
+prisons,1,2,jails | prison
+prl,1,1,ctr
+proactive,1,1,disclosure
+probable,1,1,likely
+procedure,1,1,proceedings
+proceeds,1,1,product
+processor,1,1,processors
+professions,1,1,occupations
+prohibited,1,2,banned | forbidden
+proof,1,1,evidence
+proponent,1,2,promoter | sponsor
+protect,1,1,protecting
+protocol,1,1,memorandum
+protrusions,1,1,protuberances
+provision,1,1,disposition
+pss,1,1,ssp
+psu,1,2,psus | uap
+ptc,1,1,tpc
+puglia,1,1,apulia
+purchaser,1,1,buyer
+queensway,1,1,admiralty
+queue,1,1,cola
+quickly,1,1,rapidly
+quran,1,1,koran
+rabbits,1,1,bunnies
+rapid,1,2,fast | quick
+rapidly,1,1,quickly
+rashid,1,1,rasheed
+rav,1,1,eaj
+ravens,1,1,crows
+rcn,1,1,mrc
+re-create,1,1,recreate
+re-employment,1,1,reemployment
+rebellion,1,1,insurgency
+recreate,1,1,re-create
+reducing,1,3,decreasing | reduce | reduction
+reduction,1,2,decreasing | reducing
+reform,1,1,reforms
+refugees,1,1,refugee
+regardless,1,1,irrespective
+regulation,1,1,regulations
+reload,1,1,recharge
+rennes,1,1,reindeer
+replied,1,1,responded
+replies,1,2,answers | responses
+reptiles,1,1,reptile
+request,1,1,application
+requirements,1,1,requirement
+requires,1,1,demands
+researchers,1,1,investigators
+reservation,1,1,reserve
+reservoir,1,1,tank
+residents,1,1,resident
+resolve,1,1,solve
+resp,1,1,resps
+responses,1,2,answers | replies
+reviewers,1,1,examiners
+rfc,1,1,rfcs
+rhino,1,1,rhinoceros
+rhinoceros,1,1,rhino
+rida,1,1,reza
+rockfish,1,1,redfish
+rooftops,1,1,roofs
+rps,1,1,srp
+rsh,1,1,shr
+rsm,1,2,ghr | smr
+rudd,1,1,roed
+runtime,1,1,run-time
+rupiah,1,1,rupees
+rvc,1,1,tvr
+rvd,1,2,drv | gvrd
+ryu,1,1,yoo
+sab,1,1,brs
+saint-charles,1,1,st-charles
+salaam,1,1,salam
+salam,1,1,salaam
+salted,1,1,salty
+sari,1,1,airs
+satellites,1,1,satellite
+savior,1,1,saviour
+scorpio,1,1,scorpion
+scorpion,1,1,scorpio
+scr,1,1,vcc
+seal,1,1,seals
+secrecy,1,1,secret
+seed,1,1,seeds
+seeded,1,1,predefined
+semantics,1,1,semantic
+semicolon,1,1,semi-colon
+semiconductor,1,1,semiconductors
+seniors,1,1,elders
+serbian,1,1,serb
+sergeant,1,1,sarge
+sfi,1,1,ifc
+sfp,1,1,sfps
+shaheen,1,2,chahine | shahin
+shaman,1,1,chaman
+sharjah,1,2,ash-shariqah | shj
+sharm,1,1,el-sheikh
+shepherd,1,1,berger
+sher,1,1,shir
+shi,1,1,shek
+shirt,1,1,t-shirt
+siae,1,1,esis
+siberian,1,1,siberia
+significant,1,1,important
+similar,1,1,like
+simultaneous,1,1,concurrent
+single-parent,1,1,lone-parent
+slavic,1,1,slav
+sleeve,1,1,hose
+slipper,1,1,pantoufle
+slut,1,1,bitch
+smes,1,1,sme
+smr,1,1,rsm
+socio-economic,1,1,socioeconomic
+sorcery,1,1,witchcraft
+south-west,1,1,southwest
+specialization,1,1,specialisation
+sperm,1,2,semen | spermatozoa
+spider-man,1,1,spiderman
+spiderman,1,1,spider-man
+spoiler,1,1,deflector
+spreadsheet,1,1,worksheet
+sprocket,1,1,pinion
+src,1,1,cbc
+srd,1,1,dth
+stamps,1,1,stamp
+statement,1,1,declaration
+stepmom,1,2,mother-in-law | stepmother
+stigma,1,1,stigmatization
+stressed,1,1,emphasized
+styria,1,1,steiermark
+sub-committee,1,1,subcommittee
+submarine,1,1,submarines
+submarines,1,1,submarine
+submission,1,1,presentation
+substations,1,1,sub-stations
+superpower,1,1,super-power
+supp,1,1,suppl
+supper,1,1,dinner
+swine,1,1,porcine
+syllables,1,1,syilables
+sylvan,1,1,silvan
+t-shirt,1,1,shirt
+taiwanese,1,1,taiwan
+talaat,1,1,talat
+talha,1,1,talhah
+tangent,1,1,tangential
+tapes,1,1,cassettes
+tarek,1,2,tareq | tariq
+tattooing,1,1,tattoo
+taxation,1,1,tax
+tb,1,1,tuberculosis
+tcb,1,1,tcbs
+tcs,1,1,cht
+tct,1,1,tst
+telemedicine,1,1,tele-medicine
+telephone,1,1,phone
+telford,1,1,defu
+terminal,1,1,terminals
+terrorism,1,1,terror
+testes,1,1,testicles
+textiles,1,1,textile
+thamer,1,1,thamir
+thermodynamics,1,1,thermodynamic
+thirsty,1,1,thirst
+thm,1,1,thms
+tire,1,1,tires
+tireless,1,1,untiring
+tld,1,1,dtl
+tna,1,1,nqs
+tomato,1,1,tomatoes
+tons,1,1,tonnes
+topic,1,1,theme
+transaction,1,1,transactions
+transactions,1,1,transaction
+transitional,1,1,transition
+trespassers,1,1,intruders
+tribunal,1,1,court
+tsc,1,1,taisugar
+tty,1,2,tdd | ttys
+tue,1,1,tuesday
+tunisia,1,1,tunis
+tunnels,1,1,tunnel
+tyrolean,1,1,tiroler
+uav,1,1,uavs
+uavs,1,1,uav
+ucp,1,1,pcu
+uis,1,1,ius
+ula,1,1,elus
+unbiased,1,1,impartial
+understandable,1,1,comprehensible
+unpaid,1,1,unremunerated
+unreadable,1,1,illegible
+unwritten,1,1,non-written
+urgent,1,2,emergency | pressing
+usm,1,1,msgu
+valentin,1,1,valentine
+valentine,1,1,valentin
+variable,1,1,variables
+vasco,1,1,basque
+vengeance,1,1,revenge
+vertebrate,1,1,vertebrates
+violoncello,1,1,cello
+virtualisation,1,1,virtualization
+virtually,1,2,almost | practically
+vmc,1,1,mvc
+vms,1,1,vm
+vod,1,1,vsd
+voltage,1,1,tension
+volunteers,1,1,volunteer
+voyageur,1,1,traveller
+vts,1,1,stm
+vulture,1,1,vautour
+wage,1,2,salary | wages
+wako,1,1,waco
+warm,1,1,hot
+wayland,1,1,weyland
+weak,1,1,low
+weapon,1,1,gun
+wednesday,1,1,wed
+weeds,1,1,weed
+well-being,1,1,welfare
+wheel,1,1,rueda
+wider,1,1,broader
+witchcraft,1,1,sorcery
+witness,1,1,witnesses
+wool,1,2,laine | lana
+workstation,1,1,workstations
+wounded,1,1,injured
+yala,1,1,yalla
+younger,1,1,youngest
+yuri,1,1,yoweri
+zeros,1,1,zeroes
+zhang,1,2,chang | cheung
+zhu,1,1,chu
+zion,1,1,sion
+ziyad,1,1,ziad
+zones,1,1,areas

@@ -1,0 +1,4 @@
+AMIPO | mode=dry-run | run=20261229_003230
+[SAFEGUARD] phase8_diagnostics: existing outputs detected; rerun with --force only after backing them up: ['results/evaluation/phase8/phase8_report.json', 'results/evaluation/phase8/PHASE8_REPORT.md', 'results/evaluation/phase8/phase8_utility_summary.csv']
+Manifest: results/pipeline_runs/run_20261229_003230_manifest.json
+Final status: dry_run_complete

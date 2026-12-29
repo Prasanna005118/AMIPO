@@ -1,0 +1,47 @@
+{
+  "created_at_utc": "2026-12-24T21:41:12.739127+00:00",
+  "version": "fasp_v2_1",
+  "input": "data/cross_platform/linksocial/profiles.parquet",
+  "output": "results/protectors/research/fasp_v2_1/linksocial_profiles_protected.parquet",
+  "rows": 23187,
+  "training_rows": 16230,
+  "training_identities": 5410,
+  "selected_vulnerable_tokens": 220,
+  "score_threshold": 0.0010124469888645282,
+  "changed_profiles": 5324,
+  "unchanged_profiles": 17863,
+  "changed_profile_rate": 0.22961142019234917,
+  "replacement_count": 6315,
+  "non_bio_columns_unchanged": true,
+  "audit": "results/protectors/research/fasp_v2_1/replacement_audit.csv",
+  "vulnerability_report": "results/protectors/research/fasp_v2_1/vulnerability_scores.csv",
+  "protector": {
+    "protector": "fasp_v2_1",
+    "fitted": true,
+    "training_identity_count": 5410,
+    "selected_vulnerable_token_count": 220,
+    "score_threshold": 0.0010124469888645282,
+    "vulnerability_quantile": 0.8,
+    "config": {
+      "seed": 42,
+      "text_column": "bio",
+      "identity_column": "identity_id",
+      "platform_column": "platform",
+      "split_column": "split",
+      "min_word_length": 4,
+      "min_token_support": 3,
+      "vulnerability_quantile": 0.8,
+      "max_replacements": 2,
+      "max_replacement_fraction": 0.1,
+      "min_bio_length": 20,
+      "protect_capitalized_words": true,
+      "require_lesk_sense": true
+    }
+  },
+  "limitations": [
+    "WordNet substitutions are heuristic and are not guaranteed to preserve meaning.",
+    "This is not a formal differential-privacy mechanism.",
+    "Only the bio field is transformed; other profile fields remain unchanged.",
+    "Privacy effectiveness must be measured with the stylometric/cross-platform attacker."
+  ]
+}

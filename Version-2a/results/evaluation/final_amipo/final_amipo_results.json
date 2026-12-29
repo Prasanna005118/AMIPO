@@ -1,0 +1,876 @@
+{
+  "generated_at_utc": "2026-12-29T09:37:58.771221+00:00",
+  "project": "AMIPO Version-2a",
+  "operation": "read_existing_results_only",
+  "no_attackers_trained": true,
+  "no_protectors_rerun": true,
+  "no_ili_recomputed": true,
+  "ili_method": {
+    "status": "existing_six_family_composite_with_disclosed_protocol_mix",
+    "alpha": 0.5,
+    "strict_protocol_homogeneity": false,
+    "note": "The existing ILI values are preserved exactly; see per-scenario coverage and method notes."
+  },
+  "ili_scenarios": [
+    {
+      "metadata_epsilon": 0.5,
+      "baseline_ili": 67.46872927323392,
+      "protected_ili": 57.979097645069686,
+      "delta": -9.489631628164233,
+      "status": "SIX_FAMILY_SLOTS_PRESENT_PARTIAL_MATCHED_PROTECTED_EVIDENCE",
+      "output_dir": "results/evaluation/phase8/ili_full_custom_min/epsilon_0_5",
+      "absolute_reduction_points": 9.489631628164233,
+      "relative_reduction_percent": 14.065229522455144
+    },
+    {
+      "metadata_epsilon": 1.0,
+      "baseline_ili": 67.46872927323392,
+      "protected_ili": 60.804948975247605,
+      "delta": -6.663780297986314,
+      "status": "SIX_FAMILY_SLOTS_PRESENT_PARTIAL_MATCHED_PROTECTED_EVIDENCE",
+      "output_dir": "results/evaluation/phase8/ili_full_custom_min/epsilon_1_0",
+      "absolute_reduction_points": 6.663780297986314,
+      "relative_reduction_percent": 9.876842753328626
+    },
+    {
+      "metadata_epsilon": 2.0,
+      "baseline_ili": 67.46872927323392,
+      "protected_ili": 62.091890994756795,
+      "delta": -5.376838278477123,
+      "status": "SIX_FAMILY_SLOTS_PRESENT_PARTIAL_MATCHED_PROTECTED_EVIDENCE",
+      "output_dir": "results/evaluation/phase8/ili_full_custom_min/epsilon_2_0",
+      "absolute_reduction_points": 5.376838278477123,
+      "relative_reduction_percent": 7.969378312584011
+    }
+  ],
+  "family_protection": [
+    {
+      "family": "cross_platform",
+      "baseline_normalized_leakage": 0.7446869618338272,
+      "protected_normalized_leakage": 0.7446869618338272,
+      "delta_protected_minus_baseline": 0.0,
+      "coverage_status": "updated_LINKSOCIAL_MAP_XSiteTraj_held_at_Phase4",
+      "metadata_epsilon": 0.5,
+      "absolute_leakage_reduction": 0.0,
+      "relative_leakage_reduction_percent": 0.0
+    },
+    {
+      "family": "temporal",
+      "baseline_normalized_leakage": 0.013611813380877934,
+      "protected_normalized_leakage": 0.013576861006356885,
+      "delta_protected_minus_baseline": -3.495237452104914e-05,
+      "coverage_status": "included_using_paired_timestamp_fingerprint_proxy_not_phase4_GRU",
+      "metadata_epsilon": 0.5,
+      "absolute_leakage_reduction": 3.495237452104914e-05,
+      "relative_leakage_reduction_percent": 0.25677970703117875
+    },
+    {
+      "family": "stylometric",
+      "baseline_normalized_leakage": 0.5884153547960099,
+      "protected_normalized_leakage": 0.5884153547960099,
+      "delta_protected_minus_baseline": 0.0,
+      "coverage_status": "included_no_improvement_assumed",
+      "metadata_epsilon": 0.5,
+      "absolute_leakage_reduction": 0.0,
+      "relative_leakage_reduction_percent": 0.0
+    },
+    {
+      "family": "metadata",
+      "baseline_normalized_leakage": 0.6800258564964448,
+      "protected_normalized_leakage": 0.05650339379807449,
+      "delta_protected_minus_baseline": -0.6235224626983703,
+      "coverage_status": "Phase4 baseline retained",
+      "metadata_epsilon": 0.5,
+      "absolute_leakage_reduction": 0.6235224626983703,
+      "relative_leakage_reduction_percent": 91.69099332646186
+    },
+    {
+      "family": "behavioural",
+      "baseline_normalized_leakage": 0.7342664485607339,
+      "protected_normalized_leakage": 0.7251642789020823,
+      "delta_protected_minus_baseline": -0.009102169658651516,
+      "coverage_status": "updated_matched_adaptive_phase8",
+      "metadata_epsilon": 0.5,
+      "absolute_leakage_reduction": 0.009102169658651516,
+      "relative_leakage_reduction_percent": 1.2396276142663274
+    },
+    {
+      "family": "multimodal",
+      "baseline_normalized_leakage": 0.7222304344255563,
+      "protected_normalized_leakage": 0.19295246860824403,
+      "delta_protected_minus_baseline": -0.5292779658173123,
+      "coverage_status": "updated_matched_adaptive_phase8",
+      "metadata_epsilon": 0.5,
+      "absolute_leakage_reduction": 0.5292779658173123,
+      "relative_leakage_reduction_percent": 73.2838081295046
+    },
+    {
+      "family": "cross_platform",
+      "baseline_normalized_leakage": 0.7446869618338272,
+      "protected_normalized_leakage": 0.7446869618338272,
+      "delta_protected_minus_baseline": 0.0,
+      "coverage_status": "updated_LINKSOCIAL_MAP_XSiteTraj_held_at_Phase4",
+      "metadata_epsilon": 1.0,
+      "absolute_leakage_reduction": 0.0,
+      "relative_leakage_reduction_percent": 0.0
+    },
+    {
+      "family": "temporal",
+      "baseline_normalized_leakage": 0.013611813380877934,
+      "protected_normalized_leakage": 0.013576861006356885,
+      "delta_protected_minus_baseline": -3.495237452104914e-05,
+      "coverage_status": "included_using_paired_timestamp_fingerprint_proxy_not_phase4_GRU",
+      "metadata_epsilon": 1.0,
+      "absolute_leakage_reduction": 3.495237452104914e-05,
+      "relative_leakage_reduction_percent": 0.25677970703117875
+    },
+    {
+      "family": "stylometric",
+      "baseline_normalized_leakage": 0.5884153547960099,
+      "protected_normalized_leakage": 0.5884153547960099,
+      "delta_protected_minus_baseline": 0.0,
+      "coverage_status": "included_no_improvement_assumed",
+      "metadata_epsilon": 1.0,
+      "absolute_leakage_reduction": 0.0,
+      "relative_leakage_reduction_percent": 0.0
+    },
+    {
+      "family": "metadata",
+      "baseline_normalized_leakage": 0.6800258564964448,
+      "protected_normalized_leakage": 0.24489348247660275,
+      "delta_protected_minus_baseline": -0.435132374019842,
+      "coverage_status": "Phase4 baseline retained",
+      "metadata_epsilon": 1.0,
+      "absolute_leakage_reduction": 0.435132374019842,
+      "relative_leakage_reduction_percent": 63.98762192097867
+    },
+    {
+      "family": "behavioural",
+      "baseline_normalized_leakage": 0.7342664485607339,
+      "protected_normalized_leakage": 0.7251642789020823,
+      "delta_protected_minus_baseline": -0.009102169658651516,
+      "coverage_status": "updated_matched_adaptive_phase8",
+      "metadata_epsilon": 1.0,
+      "absolute_leakage_reduction": 0.009102169658651516,
+      "relative_leakage_reduction_percent": 1.2396276142663274
+    },
+    {
+      "family": "multimodal",
+      "baseline_normalized_leakage": 0.7222304344255563,
+      "protected_normalized_leakage": 0.19295246860824403,
+      "delta_protected_minus_baseline": -0.5292779658173123,
+      "coverage_status": "updated_matched_adaptive_phase8",
+      "metadata_epsilon": 1.0,
+      "absolute_leakage_reduction": 0.5292779658173123,
+      "relative_leakage_reduction_percent": 73.2838081295046
+    },
+    {
+      "family": "cross_platform",
+      "baseline_normalized_leakage": 0.7446869618338272,
+      "protected_normalized_leakage": 0.7446869618338272,
+      "delta_protected_minus_baseline": 0.0,
+      "coverage_status": "updated_LINKSOCIAL_MAP_XSiteTraj_held_at_Phase4",
+      "metadata_epsilon": 2.0,
+      "absolute_leakage_reduction": 0.0,
+      "relative_leakage_reduction_percent": 0.0
+    },
+    {
+      "family": "temporal",
+      "baseline_normalized_leakage": 0.013611813380877934,
+      "protected_normalized_leakage": 0.013576861006356885,
+      "delta_protected_minus_baseline": -3.495237452104914e-05,
+      "coverage_status": "included_using_paired_timestamp_fingerprint_proxy_not_phase4_GRU",
+      "metadata_epsilon": 2.0,
+      "absolute_leakage_reduction": 3.495237452104914e-05,
+      "relative_leakage_reduction_percent": 0.25677970703117875
+    },
+    {
+      "family": "stylometric",
+      "baseline_normalized_leakage": 0.5884153547960099,
+      "protected_normalized_leakage": 0.5884153547960099,
+      "delta_protected_minus_baseline": 0.0,
+      "coverage_status": "included_no_improvement_assumed",
+      "metadata_epsilon": 2.0,
+      "absolute_leakage_reduction": 0.0,
+      "relative_leakage_reduction_percent": 0.0
+    },
+    {
+      "family": "metadata",
+      "baseline_normalized_leakage": 0.6800258564964448,
+      "protected_normalized_leakage": 0.330689617110548,
+      "delta_protected_minus_baseline": -0.34933623938589675,
+      "coverage_status": "Phase4 baseline retained",
+      "metadata_epsilon": 2.0,
+      "absolute_leakage_reduction": 0.34933623938589675,
+      "relative_leakage_reduction_percent": 51.371023035169415
+    },
+    {
+      "family": "behavioural",
+      "baseline_normalized_leakage": 0.7342664485607339,
+      "protected_normalized_leakage": 0.7251642789020823,
+      "delta_protected_minus_baseline": -0.009102169658651516,
+      "coverage_status": "updated_matched_adaptive_phase8",
+      "metadata_epsilon": 2.0,
+      "absolute_leakage_reduction": 0.009102169658651516,
+      "relative_leakage_reduction_percent": 1.2396276142663274
+    },
+    {
+      "family": "multimodal",
+      "baseline_normalized_leakage": 0.7222304344255563,
+      "protected_normalized_leakage": 0.19295246860824403,
+      "delta_protected_minus_baseline": -0.5292779658173123,
+      "coverage_status": "updated_matched_adaptive_phase8",
+      "metadata_epsilon": 2.0,
+      "absolute_leakage_reduction": 0.5292779658173123,
+      "relative_leakage_reduction_percent": 73.2838081295046
+    }
+  ],
+  "scenario_protocol_audit": {
+    "0.5": {
+      "status": "SIX_FAMILY_SLOTS_PRESENT_PARTIAL_MATCHED_PROTECTED_EVIDENCE",
+      "complete_family_coverage": false,
+      "strict_protocol_homogeneity": false,
+      "alpha": 0.5,
+      "specialized_weights": {
+        "stylometric": 0.05,
+        "metadata": 0.3,
+        "temporal": 0.15,
+        "behavioural": 0.3,
+        "cross_platform": 0.2
+      },
+      "coverage": {
+        "behavioural": {
+          "status": "updated_matched_adaptive_phase8",
+          "metric": "normalized_macro_f1",
+          "original_macro_f1": 0.8228442990404893,
+          "protected_macro_f1": 0.8167761859347216,
+          "chance_baseline": 0.3333333333333333,
+          "n_test": 2464
+        },
+        "multimodal": {
+          "status": "updated_matched_adaptive_phase8",
+          "metric": "normalized_macro_f1",
+          "original_macro_f1": 0.8148202896170376,
+          "protected_macro_f1": 0.461968312405496,
+          "chance_baseline": 0.3333333333333333,
+          "n_test": 2464
+        },
+        "cross_platform": {
+          "status": "updated_LINKSOCIAL_MAP_XSiteTraj_held_at_Phase4",
+          "metric": "MAP",
+          "chance_baseline": 0.6111111111111109,
+          "original_linksocial_leakage": 0.9464285714285714,
+          "protected_linksocial_leakage": 0.9193349753694579,
+          "xsite_phase4_leakage": 0.7446869618338272,
+          "aggregation": "min across LINKSOCIAL and XSiteTraj"
+        },
+        "temporal": {
+          "status": "included_using_paired_timestamp_fingerprint_proxy_not_phase4_GRU",
+          "chance": 0.0024410089503661514,
+          "original_map": 0.01601959577295065,
+          "protected_map": 0.01598472871748864,
+          "original_leakage": 0.013611813380877934,
+          "protected_leakage": 0.013576861006356885,
+          "queries": 2458,
+          "candidate_count_min": 225,
+          "candidate_count_max": 549,
+          "attacker": "timestamp fingerprint retrieval; Energy selected on original validation and applied to both test arms",
+          "caveat": "Different attacker/task from Phase 4 temporal GRU; report as a temporal-family proxy, not a like-for-like GRU comparison."
+        },
+        "stylometric": {
+          "status": "included_no_improvement_assumed",
+          "original_leakage": 0.5884153547960099,
+          "protected_leakage": 0.5884153547960099,
+          "reason": "No compatible protected PAN20/Discord result; retain baseline rather than inventing a gain."
+        }
+      },
+      "method_notes": [
+        "All six families are present in the ILI calculation.",
+        "Metadata uses the five-seed adaptive FA-LDP normalized-leakage mean for the selected epsilon.",
+        "Temporal uses the paired timestamp-fingerprint retrieval attacker; original-selected Energy is applied to both arms. Its random-ranking MAP chance is computed from each query's candidate_count.",
+        "Temporal retrieval is not the Phase 4 GRU task. The Phase 4 GRU consumes unchanged engineered features, so the temporal value is a separately disclosed family proxy.",
+        "Stylometric is retained at its Phase 4 baseline in both arms; no protected improvement is claimed because the existing LINKSOCIAL bio protector is not compatible with the PAN20/Discord Phase 4 task.",
+        "Behavioural and multimodal use matched Phase 8 adaptive predictions.",
+        "Dataset aggregation uses minimum normalized leakage within each family, including LINKSOCIAL and XSiteTraj for cross-platform.",
+        "The ILI has six populated family slots but incomplete matched protected evidence and mixed attacker protocols. Interpret as an integrated comparative index, not a single common-attacker benchmark.",
+        "The five specialized weights are user-selected and sum to one; multimodal contributes only to the six-family maximum component."
+      ],
+      "source_files": [
+        "results/evaluation/phase4/attacker_evaluation.json",
+        "results/evaluation/phase8/attackers/phase8_adaptive_attacker_suite.json",
+        "results/evaluation/phase8/metadata_fa_ldp_adaptive/metadata_adaptive_summary.csv",
+        "results/evaluation/phase8/temporal_paired_full/temporal_paired_query_results.csv",
+        "experiments/configs/ili_methodology.json"
+      ]
+    },
+    "1.0": {
+      "status": "SIX_FAMILY_SLOTS_PRESENT_PARTIAL_MATCHED_PROTECTED_EVIDENCE",
+      "complete_family_coverage": false,
+      "strict_protocol_homogeneity": false,
+      "alpha": 0.5,
+      "specialized_weights": {
+        "stylometric": 0.05,
+        "metadata": 0.3,
+        "temporal": 0.15,
+        "behavioural": 0.3,
+        "cross_platform": 0.2
+      },
+      "coverage": {
+        "behavioural": {
+          "status": "updated_matched_adaptive_phase8",
+          "metric": "normalized_macro_f1",
+          "original_macro_f1": 0.8228442990404893,
+          "protected_macro_f1": 0.8167761859347216,
+          "chance_baseline": 0.3333333333333333,
+          "n_test": 2464
+        },
+        "multimodal": {
+          "status": "updated_matched_adaptive_phase8",
+          "metric": "normalized_macro_f1",
+          "original_macro_f1": 0.8148202896170376,
+          "protected_macro_f1": 0.461968312405496,
+          "chance_baseline": 0.3333333333333333,
+          "n_test": 2464
+        },
+        "cross_platform": {
+          "status": "updated_LINKSOCIAL_MAP_XSiteTraj_held_at_Phase4",
+          "metric": "MAP",
+          "chance_baseline": 0.6111111111111109,
+          "original_linksocial_leakage": 0.9464285714285714,
+          "protected_linksocial_leakage": 0.9193349753694579,
+          "xsite_phase4_leakage": 0.7446869618338272,
+          "aggregation": "min across LINKSOCIAL and XSiteTraj"
+        },
+        "temporal": {
+          "status": "included_using_paired_timestamp_fingerprint_proxy_not_phase4_GRU",
+          "chance": 0.0024410089503661514,
+          "original_map": 0.01601959577295065,
+          "protected_map": 0.01598472871748864,
+          "original_leakage": 0.013611813380877934,
+          "protected_leakage": 0.013576861006356885,
+          "queries": 2458,
+          "candidate_count_min": 225,
+          "candidate_count_max": 549,
+          "attacker": "timestamp fingerprint retrieval; Energy selected on original validation and applied to both test arms",
+          "caveat": "Different attacker/task from Phase 4 temporal GRU; report as a temporal-family proxy, not a like-for-like GRU comparison."
+        },
+        "stylometric": {
+          "status": "included_no_improvement_assumed",
+          "original_leakage": 0.5884153547960099,
+          "protected_leakage": 0.5884153547960099,
+          "reason": "No compatible protected PAN20/Discord result; retain baseline rather than inventing a gain."
+        }
+      },
+      "method_notes": [
+        "All six families are present in the ILI calculation.",
+        "Metadata uses the five-seed adaptive FA-LDP normalized-leakage mean for the selected epsilon.",
+        "Temporal uses the paired timestamp-fingerprint retrieval attacker; original-selected Energy is applied to both arms. Its random-ranking MAP chance is computed from each query's candidate_count.",
+        "Temporal retrieval is not the Phase 4 GRU task. The Phase 4 GRU consumes unchanged engineered features, so the temporal value is a separately disclosed family proxy.",
+        "Stylometric is retained at its Phase 4 baseline in both arms; no protected improvement is claimed because the existing LINKSOCIAL bio protector is not compatible with the PAN20/Discord Phase 4 task.",
+        "Behavioural and multimodal use matched Phase 8 adaptive predictions.",
+        "Dataset aggregation uses minimum normalized leakage within each family, including LINKSOCIAL and XSiteTraj for cross-platform.",
+        "The ILI has six populated family slots but incomplete matched protected evidence and mixed attacker protocols. Interpret as an integrated comparative index, not a single common-attacker benchmark.",
+        "The five specialized weights are user-selected and sum to one; multimodal contributes only to the six-family maximum component."
+      ],
+      "source_files": [
+        "results/evaluation/phase4/attacker_evaluation.json",
+        "results/evaluation/phase8/attackers/phase8_adaptive_attacker_suite.json",
+        "results/evaluation/phase8/metadata_fa_ldp_adaptive/metadata_adaptive_summary.csv",
+        "results/evaluation/phase8/temporal_paired_full/temporal_paired_query_results.csv",
+        "experiments/configs/ili_methodology.json"
+      ]
+    },
+    "2.0": {
+      "status": "SIX_FAMILY_SLOTS_PRESENT_PARTIAL_MATCHED_PROTECTED_EVIDENCE",
+      "complete_family_coverage": false,
+      "strict_protocol_homogeneity": false,
+      "alpha": 0.5,
+      "specialized_weights": {
+        "stylometric": 0.05,
+        "metadata": 0.3,
+        "temporal": 0.15,
+        "behavioural": 0.3,
+        "cross_platform": 0.2
+      },
+      "coverage": {
+        "behavioural": {
+          "status": "updated_matched_adaptive_phase8",
+          "metric": "normalized_macro_f1",
+          "original_macro_f1": 0.8228442990404893,
+          "protected_macro_f1": 0.8167761859347216,
+          "chance_baseline": 0.3333333333333333,
+          "n_test": 2464
+        },
+        "multimodal": {
+          "status": "updated_matched_adaptive_phase8",
+          "metric": "normalized_macro_f1",
+          "original_macro_f1": 0.8148202896170376,
+          "protected_macro_f1": 0.461968312405496,
+          "chance_baseline": 0.3333333333333333,
+          "n_test": 2464
+        },
+        "cross_platform": {
+          "status": "updated_LINKSOCIAL_MAP_XSiteTraj_held_at_Phase4",
+          "metric": "MAP",
+          "chance_baseline": 0.6111111111111109,
+          "original_linksocial_leakage": 0.9464285714285714,
+          "protected_linksocial_leakage": 0.9193349753694579,
+          "xsite_phase4_leakage": 0.7446869618338272,
+          "aggregation": "min across LINKSOCIAL and XSiteTraj"
+        },
+        "temporal": {
+          "status": "included_using_paired_timestamp_fingerprint_proxy_not_phase4_GRU",
+          "chance": 0.0024410089503661514,
+          "original_map": 0.01601959577295065,
+          "protected_map": 0.01598472871748864,
+          "original_leakage": 0.013611813380877934,
+          "protected_leakage": 0.013576861006356885,
+          "queries": 2458,
+          "candidate_count_min": 225,
+          "candidate_count_max": 549,
+          "attacker": "timestamp fingerprint retrieval; Energy selected on original validation and applied to both test arms",
+          "caveat": "Different attacker/task from Phase 4 temporal GRU; report as a temporal-family proxy, not a like-for-like GRU comparison."
+        },
+        "stylometric": {
+          "status": "included_no_improvement_assumed",
+          "original_leakage": 0.5884153547960099,
+          "protected_leakage": 0.5884153547960099,
+          "reason": "No compatible protected PAN20/Discord result; retain baseline rather than inventing a gain."
+        }
+      },
+      "method_notes": [
+        "All six families are present in the ILI calculation.",
+        "Metadata uses the five-seed adaptive FA-LDP normalized-leakage mean for the selected epsilon.",
+        "Temporal uses the paired timestamp-fingerprint retrieval attacker; original-selected Energy is applied to both arms. Its random-ranking MAP chance is computed from each query's candidate_count.",
+        "Temporal retrieval is not the Phase 4 GRU task. The Phase 4 GRU consumes unchanged engineered features, so the temporal value is a separately disclosed family proxy.",
+        "Stylometric is retained at its Phase 4 baseline in both arms; no protected improvement is claimed because the existing LINKSOCIAL bio protector is not compatible with the PAN20/Discord Phase 4 task.",
+        "Behavioural and multimodal use matched Phase 8 adaptive predictions.",
+        "Dataset aggregation uses minimum normalized leakage within each family, including LINKSOCIAL and XSiteTraj for cross-platform.",
+        "The ILI has six populated family slots but incomplete matched protected evidence and mixed attacker protocols. Interpret as an integrated comparative index, not a single common-attacker benchmark.",
+        "The five specialized weights are user-selected and sum to one; multimodal contributes only to the six-family maximum component."
+      ],
+      "source_files": [
+        "results/evaluation/phase4/attacker_evaluation.json",
+        "results/evaluation/phase8/attackers/phase8_adaptive_attacker_suite.json",
+        "results/evaluation/phase8/metadata_fa_ldp_adaptive/metadata_adaptive_summary.csv",
+        "results/evaluation/phase8/temporal_paired_full/temporal_paired_query_results.csv",
+        "experiments/configs/ili_methodology.json"
+      ]
+    }
+  },
+  "utility_diagnostics_native_units": [
+    {
+      "protector": "temporal_ar1",
+      "mean_absolute_displacement_seconds": 47.78384641049243,
+      "median_absolute_displacement_seconds": 40.396658,
+      "p95_absolute_displacement_seconds": 117.43570825,
+      "mean_absolute_change": NaN,
+      "p95_absolute_change": NaN,
+      "changed_value_fraction": NaN,
+      "finite_fraction": NaN,
+      "zero_fraction": NaN,
+      "dead_dimensions": NaN,
+      "embedding_dimensions": NaN,
+      "rows": NaN
+    },
+    {
+      "protector": "behavioral_sequence",
+      "mean_absolute_displacement_seconds": NaN,
+      "median_absolute_displacement_seconds": NaN,
+      "p95_absolute_displacement_seconds": NaN,
+      "mean_absolute_change": 0.654152114196814,
+      "p95_absolute_change": 2.18510397903869,
+      "changed_value_fraction": 1.0,
+      "finite_fraction": NaN,
+      "zero_fraction": NaN,
+      "dead_dimensions": NaN,
+      "embedding_dimensions": NaN,
+      "rows": NaN
+    },
+    {
+      "protector": "metadata_fa_ldp_seed_11_eps_0.5",
+      "mean_absolute_displacement_seconds": NaN,
+      "median_absolute_displacement_seconds": NaN,
+      "p95_absolute_displacement_seconds": NaN,
+      "mean_absolute_change": NaN,
+      "p95_absolute_change": NaN,
+      "changed_value_fraction": NaN,
+      "finite_fraction": NaN,
+      "zero_fraction": NaN,
+      "dead_dimensions": NaN,
+      "embedding_dimensions": NaN,
+      "rows": NaN
+    },
+    {
+      "protector": "metadata_fa_ldp_seed_11_eps_1",
+      "mean_absolute_displacement_seconds": NaN,
+      "median_absolute_displacement_seconds": NaN,
+      "p95_absolute_displacement_seconds": NaN,
+      "mean_absolute_change": NaN,
+      "p95_absolute_change": NaN,
+      "changed_value_fraction": NaN,
+      "finite_fraction": NaN,
+      "zero_fraction": NaN,
+      "dead_dimensions": NaN,
+      "embedding_dimensions": NaN,
+      "rows": NaN
+    },
+    {
+      "protector": "metadata_fa_ldp_seed_11_eps_2",
+      "mean_absolute_displacement_seconds": NaN,
+      "median_absolute_displacement_seconds": NaN,
+      "p95_absolute_displacement_seconds": NaN,
+      "mean_absolute_change": NaN,
+      "p95_absolute_change": NaN,
+      "changed_value_fraction": NaN,
+      "finite_fraction": NaN,
+      "zero_fraction": NaN,
+      "dead_dimensions": NaN,
+      "embedding_dimensions": NaN,
+      "rows": NaN
+    },
+    {
+      "protector": "metadata_fa_ldp_seed_22_eps_0.5",
+      "mean_absolute_displacement_seconds": NaN,
+      "median_absolute_displacement_seconds": NaN,
+      "p95_absolute_displacement_seconds": NaN,
+      "mean_absolute_change": NaN,
+      "p95_absolute_change": NaN,
+      "changed_value_fraction": NaN,
+      "finite_fraction": NaN,
+      "zero_fraction": NaN,
+      "dead_dimensions": NaN,
+      "embedding_dimensions": NaN,
+      "rows": NaN
+    },
+    {
+      "protector": "metadata_fa_ldp_seed_22_eps_1",
+      "mean_absolute_displacement_seconds": NaN,
+      "median_absolute_displacement_seconds": NaN,
+      "p95_absolute_displacement_seconds": NaN,
+      "mean_absolute_change": NaN,
+      "p95_absolute_change": NaN,
+      "changed_value_fraction": NaN,
+      "finite_fraction": NaN,
+      "zero_fraction": NaN,
+      "dead_dimensions": NaN,
+      "embedding_dimensions": NaN,
+      "rows": NaN
+    },
+    {
+      "protector": "metadata_fa_ldp_seed_22_eps_2",
+      "mean_absolute_displacement_seconds": NaN,
+      "median_absolute_displacement_seconds": NaN,
+      "p95_absolute_displacement_seconds": NaN,
+      "mean_absolute_change": NaN,
+      "p95_absolute_change": NaN,
+      "changed_value_fraction": NaN,
+      "finite_fraction": NaN,
+      "zero_fraction": NaN,
+      "dead_dimensions": NaN,
+      "embedding_dimensions": NaN,
+      "rows": NaN
+    },
+    {
+      "protector": "metadata_fa_ldp_seed_33_eps_0.5",
+      "mean_absolute_displacement_seconds": NaN,
+      "median_absolute_displacement_seconds": NaN,
+      "p95_absolute_displacement_seconds": NaN,
+      "mean_absolute_change": NaN,
+      "p95_absolute_change": NaN,
+      "changed_value_fraction": NaN,
+      "finite_fraction": NaN,
+      "zero_fraction": NaN,
+      "dead_dimensions": NaN,
+      "embedding_dimensions": NaN,
+      "rows": NaN
+    },
+    {
+      "protector": "metadata_fa_ldp_seed_33_eps_1",
+      "mean_absolute_displacement_seconds": NaN,
+      "median_absolute_displacement_seconds": NaN,
+      "p95_absolute_displacement_seconds": NaN,
+      "mean_absolute_change": NaN,
+      "p95_absolute_change": NaN,
+      "changed_value_fraction": NaN,
+      "finite_fraction": NaN,
+      "zero_fraction": NaN,
+      "dead_dimensions": NaN,
+      "embedding_dimensions": NaN,
+      "rows": NaN
+    },
+    {
+      "protector": "metadata_fa_ldp_seed_33_eps_2",
+      "mean_absolute_displacement_seconds": NaN,
+      "median_absolute_displacement_seconds": NaN,
+      "p95_absolute_displacement_seconds": NaN,
+      "mean_absolute_change": NaN,
+      "p95_absolute_change": NaN,
+      "changed_value_fraction": NaN,
+      "finite_fraction": NaN,
+      "zero_fraction": NaN,
+      "dead_dimensions": NaN,
+      "embedding_dimensions": NaN,
+      "rows": NaN
+    },
+    {
+      "protector": "metadata_fa_ldp_seed_44_eps_0.5",
+      "mean_absolute_displacement_seconds": NaN,
+      "median_absolute_displacement_seconds": NaN,
+      "p95_absolute_displacement_seconds": NaN,
+      "mean_absolute_change": NaN,
+      "p95_absolute_change": NaN,
+      "changed_value_fraction": NaN,
+      "finite_fraction": NaN,
+      "zero_fraction": NaN,
+      "dead_dimensions": NaN,
+      "embedding_dimensions": NaN,
+      "rows": NaN
+    },
+    {
+      "protector": "metadata_fa_ldp_seed_44_eps_1",
+      "mean_absolute_displacement_seconds": NaN,
+      "median_absolute_displacement_seconds": NaN,
+      "p95_absolute_displacement_seconds": NaN,
+      "mean_absolute_change": NaN,
+      "p95_absolute_change": NaN,
+      "changed_value_fraction": NaN,
+      "finite_fraction": NaN,
+      "zero_fraction": NaN,
+      "dead_dimensions": NaN,
+      "embedding_dimensions": NaN,
+      "rows": NaN
+    },
+    {
+      "protector": "metadata_fa_ldp_seed_44_eps_2",
+      "mean_absolute_displacement_seconds": NaN,
+      "median_absolute_displacement_seconds": NaN,
+      "p95_absolute_displacement_seconds": NaN,
+      "mean_absolute_change": NaN,
+      "p95_absolute_change": NaN,
+      "changed_value_fraction": NaN,
+      "finite_fraction": NaN,
+      "zero_fraction": NaN,
+      "dead_dimensions": NaN,
+      "embedding_dimensions": NaN,
+      "rows": NaN
+    },
+    {
+      "protector": "metadata_fa_ldp_seed_55_eps_0.5",
+      "mean_absolute_displacement_seconds": NaN,
+      "median_absolute_displacement_seconds": NaN,
+      "p95_absolute_displacement_seconds": NaN,
+      "mean_absolute_change": NaN,
+      "p95_absolute_change": NaN,
+      "changed_value_fraction": NaN,
+      "finite_fraction": NaN,
+      "zero_fraction": NaN,
+      "dead_dimensions": NaN,
+      "embedding_dimensions": NaN,
+      "rows": NaN
+    },
+    {
+      "protector": "metadata_fa_ldp_seed_55_eps_1",
+      "mean_absolute_displacement_seconds": NaN,
+      "median_absolute_displacement_seconds": NaN,
+      "p95_absolute_displacement_seconds": NaN,
+      "mean_absolute_change": NaN,
+      "p95_absolute_change": NaN,
+      "changed_value_fraction": NaN,
+      "finite_fraction": NaN,
+      "zero_fraction": NaN,
+      "dead_dimensions": NaN,
+      "embedding_dimensions": NaN,
+      "rows": NaN
+    },
+    {
+      "protector": "metadata_fa_ldp_seed_55_eps_2",
+      "mean_absolute_displacement_seconds": NaN,
+      "median_absolute_displacement_seconds": NaN,
+      "p95_absolute_displacement_seconds": NaN,
+      "mean_absolute_change": NaN,
+      "p95_absolute_change": NaN,
+      "changed_value_fraction": NaN,
+      "finite_fraction": NaN,
+      "zero_fraction": NaN,
+      "dead_dimensions": NaN,
+      "embedding_dimensions": NaN,
+      "rows": NaN
+    },
+    {
+      "protector": "unrestricted_ic_pair_features",
+      "mean_absolute_displacement_seconds": NaN,
+      "median_absolute_displacement_seconds": NaN,
+      "p95_absolute_displacement_seconds": NaN,
+      "mean_absolute_change": NaN,
+      "p95_absolute_change": NaN,
+      "changed_value_fraction": NaN,
+      "finite_fraction": NaN,
+      "zero_fraction": NaN,
+      "dead_dimensions": NaN,
+      "embedding_dimensions": NaN,
+      "rows": NaN
+    },
+    {
+      "protector": "multimodal_encoder",
+      "mean_absolute_displacement_seconds": NaN,
+      "median_absolute_displacement_seconds": NaN,
+      "p95_absolute_displacement_seconds": NaN,
+      "mean_absolute_change": NaN,
+      "p95_absolute_change": NaN,
+      "changed_value_fraction": NaN,
+      "finite_fraction": 1.0,
+      "zero_fraction": 0.0,
+      "dead_dimensions": 0.0,
+      "embedding_dimensions": 32.0,
+      "rows": 27607.0
+    }
+  ],
+  "phase8_privacy_evidence": [
+    {
+      "protector": "stylometric_fasp_v2_2",
+      "protocol": "frozen_and_adaptive",
+      "dataset": "LINKSOCIAL bio-only",
+      "baseline_roc_auc": 0.8074618,
+      "protected_roc_auc": NaN,
+      "baseline_f1": 0.6293646,
+      "protected_f1": NaN,
+      "notes": "Small, consistent attacker reduction; weak privacy improvement, not strong protection."
+    },
+    {
+      "protector": "stylometric_ctsp",
+      "protocol": "frozen_and_adaptive",
+      "dataset": "LINKSOCIAL bio-only",
+      "baseline_roc_auc": 0.8074618,
+      "protected_roc_auc": NaN,
+      "baseline_f1": 0.6293646,
+      "protected_f1": NaN,
+      "notes": "Negative result; no meaningful privacy improvement."
+    },
+    {
+      "protector": "stylometric_average",
+      "protocol": "frozen_and_adaptive",
+      "dataset": "LINKSOCIAL bio-only",
+      "baseline_roc_auc": 0.8074618,
+      "protected_roc_auc": NaN,
+      "baseline_f1": 0.6293646,
+      "protected_f1": NaN,
+      "notes": "Negative result; adaptive attacker performance did not decrease."
+    },
+    {
+      "protector": "metadata_fa_ldp_single_run",
+      "protocol": "single-run protected attacker result; exact input/config provenance not fully resolved",
+      "dataset": "GitHub-Mastodon metadata pairs",
+      "baseline_roc_auc": 0.9604938,
+      "protected_roc_auc": 0.9481481,
+      "baseline_f1": 0.7058824,
+      "protected_f1": 0.7058824,
+      "notes": "Small ROC-AUC reduction; F1 and thresholded classification metrics unchanged. Do not attribute to a specific epsilon sweep output without provenance."
+    },
+    {
+      "protector": "metadata_fa_ldp_five_seed_sweep",
+      "protocol": "five-seed CatBoost sweep; separate experiment from single-run metrics above",
+      "dataset": "GitHub-Mastodon metadata pairs",
+      "baseline_roc_auc": NaN,
+      "protected_roc_auc": NaN,
+      "baseline_f1": NaN,
+      "protected_f1": NaN,
+      "notes": "Large reported F1 reduction relative to the earlier baseline F1 around 0.706, but small test set and experiment/provenance differences require caution. Preserve the sweep as separate evidence."
+    },
+    {
+      "protector": "behavioural_continuous",
+      "protocol": "adaptive; separate continuous 8D Siamese GRU trained on original/protected sequences",
+      "dataset": "XSiteTraj",
+      "baseline_roc_auc": 0.9021606,
+      "protected_roc_auc": 0.898115,
+      "baseline_f1": 0.8332695,
+      "protected_f1": 0.8349945,
+      "notes": "Very small ROC-AUC/AP reduction; F1 slightly increases. Not meaningful privacy improvement; attacker remains strong."
+    },
+    {
+      "protector": "multimodal_encoder",
+      "protocol": "adaptive CatBoost pair attacker trained separately on original features and protected 32D embeddings",
+      "dataset": "XSiteTraj",
+      "baseline_roc_auc": 0.897948,
+      "protected_roc_auc": 0.6145633,
+      "baseline_f1": 0.8305275,
+      "protected_f1": 0.6759582,
+      "notes": "Strong reduction in adaptive attacker performance. Residual leakage remains: ROC-AUC is about 0.615 and recall about 0.945. Single-run evidence; repeat-seed uncertainty not quantified."
+    },
+    {
+      "protector": "unrestricted_ic",
+      "protocol": "adaptive CatBoost on 38 shared LINKSOCIAL pair features; 3 candidates per query",
+      "dataset": "LINKSOCIAL",
+      "baseline_roc_auc": 0.9781358,
+      "protected_roc_auc": 0.757246,
+      "baseline_f1": 0.9310707,
+      "protected_f1": 0.5885412,
+      "notes": "Large pair-classification degradation, but ranking declines only modestly; top-1 remains about 93.9%. Not unrestricted large-gallery retrieval."
+    },
+    {
+      "protector": "temporal_ar1",
+      "protocol": "utility/integrity diagnostics only; no compatible attacker evaluation",
+      "dataset": "XSiteTraj timestamps",
+      "baseline_roc_auc": NaN,
+      "protected_roc_auc": NaN,
+      "baseline_f1": NaN,
+      "protected_f1": NaN,
+      "notes": "Do not claim privacy improvement. Existing GRU attacker consumes engineered features, not timestamps."
+    }
+  ],
+  "metadata_adaptive_summary": [
+    {
+      "epsilon": 0.5,
+      "n_seeds": 5,
+      "baseline_leakage_mean": 0.6800258564964448,
+      "baseline_leakage_sd": 0.0,
+      "protected_leakage_mean": 0.05650339379807449,
+      "protected_leakage_sd": 0.12175345321630215,
+      "delta_mean": -0.6235224626983702,
+      "delta_sd": 0.12175345321630211,
+      "seeds_with_privacy_improvement": 5
+    },
+    {
+      "epsilon": 1.0,
+      "n_seeds": 5,
+      "baseline_leakage_mean": 0.6800258564964448,
+      "baseline_leakage_sd": 0.0,
+      "protected_leakage_mean": 0.24489348247660275,
+      "protected_leakage_sd": 0.1339653193614942,
+      "delta_mean": -0.43513237401984206,
+      "delta_sd": 0.1339653193614942,
+      "seeds_with_privacy_improvement": 5
+    },
+    {
+      "epsilon": 2.0,
+      "n_seeds": 5,
+      "baseline_leakage_mean": 0.6800258564964448,
+      "baseline_leakage_sd": 0.0,
+      "protected_leakage_mean": 0.330689617110548,
+      "protected_leakage_sd": 0.17469687338248246,
+      "delta_mean": -0.34933623938589675,
+      "delta_sd": 0.1746968733824825,
+      "seeds_with_privacy_improvement": 5
+    }
+  ],
+  "adaptive_attacker_suite_available": true,
+  "temporal_stochastic_gru_comparison_available": true,
+  "sources": {
+    "ili_summary": "results/evaluation/phase8/ili_full_custom_min/ili_scenario_comparison.csv",
+    "utility_summary": "results/evaluation/phase8/phase8_utility_summary.csv",
+    "privacy_evidence": "results/evaluation/phase8/final/phase8_privacy_evidence.csv",
+    "adaptive_suite": "results/evaluation/phase8/attackers/phase8_adaptive_attacker_suite.json",
+    "temporal_comparison": "results/evaluation/temporal_stochastic_shift_gru/seed_99/comparison.json",
+    "metadata_adaptive": "results/evaluation/phase8/metadata_fa_ldp_adaptive/metadata_adaptive_summary.csv"
+  },
+  "interpretation_constraints": [
+    "Do not call the composite ILI protocol-homogeneous: its reports explicitly set strict_protocol_homogeneity=false.",
+    "Stylometric protected leakage is held at baseline because no compatible protected PAN20/Discord evaluation is supplied.",
+    "Temporal ILI uses a paired timestamp-fingerprint proxy, not the Phase 4 GRU attacker.",
+    "Cross-platform ILI updates LINKSOCIAL MAP while retaining the XSiteTraj Phase 4 component.",
+    "Behavioural and multimodal protected family scores come from matched Phase 8 adaptive predictions.",
+    "Utility metrics remain modality-specific diagnostics; they are not a common utility-retention percentage.",
+    "FA-LDP epsilon values are feature-level composed accounting values, not certified user-level differential privacy guarantees.",
+    "LINKSOCIAL ranking is a three-candidate-per-query task and must not be described as unrestricted gallery retrieval."
+  ]
+}

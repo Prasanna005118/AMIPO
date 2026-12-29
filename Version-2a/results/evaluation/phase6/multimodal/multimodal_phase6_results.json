@@ -1,0 +1,70 @@
+{
+  "family": "multimodal",
+  "dataset": "XSiteTraj",
+  "task": "cross_platform_identity_pair_classification",
+  "pair_population": {
+    "train": 11990,
+    "validation": 2704,
+    "test": 2464
+  },
+  "positive_negative_balance": {
+    "train": {
+      "0": 5995,
+      "1": 5995
+    },
+    "validation": {
+      "0": 1352,
+      "1": 1352
+    },
+    "test": {
+      "0": 1232,
+      "1": 1232
+    }
+  },
+  "original_feature_count": 51,
+  "protected_dimension_count": 32,
+  "baseline": {
+    "condition": "baseline",
+    "threshold": 0.48315874388974367,
+    "test_metrics": {
+      "n": 2464,
+      "macro_f1": 0.8243123336291038,
+      "accuracy": 0.8246753246753247,
+      "balanced_accuracy": 0.8246753246753247,
+      "roc_auc": 0.9058955452015517,
+      "pr_auc": 0.893623210015262,
+      "threshold": 0.48315874388974367,
+      "class_counts": {
+        "0": 1232,
+        "1": 1232
+      }
+    },
+    "test_predictions": "/home/primary-user/Desktop/AMIPO/Version-2a/results/evaluation/phase6/multimodal/multimodal_baseline_test_predictions.parquet"
+  },
+  "protected": {
+    "condition": "protected",
+    "threshold": 0.4991276369285068,
+    "test_metrics": {
+      "n": 2464,
+      "macro_f1": 0.5100391510597787,
+      "accuracy": 0.5146103896103896,
+      "balanced_accuracy": 0.5146103896103896,
+      "roc_auc": 0.5237758132695227,
+      "pr_auc": 0.5222012916909703,
+      "threshold": 0.4991276369285068,
+      "class_counts": {
+        "0": 1232,
+        "1": 1232
+      }
+    },
+    "test_predictions": "/home/primary-user/Desktop/AMIPO/Version-2a/results/evaluation/phase6/multimodal/multimodal_protected_test_predictions.parquet"
+  },
+  "notes": [
+    "The exact same generated pair rows are used for original and protected conditions.",
+    "Baseline and protected attackers are trained independently.",
+    "Thresholds are selected on validation predictions only.",
+    "Test predictions are generated once after threshold selection.",
+    "Pair classification is the current multimodal attack task; do not compare directly to ranking metrics from other attacker families.",
+    "This adapter evaluates identity linkability, not platform classification utility."
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "seed": 42,
+  "bootstrap_replicates": 500,
+  "dataset_aggregation": "min",
+  "alpha": 0.5,
+  "specialized_families": [
+    "stylometric",
+    "metadata",
+    "temporal",
+    "behavioural",
+    "cross_platform"
+  ],
+  "artifacts": [
+    {
+      "name": "stylometric_linksocial",
+      "family": "stylometric",
+      "dataset": "LINKSOCIAL",
+      "task": "classification",
+      "primary": true,
+      "baseline_predictions": "results/evaluation/phase6/predictions/stylometric_baseline_test.parquet",
+      "protected_predictions": "results/evaluation/phase6/predictions/stylometric_protected_test.parquet",
+      "label_col": "y_true",
+      "pred_col": "y_pred"
+    },
+    {
+      "name": "linksocial_retrieval",
+      "family": "cross_platform",
+      "dataset": "LINKSOCIAL",
+      "task": "ranking",
+      "primary": true,
+      "baseline_predictions": "results/evaluation/phase6/predictions/linksocial_baseline_test.parquet",
+      "protected_predictions": "results/evaluation/phase6/predictions/linksocial_protected_test.parquet",
+      "query_cols": [
+        "platform_pair",
+        "profile_a"
+      ],
+      "label_col": "label",
+      "score_col": "score"
+    }
+  ]
+}

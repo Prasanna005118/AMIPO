@@ -1,0 +1,24 @@
+{
+  "model": "linksocial_logistic_regression",
+  "threshold_selected_on": "validation",
+  "validation": {
+    "threshold": 0.5837466012944166,
+    "accuracy": 0.9420956763493433,
+    "balanced_accuracy": 0.9207650273224044,
+    "precision": 0.9656401944894651,
+    "recall": 0.8567730802415876,
+    "f1": 0.9079548918012801,
+    "roc_auc": 0.9631838841695157,
+    "pr_auc_average_precision": 0.9585278387435416
+  },
+  "test": {
+    "threshold": 0.5837466012944166,
+    "accuracy": 0.9431034482758621,
+    "balanced_accuracy": 0.9229166666666667,
+    "precision": 0.9630937098844673,
+    "recall": 0.8623563218390805,
+    "f1": 0.9099454214675561,
+    "roc_auc": 0.9683139904544853,
+    "pr_auc_average_precision": 0.9623911404204966
+  }
+}

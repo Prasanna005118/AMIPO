@@ -1,0 +1,25 @@
+{
+  "project_root": "/home/primary-user/Desktop/AMIPO/Version-2a",
+  "run_id": "20261229_165245",
+  "started_at_utc": "2026-12-29T11:22:45.163582+00:00",
+  "status": "preflight_failed",
+  "requested_order": [
+    "baseline attackers",
+    "baseline evaluation",
+    "pre-protection ILI",
+    "protectors",
+    "protected attacker evaluation",
+    "final ILI",
+    "utility"
+  ],
+  "stages": [],
+  "notes": [
+    "Phases 1-3/data preparation are not rerun.",
+    "The previously selected IC policy is applied; the policy search is not repeated.",
+    "Five integrated research protectors are run (metadata, AR(1) temporal, behavioural, cross-platform IC, multimodal); the completed FA-SP v2.1 + Lexpanded-PPDB output is reused without rerunning text protection.",
+    "The LINKSOCIAL stylometric comparison is deliberately deferred until after baseline evaluation and uses the existing FA-SP PPDB-protected profiles."
+  ],
+  "error": "RuntimeError('No selected Unrestricted-IC policy key was found. Expected results/protectors/research/cross_platform/identity_compartmentalization_policy.json or a non-null cross_platform.params.policy_key in config/research_protectors.yaml. The pipeline will not invent/select a policy.')",
+  "traceback": "Traceback (most recent call last):\n  File \"/home/primary-user/Desktop/AMIPO/Version-2a/scripts/run_amipo_full_experiment.py\", line 428, in main\n    policy_key = read_policy_key(a.ic_policy_key, base_cfg)\n  File \"/home/primary-user/Desktop/AMIPO/Version-2a/scripts/run_amipo_full_experiment.py\", line 144, in read_policy_key\n    raise RuntimeError(\n    ...<4 lines>...\n    )\nRuntimeError: No selected Unrestricted-IC policy key was found. Expected results/protectors/research/cross_platform/identity_compartmentalization_policy.json or a non-null cross_platform.params.policy_key in config/research_protectors.yaml. The pipeline will not invent/select a policy.\n",
+  "finished_at_utc": "2026-12-29T11:22:45.169566+00:00"
+}
