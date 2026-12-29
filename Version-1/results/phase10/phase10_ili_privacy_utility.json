@@ -1,0 +1,77 @@
+{
+  "phase": 10,
+  "experiment": {
+    "name": "ILI and Privacy-Utility Optimization",
+    "split": {
+      "strategy": "user_stratified",
+      "test_size": 0.25,
+      "random_state": 42,
+      "train_rows": 180,
+      "test_rows": 60,
+      "total_rows": 240,
+      "users_in_train": 12,
+      "users_in_test": 12
+    },
+    "ili_metric": {
+      "base_metric": "macro_f1",
+      "aggregation": "mean",
+      "mean_ili": 0.9085818502485169,
+      "worst_case_ili": 1.0,
+      "weighted_ili": 0.9177236652236652,
+      "weights": {
+        "metadata": 0.4,
+        "temporal": 0.3,
+        "behavior": 0.3
+      }
+    },
+    "objective": {
+      "privacy_weight": 0.75,
+      "utility_weight": 0.25
+    }
+  },
+  "baseline": {
+    "name": "baseline",
+    "ili": 0.9085818502485169,
+    "utility_loss": 0.0,
+    "objective": 0.6814363876863877
+  },
+  "candidates": {
+    "metadata_generalization": {
+      "name": "metadata_generalization",
+      "ili": 0.6863596280262948,
+      "utility_loss": 0.25,
+      "objective": 0.5772697210197211
+    },
+    "temporal_rounding": {
+      "name": "temporal_rounding",
+      "ili": 0.9085818502485169,
+      "utility_loss": 0.001002136507644913,
+      "objective": 0.6816869218132989
+    },
+    "behavior_coarsening": {
+      "name": "behavior_coarsening",
+      "ili": 0.7337972983806318,
+      "utility_loss": 0.5122770789245926,
+      "objective": 0.678417243516622
+    }
+  },
+  "utility": {
+    "metadata_generalization": {
+      "utility": 0.75,
+      "utility_loss": 0.25
+    },
+    "temporal_rounding": {
+      "utility": 0.9989978634923551,
+      "utility_loss": 0.001002136507644913
+    },
+    "behavior_coarsening": {
+      "utility": 0.4877229210754074,
+      "utility_loss": 0.5122770789245926
+    }
+  },
+  "selection": {
+    "selected_candidate": "metadata_generalization",
+    "selected_objective": 0.5772697210197211
+  },
+  "status": "measured"
+}
