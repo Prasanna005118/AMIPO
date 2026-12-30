@@ -15,7 +15,7 @@
       "script_exists": true,
       "seeds": 5,
       "identity_disjointness": "verified",
-      "utility_status": "not_evaluated",
+      "utility_status": "evaluated",
       "protocols": [
         "original_baseline",
         "adaptive"
@@ -28,7 +28,7 @@
       "script_exists": true,
       "seeds": 5,
       "identity_disjointness": "verified",
-      "utility_status": "not_evaluated",
+      "utility_status": "diagnostics_evaluated",
       "protocols": [
         "original_baseline",
         "protected_adaptive"
@@ -40,8 +40,8 @@
       "script": "scripts/run_phase8_attackers.py",
       "script_exists": true,
       "seeds": 1,
-      "identity_disjointness": "unverified",
-      "utility_status": "not_evaluated",
+      "identity_disjointness": "verified",
+      "utility_status": "diagnostics_evaluated",
       "protocols": [
         "original_baseline",
         "protected_adaptive"
@@ -53,8 +53,8 @@
       "script": "scripts/run_phase8_attackers.py",
       "script_exists": true,
       "seeds": 1,
-      "identity_disjointness": "unverified",
-      "utility_status": "not_evaluated",
+      "identity_disjointness": "verified",
+      "utility_status": "diagnostics_evaluated",
       "protocols": [
         "original_baseline",
         "protected_adaptive"
@@ -66,8 +66,8 @@
       "script": "scripts/run_phase8_attackers.py",
       "script_exists": true,
       "seeds": 1,
-      "identity_disjointness": "unverified",
-      "utility_status": "not_evaluated",
+      "identity_disjointness": "verified",
+      "utility_status": "evaluated",
       "protocols": [
         "original_baseline",
         "protected_adaptive"
@@ -79,8 +79,8 @@
       "script": "scripts/evaluate_stylometric_linkability_v2.py",
       "script_exists": true,
       "seeds": 1,
-      "identity_disjointness": "unverified",
-      "utility_status": "not_evaluated",
+      "identity_disjointness": "verified",
+      "utility_status": "diagnostics_evaluated",
       "protocols": [
         "original_baseline",
         "frozen",
@@ -92,17 +92,7 @@
     {
       "experiment": "behavioural_phase8",
       "severity": "warning",
-      "issue": "Identity-disjointness is not verified."
-    },
-    {
-      "experiment": "behavioural_phase8",
-      "severity": "warning",
       "issue": "Single-seed evidence; treat as exploratory."
-    },
-    {
-      "experiment": "multimodal_phase8",
-      "severity": "warning",
-      "issue": "Identity-disjointness is not verified."
     },
     {
       "experiment": "multimodal_phase8",
@@ -112,17 +102,7 @@
     {
       "experiment": "linksocial_ic",
       "severity": "warning",
-      "issue": "Identity-disjointness is not verified."
-    },
-    {
-      "experiment": "linksocial_ic",
-      "severity": "warning",
       "issue": "Single-seed evidence; treat as exploratory."
-    },
-    {
-      "experiment": "stylometric_linksocial_bio_v2",
-      "severity": "warning",
-      "issue": "Identity-disjointness is not verified."
     },
     {
       "experiment": "stylometric_linksocial_bio_v2",

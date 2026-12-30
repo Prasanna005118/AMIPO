@@ -1,0 +1,112 @@
+{
+  "experiment": "AMIPO temporal MATP-v3 next-location utility",
+  "status": "evaluated",
+  "evaluation_unit": "next_event_location_prediction_window",
+  "split_policy": "existing identity-disjoint train/validation/test split",
+  "attacker_or_protector_rerun": false,
+  "task": "predict next event latitude/longitude from the previous five events",
+  "target": "next event latitude/longitude",
+  "features": "flattened eight-dimensional vectors for preceding events",
+  "model_policy": "independently fitted StandardScaler + Ridge per arm; fixed alpha; no test tuning",
+  "distance_metric": "Haversine distance in kilometres",
+  "limitations": [
+    "Newly defined utility task, not a pre-existing benchmark.",
+    "Measures next-location prediction, not all possible trajectory utility.",
+    "Results are conditional on this dataset and its existing split.",
+    "Persistence baseline included as a simple reference."
+  ],
+  "results": [
+    {
+      "arm": "baseline",
+      "history_events": 5,
+      "model": "StandardScaler + Ridge(alpha=10.0)",
+      "train_windows": 1325500,
+      "validation_windows": 276966,
+      "test_windows": 275525,
+      "test_identities": 2905,
+      "test_platforms": [
+        "facebook",
+        "foursquare",
+        "twitter"
+      ],
+      "test_target_events": 275525,
+      "next_location_mae_km": 1102.4996596934732,
+      "next_location_median_km": 398.31014905440304,
+      "next_location_p90_km": 2832.420471398266,
+      "persistence_mae_km": 796.259966493613,
+      "persistence_median_km": 1.6325799864034003,
+      "persistence_p90_km": 2533.916842088299,
+      "mae_delta_vs_baseline_km": 0.0,
+      "mae_ratio_vs_baseline": 1.0
+    },
+    {
+      "arm": "matp_v3_mild",
+      "history_events": 5,
+      "model": "StandardScaler + Ridge(alpha=10.0)",
+      "train_windows": 1325500,
+      "validation_windows": 276966,
+      "test_windows": 275525,
+      "test_identities": 2905,
+      "test_platforms": [
+        "facebook",
+        "foursquare",
+        "twitter"
+      ],
+      "test_target_events": 275525,
+      "next_location_mae_km": 1102.5716976454607,
+      "next_location_median_km": 402.79442358938786,
+      "next_location_p90_km": 2829.8904391165747,
+      "persistence_mae_km": 796.259966493613,
+      "persistence_median_km": 1.6325799864034003,
+      "persistence_p90_km": 2533.916842088299,
+      "mae_delta_vs_baseline_km": 0.0720379519875678,
+      "mae_ratio_vs_baseline": 1.000065340566189
+    },
+    {
+      "arm": "matp_v3_moderate",
+      "history_events": 5,
+      "model": "StandardScaler + Ridge(alpha=10.0)",
+      "train_windows": 1325500,
+      "validation_windows": 276966,
+      "test_windows": 275525,
+      "test_identities": 2905,
+      "test_platforms": [
+        "facebook",
+        "foursquare",
+        "twitter"
+      ],
+      "test_target_events": 275525,
+      "next_location_mae_km": 1102.5233022101093,
+      "next_location_median_km": 402.78802197619314,
+      "next_location_p90_km": 2830.3243961615713,
+      "persistence_mae_km": 796.259966493613,
+      "persistence_median_km": 1.6325799864034003,
+      "persistence_p90_km": 2533.916842088299,
+      "mae_delta_vs_baseline_km": 0.023642516636073196,
+      "mae_ratio_vs_baseline": 1.000021444466153
+    },
+    {
+      "arm": "matp_v3_strong",
+      "history_events": 5,
+      "model": "StandardScaler + Ridge(alpha=10.0)",
+      "train_windows": 1325500,
+      "validation_windows": 276966,
+      "test_windows": 275525,
+      "test_identities": 2905,
+      "test_platforms": [
+        "facebook",
+        "foursquare",
+        "twitter"
+      ],
+      "test_target_events": 275525,
+      "next_location_mae_km": 1102.5449513543388,
+      "next_location_median_km": 403.0125406476254,
+      "next_location_p90_km": 2828.5539970536106,
+      "persistence_mae_km": 796.259966493613,
+      "persistence_median_km": 1.6325799864034003,
+      "persistence_p90_km": 2533.916842088299,
+      "mae_delta_vs_baseline_km": 0.04529166086558689,
+      "mae_ratio_vs_baseline": 1.0000410808842137
+    }
+  ]
+}
