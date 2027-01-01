@@ -1,0 +1,231 @@
+{
+  "status": "success",
+  "experiment": "LINKSOCIAL bio-only pairwise text attacker v2",
+  "model": "CatBoost on character TF-IDF cosine, word TF-IDF cosine, and pairwise stylometric features",
+  "vectorizers": {
+    "character": "char n-grams 2-5, max_features=180000",
+    "word": "word n-grams 1-2, max_features=100000",
+    "fit_scope": "training-split bios only"
+  },
+  "profile_count": 23187,
+  "pair_count": 69561,
+  "split_pair_counts": {
+    "train": 48690,
+    "test": 10440,
+    "validation": 10431
+  },
+  "changed_bios": 170,
+  "original_baseline": {
+    "validation": {
+      "threshold": 0.4828231855012608,
+      "accuracy": 0.7434570031636468,
+      "balanced_accuracy": 0.7100230083405235,
+      "precision": 0.6164582727537075,
+      "recall": 0.6097210238711533,
+      "f1": 0.6130711393869288,
+      "roc_auc": 0.7936571391656367,
+      "pr_auc_average_precision": 0.7371936258721513,
+      "positive_prediction_rate": 0.3296903460837887,
+      "positive_label_rate": 0.3333333333333333
+    },
+    "test": {
+      "threshold": 0.4828231855012608,
+      "accuracy": 0.7519157088122606,
+      "balanced_accuracy": 0.7219109195402299,
+      "precision": 0.6268529076396807,
+      "recall": 0.631896551724138,
+      "f1": 0.6293646250715512,
+      "roc_auc": 0.8074618303276523,
+      "pr_auc_average_precision": 0.7523229025178466,
+      "positive_prediction_rate": 0.3360153256704981,
+      "positive_label_rate": 0.3333333333333333
+    },
+    "per_platform_pair": {
+      "googleplus__instagram": {
+        "threshold": 0.4828231855012608,
+        "accuracy": 0.7048850574712644,
+        "balanced_accuracy": 0.6696120689655172,
+        "precision": 0.556595744680851,
+        "recall": 0.5637931034482758,
+        "f1": 0.5601713062098501,
+        "roc_auc": 0.7457084200356718,
+        "pr_auc_average_precision": 0.6729430625421153,
+        "positive_prediction_rate": 0.33764367816091956,
+        "positive_label_rate": 0.3333333333333333
+      },
+      "googleplus__twitter": {
+        "threshold": 0.4828231855012608,
+        "accuracy": 0.753735632183908,
+        "balanced_accuracy": 0.7200431034482758,
+        "precision": 0.6337157987643425,
+        "recall": 0.6189655172413793,
+        "f1": 0.6262538159616223,
+        "roc_auc": 0.8024557818073721,
+        "pr_auc_average_precision": 0.7441659352219145,
+        "positive_prediction_rate": 0.32557471264367815,
+        "positive_label_rate": 0.3333333333333333
+      },
+      "instagram__twitter": {
+        "threshold": 0.4828231855012608,
+        "accuracy": 0.7971264367816092,
+        "balanced_accuracy": 0.7760775862068965,
+        "precision": 0.6891666666666667,
+        "recall": 0.7129310344827586,
+        "f1": 0.7008474576271186,
+        "roc_auc": 0.8658750743162902,
+        "pr_auc_average_precision": 0.827055184785004,
+        "positive_prediction_rate": 0.3448275862068966,
+        "positive_label_rate": 0.3333333333333333
+      }
+    }
+  },
+  "frozen_attacker_on_protected": {
+    "threshold_source": "original validation",
+    "test": {
+      "threshold": 0.4828231855012608,
+      "accuracy": 0.7517241379310344,
+      "balanced_accuracy": 0.7214080459770115,
+      "precision": 0.6268571428571429,
+      "recall": 0.6304597701149425,
+      "f1": 0.6286532951289399,
+      "roc_auc": 0.8065618600541683,
+      "pr_auc_average_precision": 0.7512304685051822,
+      "positive_prediction_rate": 0.33524904214559387,
+      "positive_label_rate": 0.3333333333333333
+    },
+    "per_platform_pair": {
+      "googleplus__instagram": {
+        "threshold": 0.4828231855012608,
+        "accuracy": 0.7051724137931035,
+        "balanced_accuracy": 0.6696120689655172,
+        "precision": 0.5571672354948806,
+        "recall": 0.5629310344827586,
+        "f1": 0.5600343053173242,
+        "roc_auc": 0.7454850995838287,
+        "pr_auc_average_precision": 0.6725093099726821,
+        "positive_prediction_rate": 0.3367816091954023,
+        "positive_label_rate": 0.3333333333333333
+      },
+      "googleplus__twitter": {
+        "threshold": 0.4828231855012608,
+        "accuracy": 0.7531609195402299,
+        "balanced_accuracy": 0.7191810344827586,
+        "precision": 0.6330680813439434,
+        "recall": 0.6172413793103448,
+        "f1": 0.6250545613269315,
+        "roc_auc": 0.8011322086801427,
+        "pr_auc_average_precision": 0.7426141724352925,
+        "positive_prediction_rate": 0.325,
+        "positive_label_rate": 0.3333333333333333
+      },
+      "instagram__twitter": {
+        "threshold": 0.4828231855012608,
+        "accuracy": 0.7968390804597701,
+        "balanced_accuracy": 0.7754310344827586,
+        "precision": 0.6892230576441103,
+        "recall": 0.7112068965517241,
+        "f1": 0.7000424268137463,
+        "roc_auc": 0.8648736623067776,
+        "pr_auc_average_precision": 0.8258994459128899,
+        "positive_prediction_rate": 0.3439655172413793,
+        "positive_label_rate": 0.3333333333333333
+      }
+    }
+  },
+  "adaptive_attacker_on_protected": {
+    "validation": {
+      "threshold": 0.474418884063247,
+      "accuracy": 0.7365545010066149,
+      "balanced_accuracy": 0.709303997699166,
+      "precision": 0.6002751031636864,
+      "recall": 0.627552487776819,
+      "f1": 0.6136107986501688,
+      "roc_auc": 0.7932074938568741,
+      "pr_auc_average_precision": 0.736518520977578,
+      "positive_prediction_rate": 0.3484804908445978,
+      "positive_label_rate": 0.3333333333333333
+    },
+    "test": {
+      "threshold": 0.474418884063247,
+      "accuracy": 0.7454980842911877,
+      "balanced_accuracy": 0.7188936781609195,
+      "precision": 0.6135172413793103,
+      "recall": 0.639080459770115,
+      "f1": 0.6260380014074596,
+      "roc_auc": 0.807181988208482,
+      "pr_auc_average_precision": 0.7518003662177501,
+      "positive_prediction_rate": 0.3472222222222222,
+      "positive_label_rate": 0.3333333333333333
+    },
+    "per_platform_pair": {
+      "googleplus__instagram": {
+        "threshold": 0.474418884063247,
+        "accuracy": 0.700287356321839,
+        "balanced_accuracy": 0.6704741379310345,
+        "precision": 0.5475223395613322,
+        "recall": 0.5810344827586207,
+        "f1": 0.5637808448347972,
+        "roc_auc": 0.7455753938763376,
+        "pr_auc_average_precision": 0.6732409174447008,
+        "positive_prediction_rate": 0.353735632183908,
+        "positive_label_rate": 0.3333333333333333
+      },
+      "googleplus__twitter": {
+        "threshold": 0.474418884063247,
+        "accuracy": 0.7425287356321839,
+        "balanced_accuracy": 0.711853448275862,
+        "precision": 0.6124361158432708,
+        "recall": 0.6198275862068966,
+        "f1": 0.6161096829477292,
+        "roc_auc": 0.80115338882283,
+        "pr_auc_average_precision": 0.7428901738420332,
+        "positive_prediction_rate": 0.3373563218390805,
+        "positive_label_rate": 0.3333333333333333
+      },
+      "instagram__twitter": {
+        "threshold": 0.474418884063247,
+        "accuracy": 0.7936781609195402,
+        "balanced_accuracy": 0.774353448275862,
+        "precision": 0.6811475409836065,
+        "recall": 0.7163793103448276,
+        "f1": 0.6983193277310924,
+        "roc_auc": 0.8665491230677765,
+        "pr_auc_average_precision": 0.8268970005205681,
+        "positive_prediction_rate": 0.3505747126436782,
+        "positive_label_rate": 0.3333333333333333
+      }
+    }
+  },
+  "text_similarity_diagnostics": {
+    "character_cosine_test": {
+      "threshold": 0.06488938629627228,
+      "accuracy": 0.7841954022988505,
+      "balanced_accuracy": 0.7011494252873562,
+      "precision": 0.8196977592496092,
+      "recall": 0.45201149425287357,
+      "f1": 0.5827005000926098,
+      "roc_auc": 0.6540960455476285,
+      "pr_auc_average_precision": 0.6643941870055947,
+      "positive_prediction_rate": 0.18381226053639846,
+      "positive_label_rate": 0.3333333333333333
+    },
+    "word_cosine_test": {
+      "threshold": 0.025745242834091187,
+      "accuracy": 0.7655172413793103,
+      "balanced_accuracy": 0.6815373563218391,
+      "precision": 0.7635342185903984,
+      "recall": 0.4295977011494253,
+      "f1": 0.5498344979771975,
+      "roc_auc": 0.6856005581979125,
+      "pr_auc_average_precision": 0.6215353654894724,
+      "positive_prediction_rate": 0.1875478927203065,
+      "positive_label_rate": 0.3333333333333333
+    }
+  },
+  "limitations": [
+    "LINKSOCIAL contains short profile bios; this is not long-document authorship attribution.",
+    "Character n-grams capture lexical overlap as well as writing style.",
+    "No usernames, names, URLs, location, pictures, or non-bio metadata enter the attacker.",
+    "The test split is used only for final reporting, not model or threshold selection."
+  ]
+}

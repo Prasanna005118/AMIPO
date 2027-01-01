@@ -1,0 +1,765 @@
+{
+  "experiment": "balanced_identity_compartmentalization",
+  "engine_path": "/home/primary-user/Desktop/AMIPO/Version-2a/protectors/research/identity_compartmentalization/run_experiments.py",
+  "candidate_source": "existing ic_validation_search.csv (349 candidates)",
+  "constraints": {
+    "minimum_disclosed_attributes_per_platform": 3,
+    "maximum_difference_in_disclosed_attribute_counts": 1,
+    "platform_policies_must_not_all_be_identical": true
+  },
+  "candidate_count_after_constraints": 36,
+  "pareto_count_utility_vs_compartmentalization_heuristic": 9,
+  "selected_balanced_finalists": 6,
+  "control_selection": "one saved SAD, unrestricted IC, and Combined finalist each selected by nearest utility to median balanced-finalist utility; selection did not use test metrics",
+  "target_utility_for_controls": 0.5707436638346199,
+  "test_query_groups": 3480,
+  "selection_note": "Balanced IC selection uses utility and the pre-existing disclosure-overlap heuristic only. LR validation metrics are descriptive and are not used to select policies. CatBoost test metrics are reported only after policy selection.",
+  "caveats": [
+    "This follow-up screens the existing 349-policy candidate pool; it is not exhaustive over all 64^3 platform-policy combinations.",
+    "Utility is the existing equal-weight attribute-availability proxy, not a measure of complete profile functionality.",
+    "Retrieval evaluation uses the dataset's three-candidate query groups.",
+    "Results use the existing fixed split and seed; multi-seed replication and user-level confidence intervals remain future robustness checks."
+  ],
+  "results": [
+    {
+      "label": "Original_baseline",
+      "policy": {
+        "googleplus": {
+          "username": true,
+          "full_name": true,
+          "bio": true,
+          "location": true,
+          "external_url": true,
+          "picture_url": true
+        },
+        "instagram": {
+          "username": true,
+          "full_name": true,
+          "bio": true,
+          "location": true,
+          "external_url": true,
+          "picture_url": true
+        },
+        "twitter": {
+          "username": true,
+          "full_name": true,
+          "bio": true,
+          "location": true,
+          "external_url": true,
+          "picture_url": true
+        }
+      },
+      "policy_key": "111111111111111111",
+      "utility_retention": 0.7723868259513232,
+      "disclosure_overlap": 1.0,
+      "frozen_attacker": {
+        "ranking": {
+          "query_groups": 3480,
+          "mrr": 0.9797892720306512,
+          "map": 0.9797892720306512,
+          "top1": 0.9635057471264368,
+          "mean_true_rank": 1.0482758620689656
+        },
+        "binary": {
+          "accuracy_at_0_5": 0.9546934865900383,
+          "balanced_accuracy_at_0_5": 0.9420977011494254,
+          "precision_at_0_5": 0.9574079707940372,
+          "recall_at_0_5": 0.9043103448275862,
+          "f1_at_0_5": 0.9301019654204227,
+          "roc_auc": 0.9779391886312591,
+          "pr_auc_average_precision": 0.9732751767908185
+        }
+      },
+      "adaptive_attacker": {
+        "ranking": {
+          "query_groups": 3480,
+          "mrr": 0.9797892720306512,
+          "map": 0.9797892720306512,
+          "top1": 0.9635057471264368,
+          "mean_true_rank": 1.0482758620689656
+        },
+        "binary": {
+          "accuracy_at_0_5": 0.9546934865900383,
+          "balanced_accuracy_at_0_5": 0.9420977011494254,
+          "precision_at_0_5": 0.9574079707940372,
+          "recall_at_0_5": 0.9043103448275862,
+          "f1_at_0_5": 0.9301019654204227,
+          "roc_auc": 0.9779391886312591,
+          "pr_auc_average_precision": 0.9732751767908185
+        },
+        "best_iteration": 1050
+      },
+      "pair_utility_retention": {
+        "googleplus__instagram": 0.6775024798378402,
+        "googleplus__twitter": 0.777698710484323,
+        "instagram__twitter": 0.8619592875318065
+      }
+    },
+    {
+      "label": "Balanced_IC_1",
+      "policy": {
+        "googleplus": {
+          "username": true,
+          "full_name": true,
+          "bio": true,
+          "location": true,
+          "external_url": true,
+          "picture_url": false
+        },
+        "instagram": {
+          "username": true,
+          "full_name": true,
+          "bio": true,
+          "location": true,
+          "external_url": true,
+          "picture_url": true
+        },
+        "twitter": {
+          "username": true,
+          "full_name": true,
+          "bio": true,
+          "location": true,
+          "external_url": true,
+          "picture_url": true
+        }
+      },
+      "policy_key": "111110111111111111",
+      "utility_retention": 0.7723868259513232,
+      "disclosure_overlap": 0.888888888888889,
+      "frozen_attacker": {
+        "ranking": {
+          "query_groups": 3480,
+          "mrr": 0.9797892720306512,
+          "map": 0.9797892720306512,
+          "top1": 0.9635057471264368,
+          "mean_true_rank": 1.0482758620689656
+        },
+        "binary": {
+          "accuracy_at_0_5": 0.9546934865900383,
+          "balanced_accuracy_at_0_5": 0.9420977011494254,
+          "precision_at_0_5": 0.9574079707940372,
+          "recall_at_0_5": 0.9043103448275862,
+          "f1_at_0_5": 0.9301019654204227,
+          "roc_auc": 0.9779391886312591,
+          "pr_auc_average_precision": 0.9732751767908185
+        }
+      },
+      "adaptive_attacker": {
+        "ranking": {
+          "query_groups": 3480,
+          "mrr": 0.9782088122605365,
+          "map": 0.9782088122605365,
+          "top1": 0.9603448275862069,
+          "mean_true_rank": 1.0514367816091954
+        },
+        "binary": {
+          "accuracy_at_0_5": 0.953639846743295,
+          "balanced_accuracy_at_0_5": 0.9410919540229885,
+          "precision_at_0_5": 0.9550425273390036,
+          "recall_at_0_5": 0.903448275862069,
+          "f1_at_0_5": 0.928529238038984,
+          "roc_auc": 0.9779817553507729,
+          "pr_auc_average_precision": 0.9733210079960442
+        },
+        "best_iteration": 997
+      },
+      "pair_utility_retention": {
+        "googleplus__instagram": 0.6775024798378402,
+        "googleplus__twitter": 0.777698710484323,
+        "instagram__twitter": 0.8619592875318065
+      }
+    },
+    {
+      "label": "Balanced_IC_2",
+      "policy": {
+        "googleplus": {
+          "username": true,
+          "full_name": true,
+          "bio": true,
+          "location": true,
+          "external_url": true,
+          "picture_url": true
+        },
+        "instagram": {
+          "username": true,
+          "full_name": true,
+          "bio": true,
+          "location": false,
+          "external_url": true,
+          "picture_url": true
+        },
+        "twitter": {
+          "username": true,
+          "full_name": true,
+          "bio": true,
+          "location": true,
+          "external_url": true,
+          "picture_url": true
+        }
+      },
+      "policy_key": "111111111011111111",
+      "utility_retention": 0.7723868259513232,
+      "disclosure_overlap": 0.888888888888889,
+      "frozen_attacker": {
+        "ranking": {
+          "query_groups": 3480,
+          "mrr": 0.9797892720306512,
+          "map": 0.9797892720306512,
+          "top1": 0.9635057471264368,
+          "mean_true_rank": 1.0482758620689656
+        },
+        "binary": {
+          "accuracy_at_0_5": 0.9546934865900383,
+          "balanced_accuracy_at_0_5": 0.9420977011494254,
+          "precision_at_0_5": 0.9574079707940372,
+          "recall_at_0_5": 0.9043103448275862,
+          "f1_at_0_5": 0.9301019654204227,
+          "roc_auc": 0.9779391886312591,
+          "pr_auc_average_precision": 0.9732751767908185
+        }
+      },
+      "adaptive_attacker": {
+        "ranking": {
+          "query_groups": 3480,
+          "mrr": 0.9782088122605365,
+          "map": 0.9782088122605365,
+          "top1": 0.9603448275862069,
+          "mean_true_rank": 1.0514367816091954
+        },
+        "binary": {
+          "accuracy_at_0_5": 0.953639846743295,
+          "balanced_accuracy_at_0_5": 0.9410919540229885,
+          "precision_at_0_5": 0.9550425273390036,
+          "recall_at_0_5": 0.903448275862069,
+          "f1_at_0_5": 0.928529238038984,
+          "roc_auc": 0.9779817553507729,
+          "pr_auc_average_precision": 0.9733210079960442
+        },
+        "best_iteration": 997
+      },
+      "pair_utility_retention": {
+        "googleplus__instagram": 0.6775024798378402,
+        "googleplus__twitter": 0.777698710484323,
+        "instagram__twitter": 0.8619592875318065
+      }
+    },
+    {
+      "label": "Balanced_IC_3",
+      "policy": {
+        "googleplus": {
+          "username": true,
+          "full_name": true,
+          "bio": true,
+          "location": false,
+          "external_url": false,
+          "picture_url": true
+        },
+        "instagram": {
+          "username": true,
+          "full_name": true,
+          "bio": true,
+          "location": true,
+          "external_url": false,
+          "picture_url": true
+        },
+        "twitter": {
+          "username": false,
+          "full_name": true,
+          "bio": true,
+          "location": true,
+          "external_url": false,
+          "picture_url": true
+        }
+      },
+      "policy_key": "111001111101011101",
+      "utility_retention": 0.5751714322680813,
+      "disclosure_overlap": 0.7333333333333334,
+      "frozen_attacker": {
+        "ranking": {
+          "query_groups": 3480,
+          "mrr": 0.9536398467432949,
+          "map": 0.9536398467432949,
+          "top1": 0.9160919540229885,
+          "mean_true_rank": 1.110344827586207
+        },
+        "binary": {
+          "accuracy_at_0_5": 0.8551724137931035,
+          "balanced_accuracy_at_0_5": 0.862212643678161,
+          "precision_at_0_5": 0.7354066985645933,
+          "recall_at_0_5": 0.8833333333333333,
+          "f1_at_0_5": 0.8026109660574412,
+          "roc_auc": 0.9394882291253799,
+          "pr_auc_average_precision": 0.9243134397058769
+        }
+      },
+      "adaptive_attacker": {
+        "ranking": {
+          "query_groups": 3480,
+          "mrr": 0.9634099616858238,
+          "map": 0.9634099616858238,
+          "top1": 0.9341954022988506,
+          "mean_true_rank": 1.0879310344827586
+        },
+        "binary": {
+          "accuracy_at_0_5": 0.9297892720306513,
+          "balanced_accuracy_at_0_5": 0.9112787356321839,
+          "precision_at_0_5": 0.9280149579308196,
+          "recall_at_0_5": 0.8557471264367816,
+          "f1_at_0_5": 0.8904171027059351,
+          "roc_auc": 0.9595277406196326,
+          "pr_auc_average_precision": 0.9520506394751331
+        },
+        "best_iteration": 1173
+      },
+      "pair_utility_retention": {
+        "googleplus__instagram": 0.5398283520938457,
+        "googleplus__twitter": 0.5485077845344374,
+        "instagram__twitter": 0.6371781601759606
+      }
+    },
+    {
+      "label": "Balanced_IC_4",
+      "policy": {
+        "googleplus": {
+          "username": true,
+          "full_name": true,
+          "bio": false,
+          "location": false,
+          "external_url": true,
+          "picture_url": false
+        },
+        "instagram": {
+          "username": true,
+          "full_name": true,
+          "bio": true,
+          "location": false,
+          "external_url": true,
+          "picture_url": false
+        },
+        "twitter": {
+          "username": false,
+          "full_name": true,
+          "bio": true,
+          "location": true,
+          "external_url": true,
+          "picture_url": false
+        }
+      },
+      "policy_key": "110010111010011110",
+      "utility_retention": 0.5663158954011587,
+      "disclosure_overlap": 0.5833333333333334,
+      "frozen_attacker": {
+        "ranking": {
+          "query_groups": 3480,
+          "mrr": 0.944875478927203,
+          "map": 0.944875478927203,
+          "top1": 0.9014367816091954,
+          "mean_true_rank": 1.1336206896551724
+        },
+        "binary": {
+          "accuracy_at_0_5": 0.8381226053639846,
+          "balanced_accuracy_at_0_5": 0.8500718390804598,
+          "precision_at_0_5": 0.7045246800731262,
+          "recall_at_0_5": 0.8859195402298851,
+          "f1_at_0_5": 0.784877800407332,
+          "roc_auc": 0.9376017101004096,
+          "pr_auc_average_precision": 0.9244938772393883
+        }
+      },
+      "adaptive_attacker": {
+        "ranking": {
+          "query_groups": 3480,
+          "mrr": 0.9625478927203065,
+          "map": 0.9625478927203065,
+          "top1": 0.9321839080459771,
+          "mean_true_rank": 1.089080459770115
+        },
+        "binary": {
+          "accuracy_at_0_5": 0.9256704980842911,
+          "balanced_accuracy_at_0_5": 0.9080459770114943,
+          "precision_at_0_5": 0.916256157635468,
+          "recall_at_0_5": 0.8551724137931035,
+          "f1_at_0_5": 0.8846611177170036,
+          "roc_auc": 0.9606814803804994,
+          "pr_auc_average_precision": 0.9519373043412139
+        },
+        "best_iteration": 1153
+      },
+      "pair_utility_retention": {
+        "googleplus__instagram": 0.5340169060249278,
+        "googleplus__twitter": 0.5519256479924094,
+        "instagram__twitter": 0.6130051321861387
+      }
+    },
+    {
+      "label": "Balanced_IC_5",
+      "policy": {
+        "googleplus": {
+          "username": false,
+          "full_name": true,
+          "bio": true,
+          "location": false,
+          "external_url": true,
+          "picture_url": true
+        },
+        "instagram": {
+          "username": false,
+          "full_name": true,
+          "bio": true,
+          "location": true,
+          "external_url": true,
+          "picture_url": false
+        },
+        "twitter": {
+          "username": true,
+          "full_name": false,
+          "bio": true,
+          "location": true,
+          "external_url": true,
+          "picture_url": false
+        }
+      },
+      "policy_key": "011011011110101110",
+      "utility_retention": 0.4957159902819108,
+      "disclosure_overlap": 0.5111111111111111,
+      "frozen_attacker": {
+        "ranking": {
+          "query_groups": 3480,
+          "mrr": 0.9020593869731801,
+          "map": 0.9020593869731801,
+          "top1": 0.8227011494252874,
+          "mean_true_rank": 1.2330459770114943
+        },
+        "binary": {
+          "accuracy_at_0_5": 0.7973180076628352,
+          "balanced_accuracy_at_0_5": 0.7748563218390805,
+          "precision_at_0_5": 0.6915730337078652,
+          "recall_at_0_5": 0.707471264367816,
+          "f1_at_0_5": 0.6994318181818182,
+          "roc_auc": 0.8580695105033691,
+          "pr_auc_average_precision": 0.8173804141578505
+        }
+      },
+      "adaptive_attacker": {
+        "ranking": {
+          "query_groups": 3480,
+          "mrr": 0.9210727969348658,
+          "map": 0.9210727969348658,
+          "top1": 0.857183908045977,
+          "mean_true_rank": 1.1879310344827587
+        },
+        "binary": {
+          "accuracy_at_0_5": 0.8458812260536398,
+          "balanced_accuracy_at_0_5": 0.8151580459770116,
+          "precision_at_0_5": 0.7959506485289465,
+          "recall_at_0_5": 0.7229885057471265,
+          "f1_at_0_5": 0.757717211263364,
+          "roc_auc": 0.9005001692759941,
+          "pr_auc_average_precision": 0.8675872359319949
+        },
+        "best_iteration": 966
+      },
+      "pair_utility_retention": {
+        "googleplus__instagram": 0.42811704834605596,
+        "googleplus__twitter": 0.529359123646871,
+        "instagram__twitter": 0.5296717988528054
+      }
+    },
+    {
+      "label": "Balanced_IC_6",
+      "policy": {
+        "googleplus": {
+          "username": true,
+          "full_name": false,
+          "bio": true,
+          "location": false,
+          "external_url": true,
+          "picture_url": true
+        },
+        "instagram": {
+          "username": true,
+          "full_name": true,
+          "bio": false,
+          "location": true,
+          "external_url": false,
+          "picture_url": true
+        },
+        "twitter": {
+          "username": false,
+          "full_name": true,
+          "bio": false,
+          "location": true,
+          "external_url": true,
+          "picture_url": false
+        }
+      },
+      "policy_key": "101011110101010110",
+      "utility_retention": 0.46482224234844244,
+      "disclosure_overlap": 0.3,
+      "frozen_attacker": {
+        "ranking": {
+          "query_groups": 3480,
+          "mrr": 0.8835249042145594,
+          "map": 0.8835249042145594,
+          "top1": 0.7899425287356322,
+          "mean_true_rank": 1.278735632183908
+        },
+        "binary": {
+          "accuracy_at_0_5": 0.5013409961685824,
+          "balanced_accuracy_at_0_5": 0.5844827586206897,
+          "precision_at_0_5": 0.38539176626826027,
+          "recall_at_0_5": 0.8339080459770115,
+          "f1_at_0_5": 0.5271571298819255,
+          "roc_auc": 0.7291804977539966,
+          "pr_auc_average_precision": 0.6962573173480422
+        }
+      },
+      "adaptive_attacker": {
+        "ranking": {
+          "query_groups": 3480,
+          "mrr": 0.8993295019157089,
+          "map": 0.8993295019157089,
+          "top1": 0.8204022988505747,
+          "mean_true_rank": 1.2448275862068965
+        },
+        "binary": {
+          "accuracy_at_0_5": 0.8181034482758621,
+          "balanced_accuracy_at_0_5": 0.7657327586206897,
+          "precision_at_0_5": 0.7977401129943503,
+          "recall_at_0_5": 0.6086206896551725,
+          "f1_at_0_5": 0.6904645476772616,
+          "roc_auc": 0.8357970834984806,
+          "pr_auc_average_precision": 0.7974352553464255
+        },
+        "best_iteration": 1185
+      },
+      "pair_utility_retention": {
+        "googleplus__instagram": 0.4610126363910812,
+        "googleplus__twitter": 0.4501336956052961,
+        "instagram__twitter": 0.4833203950489498
+      }
+    },
+    {
+      "label": "SAD_control",
+      "policy": {
+        "googleplus": {
+          "username": true,
+          "full_name": false,
+          "bio": true,
+          "location": true,
+          "external_url": true,
+          "picture_url": true
+        },
+        "instagram": {
+          "username": true,
+          "full_name": false,
+          "bio": true,
+          "location": true,
+          "external_url": true,
+          "picture_url": true
+        },
+        "twitter": {
+          "username": true,
+          "full_name": false,
+          "bio": true,
+          "location": true,
+          "external_url": true,
+          "picture_url": true
+        }
+      },
+      "policy_key": "101111101111101111",
+      "utility_retention": 0.6080706142809907,
+      "disclosure_overlap": 1.0,
+      "frozen_attacker": {
+        "ranking": {
+          "query_groups": 3480,
+          "mrr": 0.9285440613026821,
+          "map": 0.9285440613026821,
+          "top1": 0.871551724137931,
+          "mean_true_rank": 1.17183908045977
+        },
+        "binary": {
+          "accuracy_at_0_5": 0.6895593869731801,
+          "balanced_accuracy_at_0_5": 0.751580459770115,
+          "precision_at_0_5": 0.5190074757435978,
+          "recall_at_0_5": 0.9376436781609195,
+          "f1_at_0_5": 0.6681683219002764,
+          "roc_auc": 0.9227013145725989,
+          "pr_auc_average_precision": 0.9054638241425265
+        }
+      },
+      "adaptive_attacker": {
+        "ranking": {
+          "query_groups": 3480,
+          "mrr": 0.9334770114942529,
+          "map": 0.9334770114942529,
+          "top1": 0.8824712643678161,
+          "mean_true_rank": 1.1640804597701149
+        },
+        "binary": {
+          "accuracy_at_0_5": 0.8867816091954023,
+          "balanced_accuracy_at_0_5": 0.8630747126436782,
+          "precision_at_0_5": 0.8574984443061605,
+          "recall_at_0_5": 0.7919540229885057,
+          "f1_at_0_5": 0.8234239617567971,
+          "roc_auc": 0.9299998142092747,
+          "pr_auc_average_precision": 0.9141317330965717
+        },
+        "best_iteration": 1103
+      },
+      "pair_utility_retention": {
+        "googleplus__instagram": 0.5143614956656747,
+        "googleplus__twitter": 0.6116573942295253,
+        "instagram__twitter": 0.6981929529477724
+      }
+    },
+    {
+      "label": "unrestricted_IC_control",
+      "policy": {
+        "googleplus": {
+          "username": false,
+          "full_name": false,
+          "bio": false,
+          "location": false,
+          "external_url": false,
+          "picture_url": false
+        },
+        "instagram": {
+          "username": true,
+          "full_name": true,
+          "bio": true,
+          "location": true,
+          "external_url": true,
+          "picture_url": true
+        },
+        "twitter": {
+          "username": true,
+          "full_name": true,
+          "bio": true,
+          "location": true,
+          "external_url": true,
+          "picture_url": true
+        }
+      },
+      "policy_key": "000000111111111111",
+      "utility_retention": 0.5746395250212044,
+      "disclosure_overlap": 0.3333333333333333,
+      "frozen_attacker": {
+        "ranking": {
+          "query_groups": 3480,
+          "mrr": 0.8805555555555554,
+          "map": 0.8805555555555554,
+          "top1": 0.7724137931034483,
+          "mean_true_rank": 1.2614942528735633
+        },
+        "binary": {
+          "accuracy_at_0_5": 0.5457854406130268,
+          "balanced_accuracy_at_0_5": 0.6538793103448276,
+          "precision_at_0_5": 0.4218091697645601,
+          "recall_at_0_5": 0.9781609195402299,
+          "f1_at_0_5": 0.5894372294372294,
+          "roc_auc": 0.7587255375544986,
+          "pr_auc_average_precision": 0.652585712151652
+        }
+      },
+      "adaptive_attacker": {
+        "ranking": {
+          "query_groups": 3480,
+          "mrr": 0.8938697318007663,
+          "map": 0.8938697318007663,
+          "top1": 0.8123563218390805,
+          "mean_true_rank": 1.2614942528735633
+        },
+        "binary": {
+          "accuracy_at_0_5": 0.6593869731800767,
+          "balanced_accuracy_at_0_5": 0.6540948275862069,
+          "precision_at_0_5": 0.4915891987605135,
+          "recall_at_0_5": 0.6382183908045977,
+          "f1_at_0_5": 0.5553888472118029,
+          "roc_auc": 0.7583948713502444,
+          "pr_auc_average_precision": 0.6451161082610906
+        },
+        "best_iteration": 721
+      },
+      "pair_utility_retention": {
+        "googleplus__instagram": 0.3808815284426618,
+        "googleplus__twitter": 0.4810777590891448,
+        "instagram__twitter": 0.8619592875318065
+      }
+    },
+    {
+      "label": "Combined_control",
+      "policy": {
+        "googleplus": {
+          "username": true,
+          "full_name": true,
+          "bio": true,
+          "location": true,
+          "external_url": true,
+          "picture_url": true
+        },
+        "instagram": {
+          "username": false,
+          "full_name": false,
+          "bio": true,
+          "location": true,
+          "external_url": false,
+          "picture_url": true
+        },
+        "twitter": {
+          "username": true,
+          "full_name": true,
+          "bio": true,
+          "location": true,
+          "external_url": true,
+          "picture_url": true
+        }
+      },
+      "policy_key": "111111001101111111",
+      "utility_retention": 0.6187878265119823,
+      "disclosure_overlap": 0.6666666666666666,
+      "frozen_attacker": {
+        "ranking": {
+          "query_groups": 3480,
+          "mrr": 0.864176245210728,
+          "map": 0.864176245210728,
+          "top1": 0.7617816091954023,
+          "mean_true_rank": 1.3385057471264368
+        },
+        "binary": {
+          "accuracy_at_0_5": 0.7597701149425288,
+          "balanced_accuracy_at_0_5": 0.7380747126436782,
+          "precision_at_0_5": 0.630926724137931,
+          "recall_at_0_5": 0.6729885057471264,
+          "f1_at_0_5": 0.6512791991101223,
+          "roc_auc": 0.8385174106553045,
+          "pr_auc_average_precision": 0.77825262990746
+        }
+      },
+      "adaptive_attacker": {
+        "ranking": {
+          "query_groups": 3480,
+          "mrr": 0.8968390804597701,
+          "map": 0.8968390804597701,
+          "top1": 0.8158045977011494,
+          "mean_true_rank": 1.2505747126436781
+        },
+        "binary": {
+          "accuracy_at_0_5": 0.8234674329501915,
+          "balanced_accuracy_at_0_5": 0.774353448275862,
+          "precision_at_0_5": 0.8001466813348002,
+          "recall_at_0_5": 0.6270114942528736,
+          "f1_at_0_5": 0.7030771709360399,
+          "roc_auc": 0.8701766250495442,
+          "pr_auc_average_precision": 0.8251837499663217
+        },
+        "best_iteration": 787
+      },
+      "pair_utility_retention": {
+        "googleplus__instagram": 0.4471039806788286,
+        "googleplus__twitter": 0.777698710484323,
+        "instagram__twitter": 0.6315607883727951
+      }
+    }
+  ]
+}

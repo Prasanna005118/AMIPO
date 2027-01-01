@@ -1,0 +1,153 @@
+{
+  "created_utc": "2027-01-01T09:05:52.483609+00:00",
+  "seeds": [
+    101,
+    202,
+    303,
+    404,
+    505
+  ],
+  "metadata_fa_ldp": {
+    "status": "existing_five_seed_experiment_preserved",
+    "source": "results/evaluation/phase8/metadata_fa_ldp_adaptive/metadata_adaptive_per_seed.csv",
+    "seeds": [
+      11,
+      22,
+      33,
+      44,
+      55
+    ],
+    "rerun": false
+  },
+  "phase8_adaptive_attackers": [
+    {
+      "seed": 101,
+      "command": [
+        "/home/primary-user/Desktop/AMIPO/Version-2a/amipo/bin/python",
+        "scripts/run_phase8_attackers.py",
+        "--seed",
+        "101",
+        "--gru-epochs",
+        "8",
+        "--gru-batch-size",
+        "64",
+        "--catboost-iterations",
+        "500"
+      ],
+      "snapshot": "/home/primary-user/Desktop/AMIPO/Version-2a/results/statistical_validation/repeated_runs/phase8_attackers/seed_101",
+      "status": "completed",
+      "report_seed": 101
+    },
+    {
+      "seed": 202,
+      "command": [
+        "/home/primary-user/Desktop/AMIPO/Version-2a/amipo/bin/python",
+        "scripts/run_phase8_attackers.py",
+        "--seed",
+        "202",
+        "--gru-epochs",
+        "8",
+        "--gru-batch-size",
+        "64",
+        "--catboost-iterations",
+        "500"
+      ],
+      "snapshot": "/home/primary-user/Desktop/AMIPO/Version-2a/results/statistical_validation/repeated_runs/phase8_attackers/seed_202",
+      "status": "completed",
+      "report_seed": 202
+    },
+    {
+      "seed": 303,
+      "command": [
+        "/home/primary-user/Desktop/AMIPO/Version-2a/amipo/bin/python",
+        "scripts/run_phase8_attackers.py",
+        "--seed",
+        "303",
+        "--gru-epochs",
+        "8",
+        "--gru-batch-size",
+        "64",
+        "--catboost-iterations",
+        "500"
+      ],
+      "snapshot": "/home/primary-user/Desktop/AMIPO/Version-2a/results/statistical_validation/repeated_runs/phase8_attackers/seed_303",
+      "status": "completed",
+      "report_seed": 303
+    },
+    {
+      "seed": 404,
+      "command": [
+        "/home/primary-user/Desktop/AMIPO/Version-2a/amipo/bin/python",
+        "scripts/run_phase8_attackers.py",
+        "--seed",
+        "404",
+        "--gru-epochs",
+        "8",
+        "--gru-batch-size",
+        "64",
+        "--catboost-iterations",
+        "500"
+      ],
+      "snapshot": "/home/primary-user/Desktop/AMIPO/Version-2a/results/statistical_validation/repeated_runs/phase8_attackers/seed_404",
+      "status": "completed",
+      "report_seed": 404
+    },
+    {
+      "seed": 505,
+      "command": [
+        "/home/primary-user/Desktop/AMIPO/Version-2a/amipo/bin/python",
+        "scripts/run_phase8_attackers.py",
+        "--seed",
+        "505",
+        "--gru-epochs",
+        "8",
+        "--gru-batch-size",
+        "64",
+        "--catboost-iterations",
+        "500"
+      ],
+      "snapshot": "/home/primary-user/Desktop/AMIPO/Version-2a/results/statistical_validation/repeated_runs/phase8_attackers/seed_505",
+      "status": "completed",
+      "report_seed": 505
+    }
+  ],
+  "balanced_ic": [
+    {
+      "seed": 101,
+      "snapshot": "/home/primary-user/Desktop/AMIPO/Version-2a/results/statistical_validation/repeated_runs/balanced_ic/seed_101",
+      "status": "completed",
+      "random_seed_injected": true
+    },
+    {
+      "seed": 202,
+      "snapshot": "/home/primary-user/Desktop/AMIPO/Version-2a/results/statistical_validation/repeated_runs/balanced_ic/seed_202",
+      "status": "completed",
+      "random_seed_injected": true
+    },
+    {
+      "seed": 303,
+      "snapshot": "/home/primary-user/Desktop/AMIPO/Version-2a/results/statistical_validation/repeated_runs/balanced_ic/seed_303",
+      "status": "completed",
+      "random_seed_injected": true
+    },
+    {
+      "seed": 404,
+      "snapshot": "/home/primary-user/Desktop/AMIPO/Version-2a/results/statistical_validation/repeated_runs/balanced_ic/seed_404",
+      "status": "completed",
+      "random_seed_injected": true
+    },
+    {
+      "seed": 505,
+      "snapshot": "/home/primary-user/Desktop/AMIPO/Version-2a/results/statistical_validation/repeated_runs/balanced_ic/seed_505",
+      "status": "completed",
+      "random_seed_injected": true
+    }
+  ],
+  "warnings": [
+    "These are repeated attacker-training seeds on the existing fixed data splits.",
+    "Do not treat repeated seeds as independent test identities or pool predictions across seeds.",
+    "Balanced IC policy selection is based on the existing validation search; selected policies may be reselected identically per seed.",
+    "This does not create new independent dataset splits or prove generalization across datasets."
+  ],
+  "status": "completed"
+}

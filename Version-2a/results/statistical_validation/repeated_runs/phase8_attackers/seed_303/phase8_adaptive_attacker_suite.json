@@ -1,0 +1,200 @@
+{
+  "phase": 8,
+  "evaluation_type": "adaptive attacker comparisons",
+  "seed": 303,
+  "random_seeds": {
+    "python": 303,
+    "numpy": 303,
+    "torch": 303,
+    "catboost": 303
+  },
+  "gru_epochs": 8,
+  "gru_batch_size": 64,
+  "catboost_iterations": 500,
+  "warning": "These are adaptive attackers trained separately on original/protected training splits. They are not frozen-attacker evaluations.",
+  "results": {
+    "behavioural_continuous": {
+      "status": "completed",
+      "protocol": "adaptive: independently trained on original/protected train sequences; threshold selected on corresponding validation split",
+      "pair_counts": {
+        "train": 11990,
+        "validation": 2704,
+        "test": 2464
+      },
+      "original": {
+        "validation": {
+          "accuracy": 0.8409763313609467,
+          "balanced_accuracy": 0.8409763313609467,
+          "precision": 0.8098118279569892,
+          "recall": 0.8912721893491125,
+          "f1": 0.8485915492957746,
+          "threshold": 0.46890324354171753,
+          "average_precision": 0.89808013909321,
+          "roc_auc": 0.9097928556423095
+        },
+        "test": {
+          "accuracy": 0.836038961038961,
+          "balanced_accuracy": 0.836038961038961,
+          "precision": 0.7995658465991317,
+          "recall": 0.8969155844155844,
+          "f1": 0.8454475899005356,
+          "threshold": 0.46890324354171753,
+          "average_precision": 0.8861117288830394,
+          "roc_auc": 0.9061459036093775
+        },
+        "best_validation_loss": 0.380688454522643
+      },
+      "protected": {
+        "validation": {
+          "accuracy": 0.8258136094674556,
+          "balanced_accuracy": 0.8258136094674556,
+          "precision": 0.7768698931489629,
+          "recall": 0.9142011834319527,
+          "f1": 0.8399592252803262,
+          "threshold": 0.35824742913246155,
+          "average_precision": 0.8899111438211442,
+          "roc_auc": 0.902224624487938
+        },
+        "test": {
+          "accuracy": 0.8210227272727273,
+          "balanced_accuracy": 0.8210227272727273,
+          "precision": 0.7674104124408384,
+          "recall": 0.9212662337662337,
+          "f1": 0.8373293987458502,
+          "threshold": 0.35824742913246155,
+          "average_precision": 0.8811645880014918,
+          "roc_auc": 0.9008692707454882
+        },
+        "best_validation_loss": 0.3947337235129157
+      }
+    },
+    "multimodal_embeddings": {
+      "status": "completed",
+      "protocol": "adaptive CatBoost pair attacker",
+      "embedding_dimensions": 32,
+      "pair_counts": {
+        "train": 11990,
+        "validation": 2704,
+        "test": 2464
+      },
+      "original": {
+        "validation": {
+          "accuracy": 0.8365384615384616,
+          "balanced_accuracy": 0.8365384615384615,
+          "precision": 0.804144385026738,
+          "recall": 0.889792899408284,
+          "f1": 0.8448033707865169,
+          "threshold": 0.4329497391649503,
+          "average_precision": 0.9031801297403925,
+          "roc_auc": 0.9059791980322817
+        },
+        "test": {
+          "accuracy": 0.8262987012987013,
+          "balanced_accuracy": 0.8262987012987013,
+          "precision": 0.7863247863247863,
+          "recall": 0.8961038961038961,
+          "f1": 0.8376327769347496,
+          "threshold": 0.4329497391649503,
+          "average_precision": 0.8920101985106015,
+          "roc_auc": 0.9033609957412717
+        },
+        "best_iteration": 495
+      },
+      "protected": {
+        "validation": {
+          "accuracy": 0.5536242603550295,
+          "balanced_accuracy": 0.5536242603550297,
+          "precision": 0.5292692773516351,
+          "recall": 0.9696745562130178,
+          "f1": 0.6847740924523374,
+          "threshold": 0.32483540759759577,
+          "average_precision": 0.6427171361951775,
+          "roc_auc": 0.6490915277826407
+        },
+        "test": {
+          "accuracy": 0.5422077922077922,
+          "balanced_accuracy": 0.5422077922077922,
+          "precision": 0.5228070175438596,
+          "recall": 0.9675324675324676,
+          "f1": 0.6788154897494305,
+          "threshold": 0.32483540759759577,
+          "average_precision": 0.6204342493002564,
+          "roc_auc": 0.6286611622954967
+        },
+        "best_iteration": 389
+      }
+    },
+    "unrestricted_ic_linksocial": {
+      "status": "completed",
+      "protocol": "adaptive CatBoost; original/protected arms independently trained",
+      "feature_count": 38,
+      "protected_artifact": "results/protectors/research/cross_platform/linksocial_pair_features_ic_protected.parquet",
+      "original": {
+        "validation": {
+          "accuracy": 0.9539833189531205,
+          "balanced_accuracy": 0.9371584699453552,
+          "precision": 0.9728621016093405,
+          "recall": 0.8866839229220592,
+          "f1": 0.927776105928378,
+          "threshold": 0.56414293527145,
+          "average_precision": 0.9696659779535454,
+          "roc_auc": 0.9744944571455182
+        },
+        "test": {
+          "accuracy": 0.9556513409961686,
+          "balanced_accuracy": 0.9403735632183907,
+          "precision": 0.97008413836086,
+          "recall": 0.8945402298850574,
+          "f1": 0.9307818806996562,
+          "threshold": 0.56414293527145,
+          "average_precision": 0.9731411370565781,
+          "roc_auc": 0.9779090905337562
+        },
+        "test_ranking": {
+          "status": "computed",
+          "eligible_queries": 3480,
+          "invalid_query_groups": 0,
+          "candidate_group_size": 3,
+          "positive_candidates_per_query": 1,
+          "map": 0.978927203065134,
+          "mrr": 0.978927203065134,
+          "precision_at_1": 0.9617816091954023
+        },
+        "best_iteration": 499
+      },
+      "protected": {
+        "validation": {
+          "accuracy": 0.5449141980634646,
+          "balanced_accuracy": 0.6512798389416163,
+          "precision": 0.42080319281616363,
+          "recall": 0.9703767615760713,
+          "f1": 0.5870378425402348,
+          "threshold": 0.4625967710275789,
+          "average_precision": 0.6241828000388242,
+          "roc_auc": 0.7562851290567234
+        },
+        "test": {
+          "accuracy": 0.5449233716475096,
+          "balanced_accuracy": 0.6515804597701149,
+          "precision": 0.4208888335615586,
+          "recall": 0.971551724137931,
+          "f1": 0.5873360548944672,
+          "threshold": 0.4625967710275789,
+          "average_precision": 0.6253670344492203,
+          "roc_auc": 0.7564647121482362
+        },
+        "test_ranking": {
+          "status": "computed",
+          "eligible_queries": 3480,
+          "invalid_query_groups": 0,
+          "candidate_group_size": 3,
+          "positive_candidates_per_query": 1,
+          "map": 0.9680555555555554,
+          "mrr": 0.9680555555555554,
+          "precision_at_1": 0.9382183908045977
+        },
+        "best_iteration": 28
+      }
+    }
+  }
+}

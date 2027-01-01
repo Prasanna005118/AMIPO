@@ -1,0 +1,72 @@
+{
+  "status": "completed",
+  "protocol": "adaptive CatBoost; original/protected arms independently trained",
+  "feature_count": 38,
+  "protected_artifact": "results/protectors/research/cross_platform/linksocial_pair_features_ic_protected.parquet",
+  "original": {
+    "validation": {
+      "accuracy": 0.9544626593806922,
+      "balanced_accuracy": 0.9365832614322692,
+      "precision": 0.9783301465901848,
+      "recall": 0.8829450675870003,
+      "f1": 0.9281934996220711,
+      "threshold": 0.5984101315182561,
+      "average_precision": 0.9700688435181012,
+      "roc_auc": 0.9748243707426486
+    },
+    "test": {
+      "accuracy": 0.9553639846743295,
+      "balanced_accuracy": 0.9384339080459769,
+      "precision": 0.9762958280657396,
+      "recall": 0.8876436781609195,
+      "f1": 0.9298615291992776,
+      "threshold": 0.5984101315182561,
+      "average_precision": 0.9731413759399181,
+      "roc_auc": 0.9780105735566126
+    },
+    "test_ranking": {
+      "status": "computed",
+      "eligible_queries": 3480,
+      "invalid_query_groups": 0,
+      "candidate_group_size": 3,
+      "positive_candidates_per_query": 1,
+      "map": 0.9779693486590038,
+      "mrr": 0.9779693486590038,
+      "precision_at_1": 0.9600574712643678
+    },
+    "best_iteration": 497
+  },
+  "protected": {
+    "validation": {
+      "accuracy": 0.545010066148979,
+      "balanced_accuracy": 0.6517112453264309,
+      "precision": 0.42095427930733775,
+      "recall": 0.9718147828587863,
+      "f1": 0.5874478442280946,
+      "threshold": 0.40087024900833157,
+      "average_precision": 0.6324585392332834,
+      "roc_auc": 0.7573785132572162
+    },
+    "test": {
+      "accuracy": 0.5453065134099617,
+      "balanced_accuracy": 0.6522270114942529,
+      "precision": 0.4211966662520214,
+      "recall": 0.9729885057471265,
+      "f1": 0.5878982550568626,
+      "threshold": 0.40087024900833157,
+      "average_precision": 0.6325965141620475,
+      "roc_auc": 0.7575638707226846
+    },
+    "test_ranking": {
+      "status": "computed",
+      "eligible_queries": 3480,
+      "invalid_query_groups": 0,
+      "candidate_group_size": 3,
+      "positive_candidates_per_query": 1,
+      "map": 0.9326628352490421,
+      "mrr": 0.9326628352490421,
+      "precision_at_1": 0.8824712643678161
+    },
+    "best_iteration": 65
+  }
+}

@@ -1,0 +1,120 @@
+{
+  "method": "Local Preferential Anonymity trajectory suppression/generalization \u2014 AMIPO matched adaptation",
+  "source": "Privacy-Preserving Method for Trajectory Data Publication Based on Local Preferential Anonymity, Information 14(3), 157 (2023), DOI 10.3390/info14030157",
+  "comparison_class": "matched_adaptation_partial_mechanism_not_direct_reproduction",
+  "input": "/home/primary-user/Desktop/AMIPO/Version-2a/data/sequences/xsitetraj_gru.parquet",
+  "output": "/home/primary-user/Desktop/AMIPO/Version-2a/results/evaluation/published_baselines/temporal_lpa_adaptation/xsitetraj_lpa_protected.parquet",
+  "trajectories": 26913,
+  "training_trajectories": 18849,
+  "k_distinct_identities_per_cell": 5,
+  "grid_degrees": 0.01,
+  "training_cells": 64661,
+  "frequent_cells": 10679,
+  "events_total": 2012556,
+  "events_generalized": 217008,
+  "event_generalization_fraction": 0.10782706170660593,
+  "examples": [
+    {
+      "row": 0,
+      "event": 8,
+      "source_cell": [
+        -2618,
+        2801
+      ],
+      "target_cell": [
+        -2621,
+        2804
+      ]
+    },
+    {
+      "row": 1,
+      "event": 4,
+      "source_cell": [
+        2091,
+        -15633
+      ],
+      "target_cell": [
+        2092,
+        -15632
+      ]
+    },
+    {
+      "row": 1,
+      "event": 5,
+      "source_cell": [
+        -2617,
+        2807
+      ],
+      "target_cell": [
+        -2612,
+        2805
+      ]
+    },
+    {
+      "row": 1,
+      "event": 6,
+      "source_cell": [
+        -837,
+        11610
+      ],
+      "target_cell": [
+        -841,
+        11607
+      ]
+    },
+    {
+      "row": 1,
+      "event": 7,
+      "source_cell": [
+        -837,
+        11610
+      ],
+      "target_cell": [
+        -841,
+        11607
+      ]
+    },
+    {
+      "row": 1,
+      "event": 11,
+      "source_cell": [
+        2860,
+        7722
+      ],
+      "target_cell": [
+        2863,
+        7721
+      ]
+    },
+    {
+      "row": 1,
+      "event": 12,
+      "source_cell": [
+        2861,
+        7724
+      ],
+      "target_cell": [
+        2863,
+        7721
+      ]
+    },
+    {
+      "row": 1,
+      "event": 13,
+      "source_cell": [
+        3216,
+        3487
+      ],
+      "target_cell": [
+        3208,
+        3488
+      ]
+    }
+  ],
+  "limitations": [
+    "Implements local suppression/generalization only; does not reproduce the complete TP-tree, trajectory splitting and dummy-trajectory generation method.",
+    "The k threshold is computed from training identities per spatial grid cell; this is not a formal trajectory-level k-anonymity guarantee.",
+    "Original temporal prediction utility must be evaluated separately; the baseline changes spatial coordinates and derived log-distance.",
+    "This is a matched adaptation to XSiteTraj GRU feature sequences."
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "method": "ALISON-informed attribution-guided stylometric obfuscation adaptation",
+  "source_paper": "Xing et al., ALISON: Fast and Effective Stylometric Authorship Obfuscation, AAAI 2024, DOI 10.1609/aaai.v38i17.29901",
+  "comparison_class": "matched_adaptation_not_direct_reproduction",
+  "input": "/home/primary-user/Desktop/AMIPO/Version-2a/data/cross_platform/linksocial/profiles.parquet",
+  "output": "/home/primary-user/Desktop/AMIPO/Version-2a/results/evaluation/published_baselines/stylometric_alison_adaptation/profiles_obfuscated.parquet",
+  "rows_input": 23187,
+  "authors_used": 100,
+  "train_rows": 200,
+  "validation_rows": 0,
+  "test_rows": 100,
+  "training_documents_per_author_min": 2,
+  "training_documents_per_author_max": 2,
+  "replacement_backend": "wordnet",
+  "mean_text_length_before": 139.73,
+  "mean_text_length_after": 149.49666666666667,
+  "changed_text_fraction": 0.5666666666666667,
+  "test_changed_text_fraction": 0.59,
+  "frozen_author_attribution_accuracy_before": 0.66,
+  "frozen_author_attribution_accuracy_after": 0.63,
+  "limitations": [
+    "This is a CPU-friendly ALISON-informed adaptation, not a direct reproduction of the original neural Integrated-Gradients pipeline.",
+    "The selected LinkSocial bios are short and cross-platform; each identity has very few documents compared with ALISON's PAN/TuringBench source setting.",
+    "WordNet substitutions are lexical alternatives, not guaranteed semantic-preserving paraphrases; report text-level utility separately.",
+    "The script creates a method-specific within-author split because the LinkSocial identity-disjoint split is designed for cross-platform verification, not closed-set authorship attribution."
+  ]
+}

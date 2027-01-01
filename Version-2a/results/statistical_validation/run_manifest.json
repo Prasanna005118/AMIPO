@@ -1,0 +1,48 @@
+{
+  "input": "results/statistical_validation/input_metrics.csv",
+  "rows": 270,
+  "seeds": [
+    "11.0",
+    "22.0",
+    "33.0",
+    "44.0",
+    "55.0",
+    "99.0"
+  ],
+  "arms": [
+    "fa_ldp_eps_0.5",
+    "fa_ldp_eps_1",
+    "fa_ldp_eps_2",
+    "original",
+    "original_baseline",
+    "protected"
+  ],
+  "metrics": [
+    "accuracy",
+    "average_precision",
+    "balanced_accuracy",
+    "f1",
+    "precision",
+    "ranking_candidate_group_size",
+    "ranking_eligible_queries",
+    "ranking_invalid_query_groups",
+    "ranking_map",
+    "ranking_mrr",
+    "ranking_positive_candidates_per_query",
+    "ranking_precision_at_1",
+    "recall",
+    "roc_auc",
+    "test_accuracy",
+    "test_binary_f1",
+    "test_macro_f1",
+    "test_normalized_leakage",
+    "test_precision",
+    "test_prior_macro_f1",
+    "test_recall",
+    "threshold",
+    "validation_macro_f1"
+  ],
+  "bootstrap_replicates": 10000,
+  "bootstrap_seed": 20270101,
+  "note": "Aggregation only; no model retraining."
+}

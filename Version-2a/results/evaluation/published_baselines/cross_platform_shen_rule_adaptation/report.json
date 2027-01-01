@@ -1,0 +1,393 @@
+{
+  "method": "Shen et al. RULE-inspired global feature hiding for cross-platform identity linkage",
+  "source": "Defending against User Identity Linkage Attack across Multiple Online Social Networks, WWW 2014 Companion, DOI 10.1145/2567948.2577208",
+  "comparison_class": "matched_adaptation_not_direct_reproduction",
+  "input": "/home/primary-user/Desktop/AMIPO/Version-2a/data/cross_platform/linksocial/pair_features.parquet",
+  "output": "/home/primary-user/Desktop/AMIPO/Version-2a/results/evaluation/published_baselines/cross_platform_shen_rule_adaptation/pair_features_shen_rule_protected.parquet",
+  "train_rows": 48690,
+  "validation_rows": 10431,
+  "test_rows": 10440,
+  "feature_count_original": 38,
+  "masked_features": [
+    "bio_token_jaccard",
+    "username_token_jaccard",
+    "full_name_ratio",
+    "username_char2_cosine",
+    "bigrams_cosine",
+    "full_name_token_jaccard",
+    "external_url_domain_cosine",
+    "external_url_domain_jaccard",
+    "full_name_char2_cosine",
+    "external_url_both_present",
+    "bio_char2_jaccard",
+    "bio_char2_cosine",
+    "external_url_either_present",
+    "full_name_char2_jaccard",
+    "username_both_present",
+    "username_either_present",
+    "bio_ratio",
+    "full_name_either_present",
+    "full_name_both_present",
+    "username_char2_jaccard",
+    "bio_both_present",
+    "bio_either_present",
+    "location_ratio",
+    "location_char2_jaccard",
+    "location_either_present",
+    "location_both_present",
+    "location_token_jaccard",
+    "location_char2_cosine",
+    "external_url_exact_domain_match",
+    "external_url_count_min",
+    "external_url_count_max",
+    "username_ratio",
+    "bigrams_jaccard"
+  ],
+  "features_retained": [
+    "bigrams_both_present",
+    "bigrams_either_present",
+    "picture_both_present",
+    "picture_either_present",
+    "picture_url_exact_match"
+  ],
+  "group_columns": [
+    "platform_pair",
+    "identity_a"
+  ],
+  "k": 2,
+  "target_validation_coverage": 0.8,
+  "original_test_metrics": {
+    "accuracy": 0.9425287356321839,
+    "balanced_accuracy": 0.9167385057471265,
+    "f1": 0.9068612232226017,
+    "roc_auc": 0.968634045943982,
+    "average_precision": 0.9603230452491023
+  },
+  "masked_test_metrics": {
+    "accuracy": 0.6666666666666666,
+    "balanced_accuracy": 0.5,
+    "f1": 0.0,
+    "roc_auc": 0.4991830781807372,
+    "average_precision": 0.33291232965034834
+  },
+  "original_validation_candidate_set": {
+    "valid_query_groups": 3477,
+    "fraction_with_candidate_set_at_least_k": 0.06672418751797526,
+    "candidate_set_size_mean": 1.1110152430255968
+  },
+  "masked_validation_candidate_set": {
+    "valid_query_groups": 3477,
+    "fraction_with_candidate_set_at_least_k": 0.996548748921484,
+    "candidate_set_size_mean": 2.993097497842968
+  },
+  "masked_test_candidate_set": {
+    "valid_query_groups": 3480,
+    "fraction_with_candidate_set_at_least_k": 0.9890804597701149,
+    "candidate_set_size_mean": 2.97816091954023
+  },
+  "selection_history": [
+    {
+      "masked_count": 1,
+      "masked_feature": "bio_token_jaccard",
+      "validation": {
+        "valid_query_groups": 3477,
+        "fraction_with_candidate_set_at_least_k": 0.07563991947080817,
+        "candidate_set_size_mean": 1.1288467069312627
+      }
+    },
+    {
+      "masked_count": 2,
+      "masked_feature": "username_token_jaccard",
+      "validation": {
+        "valid_query_groups": 3477,
+        "fraction_with_candidate_set_at_least_k": 0.07535231521426516,
+        "candidate_set_size_mean": 1.1288467069312627
+      }
+    },
+    {
+      "masked_count": 3,
+      "masked_feature": "full_name_ratio",
+      "validation": {
+        "valid_query_groups": 3477,
+        "fraction_with_candidate_set_at_least_k": 0.07707794075352316,
+        "candidate_set_size_mean": 1.1322979580097785
+      }
+    },
+    {
+      "masked_count": 4,
+      "masked_feature": "username_char2_cosine",
+      "validation": {
+        "valid_query_groups": 3477,
+        "fraction_with_candidate_set_at_least_k": 0.08196721311475409,
+        "candidate_set_size_mean": 1.1438021282714985
+      }
+    },
+    {
+      "masked_count": 5,
+      "masked_feature": "bigrams_cosine",
+      "validation": {
+        "valid_query_groups": 3477,
+        "fraction_with_candidate_set_at_least_k": 0.07679033649698015,
+        "candidate_set_size_mean": 1.1311475409836065
+      }
+    },
+    {
+      "masked_count": 6,
+      "masked_feature": "full_name_token_jaccard",
+      "validation": {
+        "valid_query_groups": 3477,
+        "fraction_with_candidate_set_at_least_k": 0.092033362093759,
+        "candidate_set_size_mean": 1.1630716134598793
+      }
+    },
+    {
+      "masked_count": 7,
+      "masked_feature": "external_url_domain_cosine",
+      "validation": {
+        "valid_query_groups": 3477,
+        "fraction_with_candidate_set_at_least_k": 0.092033362093759,
+        "candidate_set_size_mean": 1.1630716134598793
+      }
+    },
+    {
+      "masked_count": 8,
+      "masked_feature": "external_url_domain_jaccard",
+      "validation": {
+        "valid_query_groups": 3477,
+        "fraction_with_candidate_set_at_least_k": 0.092033362093759,
+        "candidate_set_size_mean": 1.1630716134598793
+      }
+    },
+    {
+      "masked_count": 9,
+      "masked_feature": "full_name_char2_cosine",
+      "validation": {
+        "valid_query_groups": 3477,
+        "fraction_with_candidate_set_at_least_k": 0.09232096635030199,
+        "candidate_set_size_mean": 1.1636468219729652
+      }
+    },
+    {
+      "masked_count": 10,
+      "masked_feature": "external_url_both_present",
+      "validation": {
+        "valid_query_groups": 3477,
+        "fraction_with_candidate_set_at_least_k": 0.09232096635030199,
+        "candidate_set_size_mean": 1.1636468219729652
+      }
+    },
+    {
+      "masked_count": 11,
+      "masked_feature": "bio_char2_jaccard",
+      "validation": {
+        "valid_query_groups": 3477,
+        "fraction_with_candidate_set_at_least_k": 0.092033362093759,
+        "candidate_set_size_mean": 1.1630716134598793
+      }
+    },
+    {
+      "masked_count": 12,
+      "masked_feature": "bio_char2_cosine",
+      "validation": {
+        "valid_query_groups": 3477,
+        "fraction_with_candidate_set_at_least_k": 0.090307736554501,
+        "candidate_set_size_mean": 1.1558815070463042
+      }
+    },
+    {
+      "masked_count": 13,
+      "masked_feature": "external_url_either_present",
+      "validation": {
+        "valid_query_groups": 3477,
+        "fraction_with_candidate_set_at_least_k": 0.090307736554501,
+        "candidate_set_size_mean": 1.1558815070463042
+      }
+    },
+    {
+      "masked_count": 14,
+      "masked_feature": "full_name_char2_jaccard",
+      "validation": {
+        "valid_query_groups": 3477,
+        "fraction_with_candidate_set_at_least_k": 0.09864825999424791,
+        "candidate_set_size_mean": 1.1371872303710095
+      }
+    },
+    {
+      "masked_count": 15,
+      "masked_feature": "username_both_present",
+      "validation": {
+        "valid_query_groups": 3477,
+        "fraction_with_candidate_set_at_least_k": 0.09864825999424791,
+        "candidate_set_size_mean": 1.1371872303710095
+      }
+    },
+    {
+      "masked_count": 16,
+      "masked_feature": "username_either_present",
+      "validation": {
+        "valid_query_groups": 3477,
+        "fraction_with_candidate_set_at_least_k": 0.09864825999424791,
+        "candidate_set_size_mean": 1.1371872303710095
+      }
+    },
+    {
+      "masked_count": 17,
+      "masked_feature": "bio_ratio",
+      "validation": {
+        "valid_query_groups": 3477,
+        "fraction_with_candidate_set_at_least_k": 0.10670117917745182,
+        "candidate_set_size_mean": 1.1504170261719873
+      }
+    },
+    {
+      "masked_count": 18,
+      "masked_feature": "full_name_either_present",
+      "validation": {
+        "valid_query_groups": 3477,
+        "fraction_with_candidate_set_at_least_k": 0.10670117917745182,
+        "candidate_set_size_mean": 1.1504170261719873
+      }
+    },
+    {
+      "masked_count": 19,
+      "masked_feature": "full_name_both_present",
+      "validation": {
+        "valid_query_groups": 3477,
+        "fraction_with_candidate_set_at_least_k": 0.1084268047167098,
+        "candidate_set_size_mean": 1.1527178602243313
+      }
+    },
+    {
+      "masked_count": 20,
+      "masked_feature": "username_char2_jaccard",
+      "validation": {
+        "valid_query_groups": 3477,
+        "fraction_with_candidate_set_at_least_k": 0.10123669830313489,
+        "candidate_set_size_mean": 1.1478285878631003
+      }
+    },
+    {
+      "masked_count": 21,
+      "masked_feature": "bio_both_present",
+      "validation": {
+        "valid_query_groups": 3477,
+        "fraction_with_candidate_set_at_least_k": 0.10123669830313489,
+        "candidate_set_size_mean": 1.1478285878631003
+      }
+    },
+    {
+      "masked_count": 22,
+      "masked_feature": "bio_either_present",
+      "validation": {
+        "valid_query_groups": 3477,
+        "fraction_with_candidate_set_at_least_k": 0.10123669830313489,
+        "candidate_set_size_mean": 1.1478285878631003
+      }
+    },
+    {
+      "masked_count": 23,
+      "masked_feature": "location_ratio",
+      "validation": {
+        "valid_query_groups": 3477,
+        "fraction_with_candidate_set_at_least_k": 0.10123669830313489,
+        "candidate_set_size_mean": 1.1478285878631003
+      }
+    },
+    {
+      "masked_count": 24,
+      "masked_feature": "location_char2_jaccard",
+      "validation": {
+        "valid_query_groups": 3477,
+        "fraction_with_candidate_set_at_least_k": 0.10123669830313489,
+        "candidate_set_size_mean": 1.1478285878631003
+      }
+    },
+    {
+      "masked_count": 25,
+      "masked_feature": "location_either_present",
+      "validation": {
+        "valid_query_groups": 3477,
+        "fraction_with_candidate_set_at_least_k": 0.10123669830313489,
+        "candidate_set_size_mean": 1.1478285878631003
+      }
+    },
+    {
+      "masked_count": 26,
+      "masked_feature": "location_both_present",
+      "validation": {
+        "valid_query_groups": 3477,
+        "fraction_with_candidate_set_at_least_k": 0.10123669830313489,
+        "candidate_set_size_mean": 1.1478285878631003
+      }
+    },
+    {
+      "masked_count": 27,
+      "masked_feature": "location_token_jaccard",
+      "validation": {
+        "valid_query_groups": 3477,
+        "fraction_with_candidate_set_at_least_k": 0.10123669830313489,
+        "candidate_set_size_mean": 1.1478285878631003
+      }
+    },
+    {
+      "masked_count": 28,
+      "masked_feature": "location_char2_cosine",
+      "validation": {
+        "valid_query_groups": 3477,
+        "fraction_with_candidate_set_at_least_k": 0.10123669830313489,
+        "candidate_set_size_mean": 1.1478285878631003
+      }
+    },
+    {
+      "masked_count": 29,
+      "masked_feature": "external_url_exact_domain_match",
+      "validation": {
+        "valid_query_groups": 3477,
+        "fraction_with_candidate_set_at_least_k": 0.14955421340235836,
+        "candidate_set_size_mean": 1.2171412136899626
+      }
+    },
+    {
+      "masked_count": 30,
+      "masked_feature": "external_url_count_min",
+      "validation": {
+        "valid_query_groups": 3477,
+        "fraction_with_candidate_set_at_least_k": 0.14955421340235836,
+        "candidate_set_size_mean": 1.2171412136899626
+      }
+    },
+    {
+      "masked_count": 31,
+      "masked_feature": "external_url_count_max",
+      "validation": {
+        "valid_query_groups": 3477,
+        "fraction_with_candidate_set_at_least_k": 0.1550186942766753,
+        "candidate_set_size_mean": 1.2263445498993386
+      }
+    },
+    {
+      "masked_count": 32,
+      "masked_feature": "username_ratio",
+      "validation": {
+        "valid_query_groups": 3477,
+        "fraction_with_candidate_set_at_least_k": 0.1458153580672994,
+        "candidate_set_size_mean": 1.2157031924072477
+      }
+    },
+    {
+      "masked_count": 33,
+      "masked_feature": "bigrams_jaccard",
+      "validation": {
+        "valid_query_groups": 3477,
+        "fraction_with_candidate_set_at_least_k": 0.996548748921484,
+        "candidate_set_size_mean": 2.993097497842968
+      }
+    }
+  ],
+  "limitations": [
+    "Original RULE hides per-profile attributes using a particular linkage threat model; this adaptation hides globally influential pairwise comparison features.",
+    "Candidate-group anonymity is measured only for groups containing exactly one positive pair and at least k candidates.",
+    "Feature mask selection uses validation labels/group membership; test data are not used for selecting the mask.",
+    "Results should be reported alongside the original LINKSOCIAL attacker protocol and not compared with unrelated ranking tasks."
+  ]
+}

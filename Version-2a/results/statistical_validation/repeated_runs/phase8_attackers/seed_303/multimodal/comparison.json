@@ -1,0 +1,56 @@
+{
+  "status": "completed",
+  "protocol": "adaptive CatBoost pair attacker",
+  "embedding_dimensions": 32,
+  "pair_counts": {
+    "train": 11990,
+    "validation": 2704,
+    "test": 2464
+  },
+  "original": {
+    "validation": {
+      "accuracy": 0.8365384615384616,
+      "balanced_accuracy": 0.8365384615384615,
+      "precision": 0.804144385026738,
+      "recall": 0.889792899408284,
+      "f1": 0.8448033707865169,
+      "threshold": 0.4329497391649503,
+      "average_precision": 0.9031801297403925,
+      "roc_auc": 0.9059791980322817
+    },
+    "test": {
+      "accuracy": 0.8262987012987013,
+      "balanced_accuracy": 0.8262987012987013,
+      "precision": 0.7863247863247863,
+      "recall": 0.8961038961038961,
+      "f1": 0.8376327769347496,
+      "threshold": 0.4329497391649503,
+      "average_precision": 0.8920101985106015,
+      "roc_auc": 0.9033609957412717
+    },
+    "best_iteration": 495
+  },
+  "protected": {
+    "validation": {
+      "accuracy": 0.5536242603550295,
+      "balanced_accuracy": 0.5536242603550297,
+      "precision": 0.5292692773516351,
+      "recall": 0.9696745562130178,
+      "f1": 0.6847740924523374,
+      "threshold": 0.32483540759759577,
+      "average_precision": 0.6427171361951775,
+      "roc_auc": 0.6490915277826407
+    },
+    "test": {
+      "accuracy": 0.5422077922077922,
+      "balanced_accuracy": 0.5422077922077922,
+      "precision": 0.5228070175438596,
+      "recall": 0.9675324675324676,
+      "f1": 0.6788154897494305,
+      "threshold": 0.32483540759759577,
+      "average_precision": 0.6204342493002564,
+      "roc_auc": 0.6286611622954967
+    },
+    "best_iteration": 389
+  }
+}

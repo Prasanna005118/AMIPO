@@ -1,0 +1,241 @@
+{
+  "experiment": "AMIPO task-aligned XSiteTraj sequence utility",
+  "status": "evaluated",
+  "tasks": {
+    "next_location": "predict original next-event latitude/longitude from the preceding five protected/original events; Haversine error in km",
+    "next_time_of_day": "predict original next-event time-of-day bucket (night/morning/afternoon/evening) from preceding five protected/original events"
+  },
+  "target_policy": "All arms use original unprotected next-event targets; protected arms train only on protected history inputs. This measures preservation of the original downstream task.",
+  "split_policy": "existing identity-disjoint train/validation/test split; verified row and record alignment",
+  "model_policy": "models fitted independently per arm on train only; fixed hyperparameters; no test tuning",
+  "uncertainty": "paired bootstrap over test identity clusters, not event rows",
+  "limitations": [
+    "The benchmark evaluates two sequence tasks, not every possible temporal or behavioural application.",
+    "The results are conditional on XSiteTraj and its existing split.",
+    "Repeated windows within an identity are treated as a cluster for uncertainty.",
+    "The task models are independently fitted per arm; this is adaptive downstream utility, not frozen-model compatibility."
+  ],
+  "results": {
+    "original": {
+      "arm": "original",
+      "history_events": 5,
+      "location_model": "StandardScaler + Ridge(alpha=10.0)",
+      "time_model": "StandardScaler + class-weighted LogisticRegression",
+      "train_windows": 1325500,
+      "validation_windows": 276966,
+      "test_windows": 275525,
+      "test_identities": 2905,
+      "test_platforms": [
+        "facebook",
+        "foursquare",
+        "twitter"
+      ],
+      "next_location_mae_km": 1102.4996596934732,
+      "next_location_median_km": 398.31014905440304,
+      "next_location_p90_km": 2832.420471398266,
+      "next_time_accuracy": 0.42314490518101805,
+      "next_time_balanced_accuracy": 0.4496777231487443,
+      "next_time_macro_f1": 0.42191563298258833,
+      "next_time_class_support": {
+        "night": 34003,
+        "morning": 86975,
+        "afternoon": 90993,
+        "evening": 63554
+      },
+      "location_mae_ratio_vs_original": 1.0,
+      "time_macro_f1_retention_vs_original": 1.0
+    },
+    "behavioral_protected": {
+      "arm": "behavioral_protected",
+      "history_events": 5,
+      "location_model": "StandardScaler + Ridge(alpha=10.0)",
+      "time_model": "StandardScaler + class-weighted LogisticRegression",
+      "train_windows": 1325500,
+      "validation_windows": 276966,
+      "test_windows": 275525,
+      "test_identities": 2905,
+      "test_platforms": [
+        "facebook",
+        "foursquare",
+        "twitter"
+      ],
+      "next_location_mae_km": 1190.5916876636356,
+      "next_location_median_km": 487.14251365938816,
+      "next_location_p90_km": 3060.340254687457,
+      "next_time_accuracy": 0.4140967244351692,
+      "next_time_balanced_accuracy": 0.44138424039227625,
+      "next_time_macro_f1": 0.41243301588558295,
+      "next_time_class_support": {
+        "night": 34003,
+        "morning": 86975,
+        "afternoon": 90993,
+        "evening": 63554
+      },
+      "location_mae_ratio_vs_original": 1.079902090849311,
+      "time_macro_f1_retention_vs_original": 0.977524850098653,
+      "paired_identity_cluster_bootstrap": {
+        "test_identity_clusters": 2905,
+        "replicates": 1000,
+        "location_mae_delta_km_protected_minus_original_user_macro": 90.79625237820005,
+        "location_mae_delta_95pct_cluster_bootstrap_ci": [
+          87.63748396335407,
+          93.85679660595515
+        ],
+        "time_macro_f1_delta_protected_minus_original": -0.009474622402652115,
+        "time_macro_f1_delta_95pct_cluster_bootstrap_ci": [
+          -0.010202515819012627,
+          -0.008740084679684271
+        ],
+        "time_balanced_accuracy_delta_protected_minus_original": -0.008283327433786484,
+        "time_balanced_accuracy_delta_95pct_cluster_bootstrap_ci": [
+          -0.009055621250197713,
+          -0.007529082503578764
+        ]
+      }
+    },
+    "matp_v3_mild": {
+      "arm": "matp_v3_mild",
+      "history_events": 5,
+      "location_model": "StandardScaler + Ridge(alpha=10.0)",
+      "time_model": "StandardScaler + class-weighted LogisticRegression",
+      "train_windows": 1325500,
+      "validation_windows": 276966,
+      "test_windows": 275525,
+      "test_identities": 2905,
+      "test_platforms": [
+        "facebook",
+        "foursquare",
+        "twitter"
+      ],
+      "next_location_mae_km": 1102.5716976454607,
+      "next_location_median_km": 402.79442358938786,
+      "next_location_p90_km": 2829.8904391165747,
+      "next_time_accuracy": 0.285393339987297,
+      "next_time_balanced_accuracy": 0.32595200595954,
+      "next_time_macro_f1": 0.279204070457475,
+      "next_time_class_support": {
+        "night": 34003,
+        "morning": 86975,
+        "afternoon": 90993,
+        "evening": 63554
+      },
+      "location_mae_ratio_vs_original": 1.000065340566189,
+      "time_macro_f1_retention_vs_original": 0.6617533189840282,
+      "paired_identity_cluster_bootstrap": {
+        "test_identity_clusters": 2905,
+        "replicates": 1000,
+        "location_mae_delta_km_protected_minus_original_user_macro": -7.89404997372213,
+        "location_mae_delta_95pct_cluster_bootstrap_ci": [
+          -9.032363230543194,
+          -6.7641314593692075
+        ],
+        "time_macro_f1_delta_protected_minus_original": -0.14269377944805514,
+        "time_macro_f1_delta_95pct_cluster_bootstrap_ci": [
+          -0.14877232982051422,
+          -0.13623857525753413
+        ],
+        "time_balanced_accuracy_delta_protected_minus_original": -0.12366347375033065,
+        "time_balanced_accuracy_delta_95pct_cluster_bootstrap_ci": [
+          -0.131311722294788,
+          -0.11601040187408379
+        ]
+      }
+    },
+    "matp_v3_moderate": {
+      "arm": "matp_v3_moderate",
+      "history_events": 5,
+      "location_model": "StandardScaler + Ridge(alpha=10.0)",
+      "time_model": "StandardScaler + class-weighted LogisticRegression",
+      "train_windows": 1325500,
+      "validation_windows": 276966,
+      "test_windows": 275525,
+      "test_identities": 2905,
+      "test_platforms": [
+        "facebook",
+        "foursquare",
+        "twitter"
+      ],
+      "next_location_mae_km": 1102.5233022101093,
+      "next_location_median_km": 402.78802197619314,
+      "next_location_p90_km": 2830.3243961615713,
+      "next_time_accuracy": 0.28546592868160786,
+      "next_time_balanced_accuracy": 0.32617803582868804,
+      "next_time_macro_f1": 0.2790771368182783,
+      "next_time_class_support": {
+        "night": 34003,
+        "morning": 86975,
+        "afternoon": 90993,
+        "evening": 63554
+      },
+      "location_mae_ratio_vs_original": 1.000021444466153,
+      "time_macro_f1_retention_vs_original": 0.6614524682231797,
+      "paired_identity_cluster_bootstrap": {
+        "test_identity_clusters": 2905,
+        "replicates": 1000,
+        "location_mae_delta_km_protected_minus_original_user_macro": -7.964730460719537,
+        "location_mae_delta_95pct_cluster_bootstrap_ci": [
+          -9.116855735150068,
+          -6.838424125536796
+        ],
+        "time_macro_f1_delta_protected_minus_original": -0.14282044347448306,
+        "time_macro_f1_delta_95pct_cluster_bootstrap_ci": [
+          -0.14893534007858653,
+          -0.13663735357666756
+        ],
+        "time_balanced_accuracy_delta_protected_minus_original": -0.12342107492000035,
+        "time_balanced_accuracy_delta_95pct_cluster_bootstrap_ci": [
+          -0.1308534880087692,
+          -0.11600969285523903
+        ]
+      }
+    },
+    "matp_v3_strong": {
+      "arm": "matp_v3_strong",
+      "history_events": 5,
+      "location_model": "StandardScaler + Ridge(alpha=10.0)",
+      "time_model": "StandardScaler + class-weighted LogisticRegression",
+      "train_windows": 1325500,
+      "validation_windows": 276966,
+      "test_windows": 275525,
+      "test_identities": 2905,
+      "test_platforms": [
+        "facebook",
+        "foursquare",
+        "twitter"
+      ],
+      "next_location_mae_km": 1102.5449513543388,
+      "next_location_median_km": 403.0125406476254,
+      "next_location_p90_km": 2828.5539970536106,
+      "next_time_accuracy": 0.2859921967153616,
+      "next_time_balanced_accuracy": 0.3267760795355738,
+      "next_time_macro_f1": 0.2796992226614102,
+      "next_time_class_support": {
+        "night": 34003,
+        "morning": 86975,
+        "afternoon": 90993,
+        "evening": 63554
+      },
+      "location_mae_ratio_vs_original": 1.0000410808842137,
+      "time_macro_f1_retention_vs_original": 0.6629269000633424,
+      "paired_identity_cluster_bootstrap": {
+        "test_identity_clusters": 2905,
+        "replicates": 1000,
+        "location_mae_delta_km_protected_minus_original_user_macro": -7.970527941664706,
+        "location_mae_delta_95pct_cluster_bootstrap_ci": [
+          -9.108535751156115,
+          -6.838488253419922
+        ],
+        "time_macro_f1_delta_protected_minus_original": -0.1421952401285812,
+        "time_macro_f1_delta_95pct_cluster_bootstrap_ci": [
+          -0.1484347530992699,
+          -0.13610698080418904
+        ],
+        "time_balanced_accuracy_delta_protected_minus_original": -0.12283428714433518,
+        "time_balanced_accuracy_delta_95pct_cluster_bootstrap_ci": [
+          -0.1303650639003487,
+          -0.1151799102087835
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "status": "completed",
+  "protocol": "adaptive: independently trained on original/protected train sequences; threshold selected on corresponding validation split",
+  "pair_counts": {
+    "train": 11990,
+    "validation": 2704,
+    "test": 2464
+  },
+  "original": {
+    "validation": {
+      "accuracy": 0.830991124260355,
+      "balanced_accuracy": 0.830991124260355,
+      "precision": 0.7870429762668377,
+      "recall": 0.9075443786982249,
+      "f1": 0.8430092751631741,
+      "threshold": 0.4003496468067169,
+      "average_precision": 0.8737608114359597,
+      "roc_auc": 0.8937520788837927
+    },
+    "test": {
+      "accuracy": 0.828327922077922,
+      "balanced_accuracy": 0.828327922077922,
+      "precision": 0.7734956051386072,
+      "recall": 0.9285714285714286,
+      "f1": 0.8439690151235706,
+      "threshold": 0.4003496468067169,
+      "average_precision": 0.8645824954586323,
+      "roc_auc": 0.8954252930511046
+    },
+    "best_validation_loss": 0.4062357489452806
+  },
+  "protected": {
+    "validation": {
+      "accuracy": 0.8206360946745562,
+      "balanced_accuracy": 0.8206360946745561,
+      "precision": 0.7717868338557994,
+      "recall": 0.9105029585798816,
+      "f1": 0.835425856803529,
+      "threshold": 0.3892013132572174,
+      "average_precision": 0.8584725537396214,
+      "roc_auc": 0.8863747767935295
+    },
+    "test": {
+      "accuracy": 0.8137175324675324,
+      "balanced_accuracy": 0.8137175324675325,
+      "precision": 0.758183032732131,
+      "recall": 0.9212662337662337,
+      "f1": 0.8318065225357274,
+      "threshold": 0.3892013132572174,
+      "average_precision": 0.8520007633778599,
+      "roc_auc": 0.8826300018974533
+    },
+    "best_validation_loss": 0.4179830377878145
+  }
+}
