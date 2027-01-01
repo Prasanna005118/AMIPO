@@ -1,0 +1,587 @@
+{
+  "manifest": "/LOCAL_USER/Desktop/AMIPO/Version-2a/experiments/configs/attacker_evaluation.json",
+  "dataset_aggregation": "min",
+  "warnings": [
+    "One or more primary family choices are explicitly provisional.",
+    "At least one ranking attacker has incomplete query coverage; MAP is conditional on eligible queries. Coverage must be reported alongside ILI.",
+    "Minimum aggregation across datasets is a conservative sensitivity choice, not a validated universal estimator. Compare min/mean/max."
+  ],
+  "selection_note": "Only manifest entries marked primary=true contribute to ILI. Selection must be validation-only; this evaluator should consume final test artifacts for reporting.",
+  "artifacts": [
+    {
+      "family": "stylometric",
+      "dataset": "PAN20",
+      "configuration": "LinearSVM",
+      "task": "classification",
+      "path": "/LOCAL_USER/Desktop/AMIPO/Version-2a/results/attackers/predictions/stylometric_pan20_test.parquet",
+      "primary": true,
+      "score": 0.7813548905592587,
+      "baseline": 0.4687724335965542,
+      "metric": "macro_f1",
+      "n": 4440,
+      "accuracy": 0.8986486486486487,
+      "balanced_accuracy": 0.8155462850504304,
+      "class_distribution": {
+        "0": 522,
+        "1": 3918
+      },
+      "normalized_leakage": 0.5884153547960099,
+      "normalized_leakage_ci": {
+        "lower_95": 0.5537119766869154,
+        "upper_95": 0.624155858085961,
+        "bootstrap_replicates": 500,
+        "unit": "rows"
+      },
+      "status": "evaluated"
+    },
+    {
+      "family": "stylometric",
+      "dataset": "Discord",
+      "configuration": "LinearSVM",
+      "task": "classification",
+      "path": "/LOCAL_USER/Desktop/AMIPO/Version-2a/results/attackers/predictions/stylometric_discord_test.parquet",
+      "primary": true,
+      "score": 0.8145685015060824,
+      "baseline": 0.3333333333333333,
+      "metric": "macro_f1",
+      "n": 299470,
+      "accuracy": 0.8146258389822019,
+      "balanced_accuracy": 0.8146258389822019,
+      "class_distribution": {
+        "0": 149735,
+        "1": 149735
+      },
+      "normalized_leakage": 0.7218527522591236,
+      "normalized_leakage_ci": {
+        "lower_95": 0.7196141637893948,
+        "upper_95": 0.723835056015026,
+        "bootstrap_replicates": 500,
+        "unit": "rows"
+      },
+      "status": "evaluated"
+    },
+    {
+      "family": "metadata",
+      "dataset": "MetadataV2",
+      "configuration": "RandomForest",
+      "task": "classification",
+      "path": "/LOCAL_USER/Desktop/AMIPO/Version-2a/results/attackers/predictions/metadata_random_forest_test.parquet",
+      "primary": true,
+      "score": 0.8254686489980607,
+      "baseline": 0.45454545454545453,
+      "metric": "macro_f1",
+      "n": 54,
+      "accuracy": 0.9074074074074074,
+      "balanced_accuracy": 0.8111111111111111,
+      "class_distribution": {
+        "0": 45,
+        "1": 9
+      },
+      "normalized_leakage": 0.6800258564964448,
+      "normalized_leakage_ci": {
+        "lower_95": 0.3579032258064516,
+        "upper_95": 0.8980179704016914,
+        "bootstrap_replicates": 500,
+        "unit": "rows"
+      },
+      "status": "evaluated"
+    },
+    {
+      "family": "temporal",
+      "dataset": "XSiteTraj",
+      "configuration": "GRU",
+      "task": "classification",
+      "path": "/LOCAL_USER/Desktop/AMIPO/Version-2a/results/attackers/predictions/temporal_gru_test.parquet",
+      "primary": true,
+      "score": 0.8419109964266953,
+      "baseline": 0.3333333333333333,
+      "metric": "macro_f1",
+      "n": 2464,
+      "accuracy": 0.8421266233766234,
+      "balanced_accuracy": 0.8421266233766234,
+      "class_distribution": {
+        "0": 1232,
+        "1": 1232
+      },
+      "normalized_leakage": 0.762866494640043,
+      "normalized_leakage_ci": {
+        "lower_95": 0.7368615648932781,
+        "upper_95": 0.7827475810173994,
+        "bootstrap_replicates": 500,
+        "unit": "rows"
+      },
+      "status": "evaluated"
+    },
+    {
+      "family": "behavioural",
+      "dataset": "XSiteTraj",
+      "configuration": "EnrichedHMM",
+      "task": "classification",
+      "path": "/LOCAL_USER/Desktop/AMIPO/Version-2a/results/attackers/predictions/behavioural_hmm_enriched_test.parquet",
+      "primary": true,
+      "provisional": true,
+      "note": "Provisional classification proxy only. Replace with a validated behavioural retrieval metric when its full-gallery evaluation protocol is defensible.",
+      "score": 0.5742323828274087,
+      "baseline": 0.3333333333333333,
+      "metric": "macro_f1",
+      "n": 2464,
+      "accuracy": 0.5742694805194806,
+      "balanced_accuracy": 0.5742694805194806,
+      "class_distribution": {
+        "0": 1232,
+        "1": 1232
+      },
+      "normalized_leakage": 0.3613485742411131,
+      "normalized_leakage_ci": {
+        "lower_95": 0.32505366878445136,
+        "upper_95": 0.3843853560461524,
+        "bootstrap_replicates": 500,
+        "unit": "rows"
+      },
+      "status": "evaluated"
+    },
+    {
+      "family": "cross_platform",
+      "dataset": "XSiteTraj",
+      "configuration": "Siamese",
+      "task": "ranking",
+      "path": "/LOCAL_USER/Desktop/AMIPO/Version-2a/results/attackers/predictions/cross_platform_siamese_test.parquet",
+      "query_cols": [
+        "platform_pair",
+        "identity_a"
+      ],
+      "label_col": "y_true",
+      "score_col": "score",
+      "primary": true,
+      "note": "MAP is conditional on eligible queries; coverage is reported separately.",
+      "score": 0.9136560409287681,
+      "baseline": 0.6618113994827236,
+      "metric": "map",
+      "total_queries": 2886,
+      "eligible_queries": 1232,
+      "no_positive_queries": 1654,
+      "coverage": 0.4268884268884269,
+      "mrr": 0.9136560409287681,
+      "p_at_1": 0.8409090909090909,
+      "mean_candidates": 2.5613305613305615,
+      "normalized_leakage": 0.7446869618338272,
+      "normalized_leakage_ci": {
+        "lower_95": 0.7103267676916586,
+        "upper_95": 0.7748018738345849,
+        "bootstrap_replicates": 500,
+        "unit": "eligible_queries"
+      },
+      "status": "evaluated"
+    },
+    {
+      "family": "cross_platform",
+      "dataset": "LINKSOCIAL",
+      "configuration": "CatBoost",
+      "task": "ranking",
+      "path": "/LOCAL_USER/Desktop/AMIPO/Version-2a/results/attackers/linksocial/linksocial_catboost_test_predictions.parquet",
+      "query_cols": [
+        "platform_pair",
+        "identity_a"
+      ],
+      "label_col": "label",
+      "score_col": "score",
+      "primary": true,
+      "note": "Three candidates per query. Do not interpret as unrestricted large-gallery retrieval.",
+      "score": 0.978927203065134,
+      "baseline": 0.6111111111111109,
+      "metric": "map",
+      "total_queries": 3480,
+      "eligible_queries": 3480,
+      "no_positive_queries": 0,
+      "coverage": 1.0,
+      "mrr": 0.978927203065134,
+      "p_at_1": 0.9614942528735633,
+      "mean_candidates": 3.0,
+      "normalized_leakage": 0.9458128078817732,
+      "normalized_leakage_ci": {
+        "lower_95": 0.9359605911330048,
+        "upper_95": 0.9561637931034481,
+        "bootstrap_replicates": 500,
+        "unit": "eligible_queries"
+      },
+      "status": "evaluated"
+    },
+    {
+      "family": "multimodal",
+      "dataset": "XSiteTraj",
+      "configuration": "MultiBranchMLP",
+      "task": "classification",
+      "path": "/LOCAL_USER/Desktop/AMIPO/Version-2a/results/attackers/predictions/multimodal_mlp_test.parquet",
+      "primary": true,
+      "score": 0.7994093761535622,
+      "baseline": 0.3333333333333333,
+      "metric": "macro_f1",
+      "n": 2464,
+      "accuracy": 0.799512987012987,
+      "balanced_accuracy": 0.799512987012987,
+      "class_distribution": {
+        "0": 1232,
+        "1": 1232
+      },
+      "normalized_leakage": 0.6991140642303433,
+      "normalized_leakage_ci": {
+        "lower_95": 0.6741686795534394,
+        "upper_95": 0.7211695939166647,
+        "bootstrap_replicates": 500,
+        "unit": "rows"
+      },
+      "status": "evaluated"
+    }
+  ],
+  "family_scores": {
+    "stylometric": 0.5884153547960099,
+    "metadata": 0.6800258564964448,
+    "temporal": 0.762866494640043,
+    "behavioural": 0.3613485742411131,
+    "cross_platform": 0.7446869618338272,
+    "multimodal": 0.6991140642303433
+  },
+  "alpha_sweep": [
+    {
+      "ili": 62.74686484014877,
+      "alpha": 0.0,
+      "maximum_component": 0.762866494640043,
+      "maximum_families": [
+        "temporal"
+      ],
+      "specialized_weighted_mean": 0.6274686484014876,
+      "specialized_families": [
+        "stylometric",
+        "metadata",
+        "temporal",
+        "behavioural",
+        "cross_platform"
+      ],
+      "specialized_weights": {
+        "stylometric": 0.2,
+        "metadata": 0.2,
+        "temporal": 0.2,
+        "behavioural": 0.2,
+        "cross_platform": 0.2
+      },
+      "family_scores": {
+        "stylometric": 0.5884153547960099,
+        "metadata": 0.6800258564964448,
+        "temporal": 0.762866494640043,
+        "behavioural": 0.3613485742411131,
+        "cross_platform": 0.7446869618338272,
+        "multimodal": 0.6991140642303433
+      }
+    },
+    {
+      "ili": 64.10084330253432,
+      "alpha": 0.1,
+      "maximum_component": 0.762866494640043,
+      "maximum_families": [
+        "temporal"
+      ],
+      "specialized_weighted_mean": 0.6274686484014876,
+      "specialized_families": [
+        "stylometric",
+        "metadata",
+        "temporal",
+        "behavioural",
+        "cross_platform"
+      ],
+      "specialized_weights": {
+        "stylometric": 0.2,
+        "metadata": 0.2,
+        "temporal": 0.2,
+        "behavioural": 0.2,
+        "cross_platform": 0.2
+      },
+      "family_scores": {
+        "stylometric": 0.5884153547960099,
+        "metadata": 0.6800258564964448,
+        "temporal": 0.762866494640043,
+        "behavioural": 0.3613485742411131,
+        "cross_platform": 0.7446869618338272,
+        "multimodal": 0.6991140642303433
+      }
+    },
+    {
+      "ili": 65.45482176491988,
+      "alpha": 0.2,
+      "maximum_component": 0.762866494640043,
+      "maximum_families": [
+        "temporal"
+      ],
+      "specialized_weighted_mean": 0.6274686484014876,
+      "specialized_families": [
+        "stylometric",
+        "metadata",
+        "temporal",
+        "behavioural",
+        "cross_platform"
+      ],
+      "specialized_weights": {
+        "stylometric": 0.2,
+        "metadata": 0.2,
+        "temporal": 0.2,
+        "behavioural": 0.2,
+        "cross_platform": 0.2
+      },
+      "family_scores": {
+        "stylometric": 0.5884153547960099,
+        "metadata": 0.6800258564964448,
+        "temporal": 0.762866494640043,
+        "behavioural": 0.3613485742411131,
+        "cross_platform": 0.7446869618338272,
+        "multimodal": 0.6991140642303433
+      }
+    },
+    {
+      "ili": 66.80880022730543,
+      "alpha": 0.3,
+      "maximum_component": 0.762866494640043,
+      "maximum_families": [
+        "temporal"
+      ],
+      "specialized_weighted_mean": 0.6274686484014876,
+      "specialized_families": [
+        "stylometric",
+        "metadata",
+        "temporal",
+        "behavioural",
+        "cross_platform"
+      ],
+      "specialized_weights": {
+        "stylometric": 0.2,
+        "metadata": 0.2,
+        "temporal": 0.2,
+        "behavioural": 0.2,
+        "cross_platform": 0.2
+      },
+      "family_scores": {
+        "stylometric": 0.5884153547960099,
+        "metadata": 0.6800258564964448,
+        "temporal": 0.762866494640043,
+        "behavioural": 0.3613485742411131,
+        "cross_platform": 0.7446869618338272,
+        "multimodal": 0.6991140642303433
+      }
+    },
+    {
+      "ili": 68.16277868969098,
+      "alpha": 0.4,
+      "maximum_component": 0.762866494640043,
+      "maximum_families": [
+        "temporal"
+      ],
+      "specialized_weighted_mean": 0.6274686484014876,
+      "specialized_families": [
+        "stylometric",
+        "metadata",
+        "temporal",
+        "behavioural",
+        "cross_platform"
+      ],
+      "specialized_weights": {
+        "stylometric": 0.2,
+        "metadata": 0.2,
+        "temporal": 0.2,
+        "behavioural": 0.2,
+        "cross_platform": 0.2
+      },
+      "family_scores": {
+        "stylometric": 0.5884153547960099,
+        "metadata": 0.6800258564964448,
+        "temporal": 0.762866494640043,
+        "behavioural": 0.3613485742411131,
+        "cross_platform": 0.7446869618338272,
+        "multimodal": 0.6991140642303433
+      }
+    },
+    {
+      "ili": 69.51675715207652,
+      "alpha": 0.5,
+      "maximum_component": 0.762866494640043,
+      "maximum_families": [
+        "temporal"
+      ],
+      "specialized_weighted_mean": 0.6274686484014876,
+      "specialized_families": [
+        "stylometric",
+        "metadata",
+        "temporal",
+        "behavioural",
+        "cross_platform"
+      ],
+      "specialized_weights": {
+        "stylometric": 0.2,
+        "metadata": 0.2,
+        "temporal": 0.2,
+        "behavioural": 0.2,
+        "cross_platform": 0.2
+      },
+      "family_scores": {
+        "stylometric": 0.5884153547960099,
+        "metadata": 0.6800258564964448,
+        "temporal": 0.762866494640043,
+        "behavioural": 0.3613485742411131,
+        "cross_platform": 0.7446869618338272,
+        "multimodal": 0.6991140642303433
+      }
+    },
+    {
+      "ili": 70.87073561446209,
+      "alpha": 0.6,
+      "maximum_component": 0.762866494640043,
+      "maximum_families": [
+        "temporal"
+      ],
+      "specialized_weighted_mean": 0.6274686484014876,
+      "specialized_families": [
+        "stylometric",
+        "metadata",
+        "temporal",
+        "behavioural",
+        "cross_platform"
+      ],
+      "specialized_weights": {
+        "stylometric": 0.2,
+        "metadata": 0.2,
+        "temporal": 0.2,
+        "behavioural": 0.2,
+        "cross_platform": 0.2
+      },
+      "family_scores": {
+        "stylometric": 0.5884153547960099,
+        "metadata": 0.6800258564964448,
+        "temporal": 0.762866494640043,
+        "behavioural": 0.3613485742411131,
+        "cross_platform": 0.7446869618338272,
+        "multimodal": 0.6991140642303433
+      }
+    },
+    {
+      "ili": 72.22471407684763,
+      "alpha": 0.7,
+      "maximum_component": 0.762866494640043,
+      "maximum_families": [
+        "temporal"
+      ],
+      "specialized_weighted_mean": 0.6274686484014876,
+      "specialized_families": [
+        "stylometric",
+        "metadata",
+        "temporal",
+        "behavioural",
+        "cross_platform"
+      ],
+      "specialized_weights": {
+        "stylometric": 0.2,
+        "metadata": 0.2,
+        "temporal": 0.2,
+        "behavioural": 0.2,
+        "cross_platform": 0.2
+      },
+      "family_scores": {
+        "stylometric": 0.5884153547960099,
+        "metadata": 0.6800258564964448,
+        "temporal": 0.762866494640043,
+        "behavioural": 0.3613485742411131,
+        "cross_platform": 0.7446869618338272,
+        "multimodal": 0.6991140642303433
+      }
+    },
+    {
+      "ili": 73.57869253923319,
+      "alpha": 0.8,
+      "maximum_component": 0.762866494640043,
+      "maximum_families": [
+        "temporal"
+      ],
+      "specialized_weighted_mean": 0.6274686484014876,
+      "specialized_families": [
+        "stylometric",
+        "metadata",
+        "temporal",
+        "behavioural",
+        "cross_platform"
+      ],
+      "specialized_weights": {
+        "stylometric": 0.2,
+        "metadata": 0.2,
+        "temporal": 0.2,
+        "behavioural": 0.2,
+        "cross_platform": 0.2
+      },
+      "family_scores": {
+        "stylometric": 0.5884153547960099,
+        "metadata": 0.6800258564964448,
+        "temporal": 0.762866494640043,
+        "behavioural": 0.3613485742411131,
+        "cross_platform": 0.7446869618338272,
+        "multimodal": 0.6991140642303433
+      }
+    },
+    {
+      "ili": 74.93267100161874,
+      "alpha": 0.9,
+      "maximum_component": 0.762866494640043,
+      "maximum_families": [
+        "temporal"
+      ],
+      "specialized_weighted_mean": 0.6274686484014876,
+      "specialized_families": [
+        "stylometric",
+        "metadata",
+        "temporal",
+        "behavioural",
+        "cross_platform"
+      ],
+      "specialized_weights": {
+        "stylometric": 0.2,
+        "metadata": 0.2,
+        "temporal": 0.2,
+        "behavioural": 0.2,
+        "cross_platform": 0.2
+      },
+      "family_scores": {
+        "stylometric": 0.5884153547960099,
+        "metadata": 0.6800258564964448,
+        "temporal": 0.762866494640043,
+        "behavioural": 0.3613485742411131,
+        "cross_platform": 0.7446869618338272,
+        "multimodal": 0.6991140642303433
+      }
+    },
+    {
+      "ili": 76.2866494640043,
+      "alpha": 1.0,
+      "maximum_component": 0.762866494640043,
+      "maximum_families": [
+        "temporal"
+      ],
+      "specialized_weighted_mean": 0.6274686484014876,
+      "specialized_families": [
+        "stylometric",
+        "metadata",
+        "temporal",
+        "behavioural",
+        "cross_platform"
+      ],
+      "specialized_weights": {
+        "stylometric": 0.2,
+        "metadata": 0.2,
+        "temporal": 0.2,
+        "behavioural": 0.2,
+        "cross_platform": 0.2
+      },
+      "family_scores": {
+        "stylometric": 0.5884153547960099,
+        "metadata": 0.6800258564964448,
+        "temporal": 0.762866494640043,
+        "behavioural": 0.3613485742411131,
+        "cross_platform": 0.7446869618338272,
+        "multimodal": 0.6991140642303433
+      }
+    }
+  ]
+}

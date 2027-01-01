@@ -1,0 +1,22 @@
+{
+  "method": "Pensa et al. pattern-preserving sequence k-anonymization \u2014 AMIPO adaptation",
+  "source": "Pattern-Preserving k-Anonymization of Sequences and its Application to Mobility Data Mining (2008)",
+  "comparison_class": "matched_adaptation_not_direct_reproduction",
+  "input": "/LOCAL_USER/Desktop/AMIPO/Version-2a/data/sequences/xsitetraj_gru.parquet",
+  "output": "/LOCAL_USER/Desktop/AMIPO/Version-2a/results/evaluation/published_baselines/behavioural_pensa_sequence_kanon/xsitetraj_pensa_protected.parquet",
+  "trajectories": 26913,
+  "training_trajectories": 18849,
+  "k_distinct_identities": 5,
+  "symbol_clusters": 32,
+  "patterns_checked": 84466,
+  "rare_patterns": 63439,
+  "rare_pattern_hits": 131109,
+  "events_suppressed": 249359,
+  "total_events": 2012556,
+  "event_suppression_fraction": 0.12390164546974097,
+  "limitations": [
+    "Event symbols are k-means quantizations of the eight-dimensional XSiteTraj feature vectors; the paper's original sequence representation is different.",
+    "Suppression replaces events with a frequent training centroid; it does not guarantee global sequence k-anonymity.",
+    "This is a matched adaptation and should be compared using the same temporal/behavioural attacker only where the evaluation unit is compatible."
+  ]
+}

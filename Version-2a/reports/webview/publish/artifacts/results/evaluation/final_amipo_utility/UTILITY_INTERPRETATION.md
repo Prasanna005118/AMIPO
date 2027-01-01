@@ -1,0 +1,1 @@
+# AMIPO utility report\n\nUtility is reported as separate protector-specific diagnostics. No single global utility score is calculated. See `utility_report.json` and `results/evaluation/phase8/phase8_utility_summary.csv`.\n

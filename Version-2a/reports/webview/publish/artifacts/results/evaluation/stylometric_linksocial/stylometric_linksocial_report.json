@@ -1,0 +1,156 @@
+{
+  "dataset": "LINKSOCIAL",
+  "task": "biography-only cross-platform same-identity verification",
+  "text_field": "bio",
+  "excluded_fields": [
+    "username",
+    "full_name",
+    "external_url",
+    "location",
+    "picture_url",
+    "bigrams",
+    "all precomputed 38 cross-platform features"
+  ],
+  "protocols": {
+    "baseline": {
+      "train": "original train bios",
+      "metrics": {
+        "validation": {
+          "n": 10431,
+          "threshold": -0.087452293528549,
+          "accuracy": 0.7153676541079474,
+          "balanced_accuracy": 0.7041990221455278,
+          "precision": 0.5611164581328201,
+          "recall": 0.6706931262582686,
+          "f1": 0.6110310493908031,
+          "confusion_matrix_tn_fp_fn_tp": [
+            5130,
+            1824,
+            1145,
+            2332
+          ],
+          "roc_auc": 0.7911988341315861,
+          "pr_auc_average_precision": 0.7286080015827919
+        },
+        "test": {
+          "n": 10440,
+          "threshold": -0.087452293528549,
+          "accuracy": 0.7306513409961686,
+          "balanced_accuracy": 0.7173850574712644,
+          "precision": 0.5825098814229249,
+          "recall": 0.6775862068965517,
+          "f1": 0.626461211477152,
+          "confusion_matrix_tn_fp_fn_tp": [
+            5270,
+            1690,
+            1122,
+            2358
+          ],
+          "roc_auc": 0.8006658326727442,
+          "pr_auc_average_precision": 0.7402355965573665
+        },
+        "threshold_selected_on": "validation"
+      }
+    },
+    "frozen": {
+      "model": "original-trained attacker",
+      "threshold": "original validation",
+      "metrics": {
+        "validation": {
+          "n": 10431,
+          "threshold": -0.087452293528549,
+          "accuracy": 0.7145048413383185,
+          "balanced_accuracy": 0.702401495542134,
+          "precision": 0.5603677715944835,
+          "recall": 0.6660914581535806,
+          "f1": 0.6086727989487516,
+          "confusion_matrix_tn_fp_fn_tp": [
+            5137,
+            1817,
+            1161,
+            2316
+          ],
+          "roc_auc": 0.7902260088048094,
+          "pr_auc_average_precision": 0.72748345069292
+        },
+        "test": {
+          "n": 10440,
+          "threshold": -0.087452293528549,
+          "accuracy": 0.7296934865900383,
+          "balanced_accuracy": 0.715948275862069,
+          "precision": 0.5814759782070332,
+          "recall": 0.674712643678161,
+          "f1": 0.62463421122639,
+          "confusion_matrix_tn_fp_fn_tp": [
+            5270,
+            1690,
+            1132,
+            2348
+          ],
+          "roc_auc": 0.7992991148104109,
+          "pr_auc_average_precision": 0.7379836127668826
+        }
+      }
+    },
+    "adaptive": {
+      "train": "protected train bios",
+      "metrics": {
+        "validation": {
+          "n": 10431,
+          "threshold": -0.12599083752327855,
+          "accuracy": 0.688716326334963,
+          "balanced_accuracy": 0.6984469370146678,
+          "precision": 0.5238095238095238,
+          "recall": 0.727638769053782,
+          "f1": 0.6091248344769472,
+          "confusion_matrix_tn_fp_fn_tp": [
+            4654,
+            2300,
+            947,
+            2530
+          ],
+          "roc_auc": 0.7902901965825136,
+          "pr_auc_average_precision": 0.7277481494286646
+        },
+        "test": {
+          "n": 10440,
+          "threshold": -0.12599083752327855,
+          "accuracy": 0.6975095785440613,
+          "balanced_accuracy": 0.7048132183908047,
+          "precision": 0.5339949324324325,
+          "recall": 0.7267241379310345,
+          "f1": 0.6156280428432327,
+          "confusion_matrix_tn_fp_fn_tp": [
+            4753,
+            2207,
+            951,
+            2529
+          ],
+          "roc_auc": 0.799398203197252,
+          "pr_auc_average_precision": 0.7381600445255276
+        },
+        "threshold_selected_on": "validation"
+      }
+    }
+  },
+  "alignment": {
+    "pair_count": 69561,
+    "pairs_by_split": {
+      "train": 48690,
+      "test": 10440,
+      "validation": 10431
+    },
+    "labels": {
+      "0": 46374,
+      "1": 23187
+    },
+    "exact_pair_manifest_verified": true,
+    "profile_population_and_order_verified": true
+  },
+  "attacker": {
+    "model": "StandardScaler + LinearSVC",
+    "features": "character/word TF-IDF cosine plus paired stylometric surface statistics",
+    "seed": 42,
+    "C": 1.0
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "method": "Jaiswal & Mower Provost adversarial multimodal representation learning \u2014 identity-privacy adaptation",
+  "source": "Privacy Enhanced Multimodal Neural Representations for Emotion Recognition, AAAI 2020",
+  "comparison_class": "matched_adaptation_not_direct_reproduction",
+  "input": "/LOCAL_USER/Desktop/AMIPO/Version-2a/data/multimodal/xsitetraj_features.parquet",
+  "output": "/LOCAL_USER/Desktop/AMIPO/Version-2a/results/evaluation/published_baselines/multimodal_jaiswal_adversarial_adaptation/multimodal_privacy_embeddings.parquet",
+  "model": "/LOCAL_USER/Desktop/AMIPO/Version-2a/results/evaluation/published_baselines/multimodal_jaiswal_adversarial_adaptation/model.pt",
+  "modalities": {
+    "temporal": [
+      "mean_inter_event_seconds",
+      "std_inter_event_seconds",
+      "min_inter_event_seconds",
+      "max_inter_event_seconds",
+      "hour_sin",
+      "hour_cos",
+      "hour_00",
+      "hour_01",
+      "hour_02",
+      "hour_03",
+      "hour_04",
+      "hour_05",
+      "hour_06",
+      "hour_07",
+      "hour_08",
+      "hour_09",
+      "hour_10",
+      "hour_11",
+      "hour_12",
+      "hour_13",
+      "hour_14",
+      "hour_15",
+      "hour_16",
+      "hour_17",
+      "hour_18",
+      "hour_19",
+      "hour_20",
+      "hour_21",
+      "hour_22",
+      "hour_23",
+      "weekday_0",
+      "weekday_1",
+      "weekday_2",
+      "weekday_3",
+      "weekday_4",
+      "weekday_5",
+      "weekday_6"
+    ],
+    "spatial": [
+      "unique_spatial_cells",
+      "spatial_entropy_bits",
+      "spatial_revisit_ratio",
+      "centroid_latitude_quantized",
+      "centroid_longitude_quantized"
+    ],
+    "mobility": [
+      "radius_of_gyration_km",
+      "total_path_distance_km",
+      "mean_step_distance_km",
+      "max_step_distance_km",
+      "cell_transition_count"
+    ],
+    "activity": [
+      "record_count",
+      "active_days",
+      "activity_span_days",
+      "records_per_active_day"
+    ]
+  },
+  "rows": 27607,
+  "train_rows": 19334,
+  "validation_rows": 4181,
+  "test_rows": 4092,
+  "training_identities": 14104,
+  "platform_classes": [
+    "facebook",
+    "foursquare",
+    "twitter"
+  ],
+  "representation_dimensions": 32,
+  "platform_utility_proxy": {
+    "train_accuracy": 0.7575773249198303,
+    "validation_accuracy": 0.7589093518297058,
+    "test_accuracy": 0.7380254154447703
+  },
+  "heldout_cross_platform_linkability_proxy": {
+    "original_representation_auc": 0.542865312447293,
+    "privacy_representation_auc": 0.4710770155169506,
+    "positive_negative_pair_count_each": 1232,
+    "original_average_precision": 0.5534152254362724,
+    "privacy_average_precision": 0.48255731343743474
+  },
+  "limitations": [
+    "The source paper's private attribute is gender and its utility task is emotion recognition; AMIPO replaces identity as private label and platform classification as a limited utility proxy.",
+    "The source paper uses different modality streams and datasets; this is a methodological adaptation, not reproduction.",
+    "Held-out identity-linkability uses cosine similarity on cross-platform pairs; it is a diagnostic proxy and must not be merged with LINKSOCIAL MAP/MRR or binary pair-classification metrics.",
+    "Adversarial identity classifier is trained on training identities; test identities are unseen and assessed by open-set pair similarity.",
+    "Rows without features in all selected modality blocks are imputed using training-set medians."
+  ]
+}

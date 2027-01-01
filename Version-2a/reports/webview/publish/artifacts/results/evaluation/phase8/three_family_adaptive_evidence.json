@@ -1,0 +1,254 @@
+{
+  "title": "AMIPO three-family adaptive evidence integration",
+  "source_full_experiment": "results/pipeline_runs/full_experiment_20261229_165458/run_manifest.json",
+  "source_full_experiment_status": "completed",
+  "experiment_run_id": "20261229_165458",
+  "important_scope_note": "This report integrates existing experiments. It does not rerun models or protectors. The three families use task-specific datasets and metrics; this is not a single common-task benchmark.",
+  "families": {
+    "stylometric": {
+      "status": "completed_matched_adaptive",
+      "dataset": "LINKSOCIAL",
+      "task": "biography-only cross-platform same-identity verification",
+      "text_field": "bio",
+      "attacker": {
+        "model": "StandardScaler + LinearSVC",
+        "features": "character/word TF-IDF cosine plus paired stylometric surface statistics",
+        "seed": 42,
+        "C": 1.0
+      },
+      "alignment": {
+        "pair_count": 69561,
+        "pairs_by_split": {
+          "train": 48690,
+          "test": 10440,
+          "validation": 10431
+        },
+        "labels": {
+          "0": 46374,
+          "1": 23187
+        },
+        "exact_pair_manifest_verified": true,
+        "profile_population_and_order_verified": true
+      },
+      "protection": {
+        "name": "fasp_v2_2_lexpanded_ppdb",
+        "profiles_total": 23187,
+        "profiles_changed": 3333,
+        "profiles_unchanged": 19854,
+        "changed_profile_rate": 0.1437443395005822,
+        "non_bio_columns_unchanged": true
+      },
+      "baseline_test": {
+        "n": 10440,
+        "threshold": -0.087452293528549,
+        "accuracy": 0.7306513409961686,
+        "balanced_accuracy": 0.7173850574712644,
+        "precision": 0.5825098814229249,
+        "recall": 0.6775862068965517,
+        "f1": 0.626461211477152,
+        "confusion_matrix_tn_fp_fn_tp": [
+          5270,
+          1690,
+          1122,
+          2358
+        ],
+        "roc_auc": 0.8006658326727442,
+        "pr_auc_average_precision": 0.7402355965573665
+      },
+      "frozen_protected_test": {
+        "n": 10440,
+        "threshold": -0.087452293528549,
+        "accuracy": 0.7296934865900383,
+        "balanced_accuracy": 0.715948275862069,
+        "precision": 0.5814759782070332,
+        "recall": 0.674712643678161,
+        "f1": 0.62463421122639,
+        "confusion_matrix_tn_fp_fn_tp": [
+          5270,
+          1690,
+          1132,
+          2348
+        ],
+        "roc_auc": 0.7992991148104109,
+        "pr_auc_average_precision": 0.7379836127668826
+      },
+      "adaptive_protected_test": {
+        "n": 10440,
+        "threshold": -0.12599083752327855,
+        "accuracy": 0.6975095785440613,
+        "balanced_accuracy": 0.7048132183908047,
+        "precision": 0.5339949324324325,
+        "recall": 0.7267241379310345,
+        "f1": 0.6156280428432327,
+        "confusion_matrix_tn_fp_fn_tp": [
+          4753,
+          2207,
+          951,
+          2529
+        ],
+        "roc_auc": 0.799398203197252,
+        "pr_auc_average_precision": 0.7381600445255276
+      },
+      "adaptive_delta_f1": -0.010833168633919255,
+      "adaptive_delta_roc_auc": -0.0012676294754921935,
+      "protocol": "Same LINKSOCIAL biography-only pair task and fixed pair manifest. Baseline and protected attackers independently fit on original/protected train biographies; thresholds selected on corresponding validation split.",
+      "qualification": "The evaluator retains all 23,187 profiles for exact alignment, but the FASP protector changed only the fraction reported in changed_profile_rate. This is not a matched PAN20/Discord protected comparison.",
+      "sources": [
+        "results/evaluation/stylometric_linksocial/stylometric_linksocial_report.json",
+        "results/protectors/research/fasp_v2_2_lexpanded_ppdb/run_manifest.json",
+        "LINKSOCIAL stylometric protected evaluation"
+      ]
+    },
+    "metadata": {
+      "status": "completed_adaptive_training_and_evaluation",
+      "dataset": "metadata_v2",
+      "seeds": [
+        11,
+        22,
+        33,
+        44,
+        55
+      ],
+      "epsilons_per_feature": [
+        0.5,
+        1.0,
+        2.0
+      ],
+      "models_retrained_per_arm": [
+        "catboost",
+        "logistic_regression",
+        "random_forest"
+      ],
+      "trained_model_artifacts_verified": 60,
+      "upstream_training": {
+        "stage": "five-seed FA-LDP sweep",
+        "status": "completed",
+        "outputs_validated": 15,
+        "training_script": "scripts/run_metadata_fa_ldp.py",
+        "training_script_performs_fit_and_saves_models": true
+      },
+      "evaluation_stage": {
+        "stage": "metadata FA-LDP adaptive evaluation",
+        "status": "completed",
+        "loads_saved_models_without_refitting": true,
+        "historical_report_attacker_training_flag": false,
+        "flag_interpretation": "false describes the evaluation script itself; it loads trained models. The completed upstream sweep trained separate original/protected models."
+      },
+      "summary_by_epsilon": [
+        {
+          "epsilon_per_feature": "0.5",
+          "n_seeds": 5,
+          "baseline_normalized_leakage_mean": 0.6800258564964448,
+          "protected_normalized_leakage_mean": 0.05650339379807449,
+          "delta_protected_minus_baseline_mean": -0.6235224626983702,
+          "delta_sd_across_seeds": 0.12175345321630211,
+          "seeds_with_lower_protected_leakage": 5
+        },
+        {
+          "epsilon_per_feature": "1",
+          "n_seeds": 5,
+          "baseline_normalized_leakage_mean": 0.6800258564964448,
+          "protected_normalized_leakage_mean": 0.24489348247660275,
+          "delta_protected_minus_baseline_mean": -0.43513237401984206,
+          "delta_sd_across_seeds": 0.1339653193614942,
+          "seeds_with_lower_protected_leakage": 5
+        },
+        {
+          "epsilon_per_feature": "2",
+          "n_seeds": 5,
+          "baseline_normalized_leakage_mean": 0.6800258564964448,
+          "protected_normalized_leakage_mean": 0.330689617110548,
+          "delta_protected_minus_baseline_mean": -0.34933623938589675,
+          "delta_sd_across_seeds": 0.1746968733824825,
+          "seeds_with_lower_protected_leakage": 5
+        }
+      ],
+      "protocol": "For each seed and arm, models are fitted on that arm's training partition; validation selects the model independently per arm; test is evaluated once. Original/protected pair IDs, splits, labels and identity evidence are checked.",
+      "qualification": "Five seeds share the same underlying dataset and split and therefore represent run/perturbation variability, not five independent populations. Epsilon is per feature; the accounting is not certified user-level differential privacy.",
+      "sources": [
+        "scripts/run_metadata_fa_ldp.py",
+        "results/evaluation/phase8/metadata_fa_ldp_adaptive/metadata_adaptive_report.json",
+        "results/evaluation/phase8/metadata_fa_ldp_adaptive/metadata_adaptive_summary.csv"
+      ]
+    },
+    "temporal": {
+      "status": "completed_five_seed_adaptive_gru",
+      "dataset": "/LOCAL_USER/Desktop/AMIPO/Version-2a/data/sequences/xsitetraj_gru.parquet",
+      "protector_root": "/LOCAL_USER/Desktop/AMIPO/Version-2a/results/protectors/research/temporal/matp_v3",
+      "attacker": "SiameseGRU(input_size=8, hidden=48)",
+      "seeds": [
+        42,
+        123,
+        2026,
+        7,
+        99
+      ],
+      "epochs": 12,
+      "profiles": {
+        "mild": {
+          "n_seeds": 5,
+          "baseline_test_f1_mean": 0.8527114848646585,
+          "protected_test_f1_mean": 0.8559405195485208,
+          "delta_test_f1_protected_minus_baseline": 0.003229034683862331,
+          "baseline_test_roc_auc_mean": 0.9183044279178614,
+          "protected_test_roc_auc_mean": 0.9220878046466521,
+          "delta_test_roc_auc_protected_minus_baseline": 0.003783376728790655,
+          "n_test_pairs_per_seed": 2464
+        },
+        "moderate": {
+          "n_seeds": 5,
+          "baseline_test_f1_mean": 0.8527114848646585,
+          "protected_test_f1_mean": 0.8555771403020355,
+          "delta_test_f1_protected_minus_baseline": 0.00286565543737709,
+          "baseline_test_roc_auc_mean": 0.9183044279178614,
+          "protected_test_roc_auc_mean": 0.9201736169674481,
+          "delta_test_roc_auc_protected_minus_baseline": 0.0018691890495867946,
+          "n_test_pairs_per_seed": 2464
+        },
+        "strong": {
+          "n_seeds": 5,
+          "baseline_test_f1_mean": 0.8527114848646585,
+          "protected_test_f1_mean": 0.8493825376411201,
+          "delta_test_f1_protected_minus_baseline": -0.003328947223538359,
+          "baseline_test_roc_auc_mean": 0.9183044279178614,
+          "protected_test_roc_auc_mean": 0.9188688543599257,
+          "delta_test_roc_auc_protected_minus_baseline": 0.0005644264420644251,
+          "n_test_pairs_per_seed": 2464
+        }
+      },
+      "protocol": "Baseline and each protected profile independently train the same Siamese-GRU attacker on their corresponding train sequences, using identical per-seed pair indices; validation selects model state and test evaluates the held-out pairs.",
+      "qualification": "MATP-v3 GRU is distinct from the legacy AR(1) paired timestamp-fingerprint evaluation. The current results show negligible or no reduction in adaptive attacker performance; do not claim effective temporal unlinkability.",
+      "sources": [
+        "results/evaluation/temporal_matp_v3_gru/multi_profile_comparison.json",
+        "results/evaluation/temporal_matp_v3_gru/aggregate_metrics.csv",
+        "MATP-v3 five-seed paired GRU evaluation"
+      ]
+    }
+  },
+  "completed_stage_provenance": {
+    "five-seed FA-LDP sweep": {
+      "status": "completed",
+      "started_at_utc": "2026-12-29T11:57:37.138330+00:00",
+      "finished_at_utc": "2026-12-29T11:58:01.257147+00:00",
+      "duration_seconds": 24.109
+    },
+    "LINKSOCIAL stylometric protected evaluation": {
+      "status": "completed",
+      "started_at_utc": "2026-12-29T11:58:01.257503+00:00",
+      "finished_at_utc": "2026-12-29T11:59:19.478888+00:00",
+      "duration_seconds": 78.212
+    },
+    "metadata FA-LDP adaptive evaluation": {
+      "status": "completed",
+      "started_at_utc": "2026-12-29T12:02:10.287474+00:00",
+      "finished_at_utc": "2026-12-29T12:03:22.539019+00:00",
+      "duration_seconds": 72.242
+    },
+    "MATP-v3 five-seed paired GRU evaluation": {
+      "status": "completed",
+      "started_at_utc": "2026-12-29T12:39:01.878344+00:00",
+      "finished_at_utc": "2026-12-29T13:10:19.517629+00:00",
+      "duration_seconds": 1877.638
+    }
+  }
+}
