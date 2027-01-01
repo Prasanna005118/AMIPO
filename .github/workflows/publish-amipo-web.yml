@@ -1,0 +1,168 @@
+name: Publish AMIPO research data to AMIPO-Web
+
+on:
+  push:
+    branches:
+      - main
+  workflow_dispatch:
+
+# Serialize publication runs so two source updates cannot race while syncing
+# the generated bundle into the website repository.
+concurrency:
+  group: amipo-web-publication
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  publish:
+    name: Export, validate and publish research bundle
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+
+    steps:
+      - name: Check out AMIPO source repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: true
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: false
+
+      - name: Generate the publication bundle
+        run: |
+          python Version-2a/scripts/export_amipo_research_portal.py \
+            --project-root Version-2a \
+            --strict
+
+      - name: Validate the generated publication bundle
+        run: |
+          python Version-2a/scripts/export_amipo_research_portal.py \
+            --project-root Version-2a \
+            --check \
+            --strict
+
+          test -s Version-2a/reports/webview/publish/amipo-research.json
+          test -s Version-2a/reports/webview/publish/amipo-research.schema.json
+          test -s Version-2a/reports/webview/publish/artifact-manifest.json
+          python - <<'PY'
+          import json
+          from pathlib import Path
+
+          root = Path("Version-2a/reports/webview/publish")
+          data = json.loads((root / "amipo-research.json").read_text(encoding="utf-8"))
+          manifest = json.loads((root / "artifact-manifest.json").read_text(encoding="utf-8"))
+
+          if data.get("publication_status") == "blocked":
+              raise SystemExit("Publication blocked by exporter diagnostics.")
+          if not isinstance(manifest.get("artifacts"), list):
+              raise SystemExit("Artifact manifest is missing its artifacts array.")
+
+          for item in manifest["artifacts"]:
+              rel = item.get("public_path")
+              if not rel or not (root / rel).is_file():
+                  raise SystemExit(f"Missing published artifact: {rel!r}")
+
+          print(
+              f"Validated {len(manifest['artifacts'])} published artifacts; "
+              f"status={data.get('publication_status')}"
+          )
+          PY
+
+      - name: Commit refreshed bundle to AMIPO
+        id: source_bundle
+        env:
+          SOURCE_SHA: ${{ github.sha }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          git add -A -- Version-2a/reports/webview/publish
+
+          if git diff --cached --quiet; then
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+            echo "The committed publication bundle is already current."
+          else
+            git commit -m "Publish AMIPO research bundle [skip ci]"
+            git push origin HEAD:main
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Check out AMIPO-Web
+        uses: actions/checkout@v4
+        with:
+          repository: Prasanna005118/AMIPO-Web
+          ref: main
+          path: amipo-web
+          token: ${{ secrets.AMIPO_WEB_SYNC_TOKEN }}
+          persist-credentials: true
+          fetch-depth: 0
+
+      - name: Synchronise the complete publication bundle
+        run: |
+          SOURCE="Version-2a/reports/webview/publish"
+          DEST="amipo-web/public/data/amipo"
+
+          test -d "$SOURCE"
+          test -s "$SOURCE/amipo-research.json"
+          test -s "$SOURCE/artifact-manifest.json"
+
+          mkdir -p "amipo-web/public/data"
+
+          # The destination is a dedicated generated-data directory.
+          # Refuse symlinks so --delete cannot follow an unexpected path.
+          if [ -L "$DEST" ]; then
+            echo "Refusing to sync into a symlink: $DEST" >&2
+            exit 1
+          fi
+
+          mkdir -p "$DEST"
+          rsync -a --delete --delay-updates "$SOURCE/" "$DEST/"
+
+          # Confirm that the copied manifest and every listed artifact exist.
+          python - <<'PY'
+          import json
+          from pathlib import Path
+
+          root = Path("amipo-web/public/data/amipo")
+          data = json.loads((root / "amipo-research.json").read_text(encoding="utf-8"))
+          manifest = json.loads((root / "artifact-manifest.json").read_text(encoding="utf-8"))
+
+          if data.get("publication_status") == "blocked":
+              raise SystemExit("Refusing to publish a blocked bundle.")
+
+          for item in manifest.get("artifacts", []):
+              rel = item.get("public_path")
+              if not rel or not (root / rel).is_file():
+                  raise SystemExit(f"Copied artifact is missing: {rel!r}")
+
+          print(f"Website bundle contains {len(manifest.get('artifacts', []))} artifacts.")
+          PY
+
+      - name: Commit and push AMIPO-Web data
+        working-directory: amipo-web
+        env:
+          SOURCE_SHA: ${{ github.sha }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          git add -A -- public/data/amipo
+
+          if git diff --cached --quiet; then
+            echo "AMIPO-Web already contains the current publication bundle."
+            exit 0
+          fi
+
+          git commit -m "Sync AMIPO research data from ${SOURCE_SHA:0:12}"
+
+          # Rebase onto any website commits that arrived during the sync.
+          # If there is a genuine conflict, fail safely instead of force-pushing.
+          git fetch origin main
+          git rebase origin/main
+          git push origin HEAD:main
