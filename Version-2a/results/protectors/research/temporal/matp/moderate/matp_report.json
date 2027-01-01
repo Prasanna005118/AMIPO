@@ -1,0 +1,69 @@
+{
+  "protector": "MATP",
+  "profile": "moderate",
+  "seed": 20261228,
+  "source": "/home/primary-user/Desktop/AMIPO/Version-2a/data/sequences/xsitetraj_gru.parquet",
+  "output": "/home/primary-user/Desktop/AMIPO/Version-2a/results/protectors/research/temporal/matp/moderate/xsitetraj_matp_features.parquet",
+  "configuration": {
+    "fidelity": 1.2,
+    "transition_weight": 0.7,
+    "phase_days": 7,
+    "phase_hours": 3
+  },
+  "fit_protocol": "Platform-specific quantile gap states and Markov transitions fit exclusively on split=train sequences.",
+  "sequence_count": 26913,
+  "event_count": 2012556,
+  "changed_sequences": 26913,
+  "max_spatial_feature_delta": 0.0,
+  "timestamp_order_violations": 0,
+  "platform_models": {
+    "foursquare": {
+      "training_sequences": 5783,
+      "training_gaps": 155787,
+      "states": 8
+    },
+    "twitter": {
+      "training_sequences": 8065,
+      "training_gaps": 1030345,
+      "states": 8
+    },
+    "facebook": {
+      "training_sequences": 5001,
+      "training_gaps": 214764,
+      "states": 8
+    }
+  },
+  "utility_mean": {
+    "gap_wasserstein_seconds": 2545262.362267727,
+    "hour_js_divergence": 0.5143038838964574,
+    "weekday_js_divergence": 0.2699316896574584,
+    "duration_ratio": 10.904115068351109
+  },
+  "utility_median": {
+    "gap_wasserstein_seconds": 1369069.48051948,
+    "hour_js_divergence": 0.5154075635382528,
+    "weekday_js_divergence": 0.24111844516642553,
+    "duration_ratio": 0.7543875936054748
+  },
+  "utility_by_split": {
+    "validation": {
+      "gap_wasserstein_seconds": 2552797.7728300407,
+      "hour_js_divergence": 0.5183842272021896,
+      "weekday_js_divergence": 0.27273764132185063,
+      "duration_ratio": 22.837771740850982
+    },
+    "train": {
+      "gap_wasserstein_seconds": 2536330.591783925,
+      "hour_js_divergence": 0.5129203100827586,
+      "weekday_js_divergence": 0.2689098148027131,
+      "duration_ratio": 10.323822589284543
+    },
+    "test": {
+      "gap_wasserstein_seconds": 2579871.0972071667,
+      "hour_js_divergence": 0.5166668377701272,
+      "weekday_js_divergence": 0.27189066721904115,
+      "duration_ratio": 1.374491803983022
+    }
+  },
+  "warning": "MATP is an experimental stochastic perturbation heuristic. It has no formal differential-privacy guarantee."
+}

@@ -1,7 +1,7 @@
 # AMIPO Phase 8 Evaluation
 
-- Generated: 2026-12-29T13:10:19.763839+00:00
-- Protectors were executed earlier in this full pipeline; this step only computes diagnostics.
+- Generated: 2026-12-29T20:09:38.772857+00:00
+- Existing protectors were not rerun.
 - Baseline artifacts were not modified.
 
 ## Utility diagnostics

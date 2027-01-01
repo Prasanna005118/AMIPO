@@ -1,0 +1,4 @@
+AMIPO | mode=dry-run | run=20270101_180021
+[SAFEGUARD] research_protectors: protection stage requires --allow-protector-reruns
+Manifest: results/pipeline_runs/run_20270101_180021_manifest.json
+Final status: dry_run_complete

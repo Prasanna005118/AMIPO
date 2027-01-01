@@ -1,0 +1,44 @@
+{
+  "protector": "Unrestricted Identity Compartmentalization",
+  "policy_key": "000000111111111111",
+  "platform_order": [
+    "googleplus",
+    "instagram",
+    "twitter"
+  ],
+  "attribute_order": [
+    "username",
+    "full_name",
+    "bio",
+    "location",
+    "external_url",
+    "picture_url"
+  ],
+  "policy": {
+    "googleplus": {
+      "username": false,
+      "full_name": false,
+      "bio": false,
+      "location": false,
+      "external_url": false,
+      "picture_url": false
+    },
+    "instagram": {
+      "username": true,
+      "full_name": true,
+      "bio": true,
+      "location": true,
+      "external_url": true,
+      "picture_url": true
+    },
+    "twitter": {
+      "username": true,
+      "full_name": true,
+      "bio": true,
+      "location": true,
+      "external_url": true,
+      "picture_url": true
+    }
+  },
+  "selection": "Previously selected IC finalist; no policy search in this runner."
+}

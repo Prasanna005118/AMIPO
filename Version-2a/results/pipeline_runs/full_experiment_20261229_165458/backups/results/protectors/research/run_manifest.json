@@ -1,0 +1,84 @@
+{
+  "created_at_utc": "2026-12-29T10:51:30.867798+00:00",
+  "project_root": "/home/primary-user/Desktop/AMIPO/Version-2a",
+  "runs": {
+    "metadata": {
+      "status": "success",
+      "output": "/home/primary-user/Desktop/AMIPO/Version-2a/results/protectors/research/metadata/metadata_v2_protected.csv",
+      "rows": 383,
+      "epsilon_numeric_per_field": 1.0,
+      "epsilon_categorical_per_field": 1.0
+    },
+    "temporal": {
+      "status": "success",
+      "output": "/home/primary-user/Desktop/AMIPO/Version-2a/results/protectors/research/temporal/xsitetraj_gru_temporal_protected.parquet",
+      "sequences": 26913,
+      "sequences_perturbed": 26913,
+      "note": "AR(1) timestamp perturbation applied independently to each user-platform sequence."
+    },
+    "behavioral": {
+      "status": "success",
+      "output": "/home/primary-user/Desktop/AMIPO/Version-2a/results/protectors/research/behavioral/xsitetraj_gru_behavioral_protected.parquet",
+      "sequences": 26913,
+      "sequences_transformed": 26913,
+      "empty_sequences": 0,
+      "dimensions": 8,
+      "note": "Moment-preserving feature perturbation; not differential privacy. Configure semantic bounds per dimension."
+    },
+    "cross_platform": {
+      "status": "success",
+      "profile_output": "/home/primary-user/Desktop/AMIPO/Version-2a/results/protectors/research/cross_platform/linksocial_profiles_ic_protected.parquet",
+      "pair_feature_output": "/home/primary-user/Desktop/AMIPO/Version-2a/results/protectors/research/cross_platform/linksocial_pair_features_ic_protected.parquet",
+      "policy_output": "/home/primary-user/Desktop/AMIPO/Version-2a/results/protectors/research/cross_platform/identity_compartmentalization_policy.json",
+      "profiles": 23187,
+      "pairs": 69561,
+      "features": 38,
+      "policy_key": "000000111111111111",
+      "policy": {
+        "googleplus": {
+          "username": false,
+          "full_name": false,
+          "bio": false,
+          "location": false,
+          "external_url": false,
+          "picture_url": false
+        },
+        "instagram": {
+          "username": true,
+          "full_name": true,
+          "bio": true,
+          "location": true,
+          "external_url": true,
+          "picture_url": true
+        },
+        "twitter": {
+          "username": true,
+          "full_name": true,
+          "bio": true,
+          "location": true,
+          "external_url": true,
+          "picture_url": true
+        }
+      },
+      "note": "Applies the previously selected Unrestricted IC policy to LINKSOCIAL; fixed identities, pairs, labels, and splits are retained."
+    },
+    "multimodal": {
+      "status": "success",
+      "output": "/home/primary-user/Desktop/AMIPO/Version-2a/results/protectors/research/multimodal/xsitetraj_multimodal_representations_protected.parquet",
+      "rows": 27607,
+      "modality_dims": {
+        "temporal": 37,
+        "spatial": 5,
+        "mobility": 5,
+        "activity": 4
+      },
+      "note": "Availability masks are used in fusion; identity_links/evidence are not model inputs."
+    }
+  },
+  "text_protector": {
+    "status": "reused_existing",
+    "implementation": "protectors/research/fasp_v2_1.py",
+    "backend": "Lexpanded-PPDB",
+    "output": "results/protectors/research/fasp_v2_2_lexpanded_ppdb/linksocial_profiles_protected.parquet"
+  }
+}

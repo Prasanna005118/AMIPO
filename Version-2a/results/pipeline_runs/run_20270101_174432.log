@@ -1,0 +1,4 @@
+AMIPO | mode=dry-run | run=20270101_174432
+[SAFEGUARD] metadata_fa_ldp_adaptive: existing outputs detected; rerun with --force only after backing them up: ['results/evaluation/phase8/metadata_fa_ldp_adaptive/metadata_adaptive_per_seed.csv', 'results/evaluation/phase8/metadata_fa_ldp_adaptive/metadata_adaptive_paired_deltas.csv', 'results/evaluation/phase8/metadata_fa_ldp_adaptive/metadata_adaptive_summary.csv', 'results/evaluation/phase8/metadata_fa_ldp_adaptive/metadata_adaptive_report.json']
+Manifest: results/pipeline_runs/run_20270101_174432_manifest.json
+Final status: dry_run_complete
