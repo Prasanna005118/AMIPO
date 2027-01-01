@@ -170,6 +170,8 @@
         "results/protectors/research/metadata_fa_ldp/repeats/seed_55/fa_ldp_eps_2/metadata_v2_protected.csv"
       ],
       "outputs": [
+        "results/evaluation/phase8/metadata_fa_ldp_adaptive/metadata_adaptive_per_seed.csv",
+        "results/evaluation/phase8/metadata_fa_ldp_adaptive/metadata_adaptive_paired_deltas.csv",
         "results/evaluation/phase8/metadata_fa_ldp_adaptive/metadata_adaptive_summary.csv",
         "results/evaluation/phase8/metadata_fa_ldp_adaptive/metadata_adaptive_report.json"
       ],
@@ -246,7 +248,10 @@
         "results/evaluation/phase8/attackers/multimodal/multimodal_protected_test_predictions.parquet"
       ],
       "outputs": [
-        "results/evaluation/phase8/ili_full/ili_scenario_comparison.csv"
+        "results/evaluation/phase8/ili_full_custom_min/ili_scenario_comparison.csv",
+        "results/evaluation/phase8/ili_full_custom_min/ili_alpha_sensitivity_all.csv",
+        "results/evaluation/phase8/ili_full_custom_min/ili_methodology.json",
+        "results/evaluation/phase8/ili_full_custom_min/FINAL_AMIPO_ILI_RESULTS.md"
       ],
       "depends_on": [
         "metadata_fa_ldp_adaptive",

@@ -10,7 +10,6 @@ from pathlib import Path
 from typing import Any
 
 ROOT = Path(__file__).resolve().parents[1]
-CONFIG = ROOT / "config" / "amipo_pipeline.json"
 
 def sha256(path: Path) -> str | None:
     if not path.is_file(): return None
@@ -19,8 +18,16 @@ def sha256(path: Path) -> str | None:
         for block in iter(lambda:f.read(1024*1024),b""): h.update(block)
     return h.hexdigest()
 
-def load_config():
-    cfg=json.loads(CONFIG.read_text(encoding="utf-8"))
+def load_config(config_path: Path):
+    cfg=json.loads(config_path.read_text(encoding="utf-8"))
+    if not isinstance(cfg.get("stages"), list):
+        raise ValueError(f"{config_path}: expected a stages list.")
+    for stage in cfg["stages"]:
+        if not all(k in stage for k in ("id", "group", "enabled")):
+            raise ValueError(
+                f"{config_path}: stage {stage.get('id', '<unknown>')} lacks "
+                "runner schema fields id/group/enabled; incompatible config."
+            )
     ids=[s["id"] for s in cfg.get("stages",[])]
     if len(ids)!=len(set(ids)): raise ValueError("Duplicate stage IDs in pipeline config.")
     return cfg
@@ -28,18 +35,18 @@ def load_config():
 def expand_command(command):
     return [sys.executable if x=="{python}" else x for x in command]
 
-def stage_files(stage):
+def stage_files(stage, config_rel):
     files=set(stage.get("requires",[]))
     command=stage.get("command",[])
     for token in command:
         if isinstance(token,str) and token.endswith((".py",".yaml",".yml",".json")) and not token.startswith("{"):
             candidate=ROOT/token
             if candidate.exists(): files.add(token)
-    files.add("config/amipo_pipeline.json")
+    files.add(config_rel)
     return sorted(files)
 
-def fingerprint(stage):
-    return {p:sha256(ROOT/p) for p in stage_files(stage)}
+def fingerprint(stage, config_rel):
+    return {p:sha256(ROOT/p) for p in stage_files(stage, config_rel)}
 
 def topo(stages, selected_ids):
     byid={s["id"]:s for s in stages}
@@ -64,6 +71,7 @@ def latest_manifest(log_dir):
 
 def main():
     ap=argparse.ArgumentParser()
+    ap.add_argument("--config",default="config/amipo_pipeline.json",help="Runner-schema pipeline JSON, relative to project root.")
     ap.add_argument("--mode",choices=["dry-run","full","resume","evaluate"],default="dry-run")
     ap.add_argument("--only",action="append")
     ap.add_argument("--force",action="store_true")
@@ -73,7 +81,11 @@ def main():
     ap.add_argument("--allow-attacker-training",action="store_true",
                     help="Explicitly permit enabled attacker-training stages to execute.")
     args=ap.parse_args()
-    cfg=load_config(); stages=cfg["stages"]; byid={s["id"]:s for s in stages}
+    config_rel=str(Path(args.config))
+    config_path=(ROOT/config_rel).resolve()
+    if ROOT.resolve() not in config_path.parents or not config_path.is_file():
+        raise SystemExit(f"Invalid or missing pipeline config: {args.config}")
+    cfg=load_config(config_path); stages=cfg["stages"]; byid={s["id"]:s for s in stages}
     if args.only:
         unknown=set(args.only)-set(byid)
         if unknown: raise SystemExit(f"Unknown stage IDs: {sorted(unknown)}")
@@ -99,6 +111,8 @@ def main():
     failures=0
     for stage in selected:
         sid=stage["id"]; cmd=expand_command(stage.get("command",[]))
+        if args.force and "scripts/run_research_protectors.py" in cmd and "--force" not in cmd:
+            cmd.append("--force")
         required=stage.get("requires",[]); outputs=stage.get("outputs",[])
         missing=[x for x in required if not (ROOT/x).exists()]
         dep_errors=[]
@@ -113,7 +127,7 @@ def main():
                     dep_errors.append(dep)
             elif dep_stage.get("enabled",True) and dep not in {x["id"] for x in manifest["stages"]}:
                 dep_errors.append(dep)
-        input_hashes=fingerprint(stage)
+        input_hashes=fingerprint(stage, config_rel)
         output_hashes={x:sha256(ROOT/x) for x in outputs}
         entry={"id":sid,"group":stage.get("group"),"command":cmd,"requires":required,
                "outputs":outputs,"input_sha256":input_hashes,"output_sha256_before":output_hashes}

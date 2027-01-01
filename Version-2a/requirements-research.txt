@@ -1,0 +1,12 @@
+numpy
+pandas
+pyarrow
+PyYAML
+scikit-learn
+scipy
+torch
+catboost
+hmmlearn
+nltk
+transformers
+joblib

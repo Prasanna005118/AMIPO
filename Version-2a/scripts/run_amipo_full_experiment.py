@@ -35,44 +35,67 @@ def utc_now():
 
 
 def write_manifest(path: Path, manifest: dict):
+    """Atomically replace a run manifest so interruption cannot truncate it."""
     path.parent.mkdir(parents=True, exist_ok=True)
-    path.write_text(json.dumps(manifest, indent=2, default=str), encoding="utf-8")
+    temporary = path.with_name(path.name + ".tmp")
+    temporary.write_text(json.dumps(manifest, indent=2, default=str), encoding="utf-8")
+    temporary.replace(path)
+
+
+def output_exists(path) -> bool:
+    """Expected outputs may be files or directories."""
+    return Path(path).exists()
 
 
 def run_stage(manifest, manifest_path, name, fn, *, resume=False, expected_outputs=()):
-    # On resume, trust a previously completed stage only when its declared
-    # artifacts are still present. Stages with no stable single-file contract
-    # are trusted from their completed manifest record.
+    expected_outputs = tuple(Path(p) for p in expected_outputs)
     previous = next((r for r in reversed(manifest.get("stages", []))
                      if r.get("name") == name), None)
+
     if resume and previous and previous.get("status") == "completed":
-        missing = [str(p) for p in expected_outputs if not Path(p).is_file()]
+        missing = [str(p) for p in expected_outputs if not output_exists(p)]
         if not missing:
             print(f"[RESUME-SKIP] {name}: previously completed; outputs validated.", flush=True)
             return previous
-        print(f"[RESUME-RERUN] {name}: completed record has missing outputs:\n  " +
-              "\n  ".join(missing), flush=True)
+        remaining = [str(p) for p in expected_outputs if output_exists(p)]
+        if remaining:
+            raise FileExistsError(
+                f"Cannot safely rerun {name}: some outputs remain while others are missing. "
+                "Back up/reconcile this stage's outputs manually before resuming. Existing:\n  "
+                + "\n  ".join(remaining)
+            )
+        print(f"[RESUME-RERUN] {name}: completed record has no remaining outputs; rerunning.", flush=True)
 
-    # A stage may have failed in the orchestrator even though it was completed
-    # manually afterward (the metadata FA-LDP evaluation in this project is an
-    # example). Recover it as completed only when every declared artifact exists
-    # and was modified after the failed attempt ended.
     if resume and previous and previous.get("status") == "failed" and expected_outputs:
-        outputs = [Path(p) for p in expected_outputs]
+        existing = [p for p in expected_outputs if output_exists(p)]
         finished = previous.get("finished_at_utc")
         try:
             failed_at = datetime.fromisoformat(finished).timestamp()
         except (TypeError, ValueError):
             failed_at = float("inf")
-        if all(p.is_file() and p.stat().st_mtime >= failed_at for p in outputs):
+        if len(existing) == len(expected_outputs) and all(p.stat().st_mtime >= failed_at for p in expected_outputs):
             recovered = {"name": name, "started_at_utc": utc_now(),
                          "finished_at_utc": utc_now(), "status": "completed",
                          "recovered_from_external_completion": True,
-                         "verified_outputs": [str(p) for p in outputs]}
+                         "verified_outputs": [str(p) for p in expected_outputs]}
             manifest.setdefault("stages", []).append(recovered)
             write_manifest(manifest_path, manifest)
             print(f"[RESUME-SKIP] {name}: all outputs were produced after the recorded failure.", flush=True)
             return recovered
+        if existing:
+            raise FileExistsError(
+                f"Cannot safely rerun failed stage {name}: partial or older outputs already exist. "
+                "Back them up and verify them before resuming. Existing:\n  "
+                + "\n  ".join(str(p) for p in existing)
+            )
+
+    if resume and (not previous or previous.get("status") not in {"completed", "failed"}):
+        existing = [str(p) for p in expected_outputs if output_exists(p)]
+        if existing:
+            raise FileExistsError(
+                f"Cannot safely start/resume {name}: declared outputs already exist. "
+                "Back them up and verify them before resuming:\n  " + "\n  ".join(existing)
+            )
 
     record = {"name": name, "started_at_utc": utc_now(), "status": "running",
               "resumed": bool(resume)}
@@ -84,7 +107,7 @@ def run_stage(manifest, manifest_path, name, fn, *, resume=False, expected_outpu
     try:
         details = fn() or {}
         record.update(details)
-        missing = [str(p) for p in expected_outputs if not Path(p).is_file()]
+        missing = [str(p) for p in expected_outputs if not output_exists(p)]
         if missing:
             raise FileNotFoundError("Stage did not produce required outputs:\n  " + "\n  ".join(missing))
         record["status"] = "completed"
@@ -176,6 +199,7 @@ def backup_existing_outputs(run_dir: Path, fresh: bool):
         "results/protectors/research/behavioral",
         "results/protectors/research/cross_platform",
         "results/protectors/research/multimodal",
+        "results/protectors/research/run_manifest.json",
     ]
     existing = [ROOT / rel for rel in targets if (ROOT / rel).exists()]
     if existing and not fresh:
@@ -191,13 +215,9 @@ def backup_existing_outputs(run_dir: Path, fresh: bool):
         shutil.move(str(src), str(dst))
         print(f"[BACKUP] {src.relative_to(ROOT)} -> {dst.relative_to(ROOT)}", flush=True)
 
-    # The selected FA-SP artifact is the already-generated v2.1 implementation
-    # with the Lexpanded-PPDB backend. It is intentionally reused, not rerun or moved.
-    manifest_file = ROOT / "results/protectors/research/run_manifest.json"
-    if manifest_file.is_file():
-        dst = backup_root / "results/protectors/research/run_manifest.json"
-        dst.parent.mkdir(parents=True, exist_ok=True)
-        shutil.copy2(manifest_file, dst)
+    # The selected FA-SP artifact lives in its own directory and is deliberately
+    # excluded from backups. The shared research-protector manifest is backed up
+    # above because each --only invocation replaces that file.
     return {"backed_up": [str(p.relative_to(ROOT)) for p in existing],
             "backup_root": str(backup_root.relative_to(ROOT))}
 
@@ -361,33 +381,31 @@ def main():
     if len(set(a.matp_gru_seeds)) != len(a.matp_gru_seeds): raise ValueError("Duplicate MATP GRU seeds.")
     if not a.metadata_epsilons or any(x <= 0 for x in a.metadata_epsilons): raise ValueError("Metadata epsilons must be positive.")
 
+    run_dir = None
+    manifest_path = None
+    manifest = {
+        "project_root": str(ROOT), "run_id": "dry-run" if a.dry_run else None,
+        "started_at_utc": utc_now(), "status": "preflight",
+        "requested_order": [
+            "baseline attackers", "baseline evaluation", "pre-protection ILI",
+            "protectors", "protected attacker evaluation", "final ILI", "utility"
+        ], "stages": [], "notes": [
+            "Phases 1-3/data preparation are not rerun.",
+            "The previously selected IC policy is applied; the policy search is not repeated.",
+            "Five integrated research protectors are run (metadata, AR(1) temporal, behavioural, cross-platform IC, multimodal); the completed FA-SP v2.1 + Lexpanded-PPDB output is reused without rerunning text protection.",
+            "The LINKSOCIAL stylometric comparison is deliberately deferred until after baseline evaluation and uses the existing FA-SP PPDB-protected profiles."
+        ]
+    }
     if a.resume:
         manifest_path, manifest = latest_incomplete_run()
         run_dir = manifest_path.parent
         print(f"RESUMING RUN: {manifest.get('run_id', run_dir.name)}", flush=True)
         print(f"Manifest: {manifest_path}", flush=True)
-        manifest["status"] = "running"
-        manifest["resumed_at_utc"] = utc_now()
-        manifest.setdefault("resume_events", []).append({"at_utc": utc_now(), "from": "--resume"})
-        write_manifest(manifest_path, manifest)
-    else:
+    elif not a.dry_run:
         run_id = datetime.now().strftime("%Y%m%d_%H%M%S")
         run_dir = ROOT / "results/pipeline_runs" / f"full_experiment_{run_id}"
-        run_dir.mkdir(parents=True, exist_ok=False)
         manifest_path = run_dir / "run_manifest.json"
-        manifest = {
-            "project_root": str(ROOT), "run_id": run_id, "started_at_utc": utc_now(),
-            "status": "running", "requested_order": [
-                "baseline attackers", "baseline evaluation", "pre-protection ILI",
-                "protectors", "protected attacker evaluation", "final ILI", "utility"
-            ], "stages": [], "notes": [
-                "Phases 1-3/data preparation are not rerun.",
-                "The previously selected IC policy is applied; the policy search is not repeated.",
-                "Five integrated research protectors are run (metadata, AR(1) temporal, behavioural, cross-platform IC, multimodal); the completed FA-SP v2.1 + Lexpanded-PPDB output is reused without rerunning text protection.",
-                "The LINKSOCIAL stylometric comparison is deliberately deferred until after baseline evaluation and uses the existing FA-SP PPDB-protected profiles."
-            ]
-        }
-        write_manifest(manifest_path, manifest)
+        manifest["run_id"] = run_id
 
     try:
         config_path = ROOT / "config/research_protectors.yaml"
@@ -447,11 +465,14 @@ def main():
             )
         approved_count = int(fasp_manifest.get("replacement_count", 0))
     except Exception as exc:
-        manifest["status"] = "preflight_failed"
-        manifest["error"] = repr(exc)
-        manifest["traceback"] = traceback.format_exc()
-        manifest["finished_at_utc"] = utc_now()
-        write_manifest(manifest_path, manifest)
+        if not a.dry_run:
+            manifest["status"] = "preflight_failed"
+            manifest["error"] = repr(exc)
+            manifest["traceback"] = traceback.format_exc()
+            manifest["finished_at_utc"] = utc_now()
+            if manifest_path is None:
+                raise RuntimeError("Internal error: run manifest path was not initialized.") from exc
+            write_manifest(manifest_path, manifest)
         raise
     manifest["fasp_protector"] = {
         "implementation": "protectors/research/fasp_v2_1.py",
@@ -462,7 +483,6 @@ def main():
         "reused_without_rerun": True,
     }
     manifest["ic_policy_key_used"] = policy_key
-    write_manifest(manifest_path, manifest)
 
     if a.dry_run:
         print("DRY RUN: no files moved and no experiments executed.")
@@ -479,14 +499,24 @@ def main():
         ]: print(" - " + stage)
         print("IC policy key:", policy_key)
         print("Existing FA-SP v2.1 + Lexpanded-PPDB replacements:", approved_count)
-        manifest["status"] = "dry_run"
-        manifest["finished_at_utc"] = utc_now()
-        write_manifest(manifest_path, manifest)
-        print("Run manifest:", manifest_path)
+        print("DRY RUN COMPLETE: no run directory, manifest, backups, or experiment outputs were created.")
         return
 
+    if a.resume:
+        manifest["status"] = "running"
+        manifest["resumed_at_utc"] = utc_now()
+        manifest.setdefault("resume_events", []).append({"at_utc": utc_now(), "from": "--resume"})
+    else:
+        run_dir.mkdir(parents=True, exist_ok=False)
+    write_manifest(manifest_path, manifest)
+
+    backup_record = next((r for r in reversed(manifest.get("stages", []))
+                          if r.get("name") == "backup existing outputs"), None)
+    interrupted_backup = bool(a.resume and backup_record and
+                              backup_record.get("status") in {"running", "failed"})
     run_stage(manifest, manifest_path, "backup existing outputs",
-              lambda: backup_existing_outputs(run_dir, a.fresh), resume=a.resume)
+              lambda: backup_existing_outputs(run_dir, a.fresh or interrupted_backup),
+              resume=a.resume)
     temp_config_rel = manifest.get("temporary_protector_config") if a.resume else None
     temp_config = ROOT / temp_config_rel if temp_config_rel else prepare_protector_config(run_dir, policy_key)
     if not temp_config.is_file():
@@ -495,7 +525,7 @@ def main():
     write_manifest(manifest_path, manifest)
 
     run_stage(manifest, manifest_path, "baseline attacker suite", baseline_attackers,
-              resume=a.resume)
+              resume=a.resume, expected_outputs=[ROOT/"results/attackers", ROOT/"results/models"])
     def evaluate_baseline():
         run_module("experiments.runner", "--aggregation", "min",
                    "--manifest", "experiments/configs/attacker_evaluation.json",
@@ -572,7 +602,8 @@ def main():
                   ROOT/"results/protectors/research/temporal/xsitetraj_gru_temporal_protected.parquet",
                   ROOT/"results/protectors/research/behavioral/xsitetraj_gru_behavioral_protected.parquet",
                   ROOT/"results/protectors/research/cross_platform/linksocial_pair_features_ic_protected.parquet",
-                  ROOT/"results/protectors/research/multimodal/xsitetraj_multimodal_representations_protected.parquet"])
+                  ROOT/"results/protectors/research/multimodal/xsitetraj_multimodal_representations_protected.parquet",
+                  ROOT/"results/protectors/research/run_manifest.json"])
 
     def run_matp():
         run_module("scripts.run_temporal_matp_v3", "--profile", "all", "--seed", str(a.matp_seed))
@@ -593,7 +624,7 @@ def main():
                                   "--protected-profiles",
                                   "results/protectors/research/fasp_v2_2_lexpanded_ppdb/linksocial_profiles_protected.parquet",
                                   "--output-dir", "results/evaluation/stylometric_linksocial") or {}),
-              resume=a.resume)
+              resume=a.resume, expected_outputs=[ROOT/"results/evaluation/stylometric_linksocial"])
     run_stage(manifest, manifest_path, "Phase-8 adaptive protected attacker evaluation",
               lambda: (run_module("scripts.run_phase8_attackers",
                                   "--seed", str(a.phase8_seed),
@@ -614,7 +645,7 @@ def main():
                                   "--original", "data/sequences/xsitetraj_gru.parquet",
                                   "--protected", "results/protectors/research/temporal/xsitetraj_gru_temporal_protected.parquet",
                                   "--output", "results/evaluation/phase8/temporal_paired_ar1") or {}),
-              resume=a.resume)
+              resume=a.resume, expected_outputs=[ROOT/"results/evaluation/phase8/temporal_paired_ar1"])
     run_stage(manifest, manifest_path, "MATP-v3 five-seed paired GRU evaluation",
               lambda: (run_module("scripts.evaluate_temporal_matp_v3_gru",
                                   "--epochs", str(a.matp_epochs),

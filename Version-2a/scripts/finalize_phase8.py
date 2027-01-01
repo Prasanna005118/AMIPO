@@ -24,13 +24,13 @@ def digest(path:Path):
         for chunk in iter(lambda:f.read(1024*1024),b""):h.update(chunk)
     return h.hexdigest()
 
-def load_evidence():
+def load_evidence(ili_root: Path):
     sources={
       "adaptive_suite":PHASE8/"attackers/phase8_adaptive_attacker_suite.json",
       "metadata_summary":PHASE8/"metadata_fa_ldp_adaptive/metadata_adaptive_summary.csv",
       "utility_summary":PHASE8/"phase8_utility_summary.csv",
       "diagnostics":PHASE8/"phase8_report.json",
-      "ili_scenarios":PHASE8/"ili_full/ili_scenario_comparison.csv",
+      "ili_scenarios":ili_root/"ili_scenario_comparison.csv",
     }
     data={}
     for key,path in sources.items():
@@ -112,7 +112,7 @@ def main():
     OUT=PHASE8/"final"
     ILI_ROOT=ROOT/args.ili_root
     OUT.mkdir(parents=True,exist_ok=True)
-    data,provenance=load_evidence()
+    data,provenance=load_evidence(ILI_ROOT)
     report=build_report(data,provenance)
     (OUT/"phase8_final_report.json").write_text(json.dumps(report,indent=2,default=str),encoding="utf-8")
     (OUT/"PHASE8_FINAL_REPORT.md").write_text(markdown(report),encoding="utf-8")

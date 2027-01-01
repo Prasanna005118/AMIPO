@@ -5,7 +5,11 @@ from protectors.research.temporal_correlated import CorrelationAwareTemporalProt
 from protectors.research.behavioral_sequence import BehavioralSequenceProtector
 
 class TestProtectors(unittest.TestCase):
- def test_text(self): self.assertEqual(StylometricTextAnonymizer().transform_one("soooo!!!  wow"),"soo!! wow")
+ def test_text(self):
+  result,status,reason=StylometricTextAnonymizer().transform_one("soooo!!!  wow")
+  self.assertEqual(result,"soooo!!!  wow")
+  self.assertEqual(status,"skipped")
+  self.assertEqual(reason,"too_short")
  def test_ldp(self):
   df=pd.DataFrame({"pair_id":["a","b"],"label":[1,0],"x":[1.,2.]})
   p=MetadataLDPProtector(MetadataLDPConfig(numeric_columns=("x",),numeric_bounds={"x":(0,3)},seed=1))

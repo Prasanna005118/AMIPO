@@ -190,9 +190,8 @@ def main():
     out.mkdir(parents=True,exist_ok=True)
     rng=np.random.default_rng(20261226)
     manifest_path = (
-        project.parent
-        / "RealWorldData/account_metadata/evidence/"
-        / "metadata_pair_dataset_v2_manifest.csv"
+        project
+        / "data/metadata/metadata_v2_manifest.csv"
     )
 
     manifest = pd.read_csv(manifest_path)

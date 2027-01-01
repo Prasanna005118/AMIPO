@@ -1,3 +1,7 @@
+paths:
+  data_root: data
+  results: results
+
 text_v2:
   enabled: true
   column: bio
@@ -16,20 +20,3 @@ text_v2:
     enabled: true
     sample_size: 50
     random_seed: 42
-  text_v2:
-    enabled: true
-    column: bio
-    params:
-      seed: 42
-      endpoint: http://127.0.0.1:8080/v1/chat/completions
-      model: Qwen3-4B
-      temperature: 0.2
-      max_tokens: 256
-      timeout: 120
-      rewrite_probability: 1.0
-      min_length: 20
-      min_length_ratio: 0.65
-      max_length_ratio: 1.35
-paths:
-  data_root: data
-  results: results

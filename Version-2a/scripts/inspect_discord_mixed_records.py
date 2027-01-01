@@ -4,13 +4,13 @@ import json
 
 import pandas as pd
 import pyarrow.parquet as pq
+from data.dataset_registry import DATA_ROOT
 
 
 ROOT = Path(__file__).resolve().parents[1]
 
 SOURCE_FILE = (
-    ROOT
-    / "data/source/RealWorldData/authorship-attribution-data/0.parquet"
+    DATA_ROOT / "source/RealWorldData/authorship-attribution-data/0.parquet"
 )
 
 OUTPUT_FILE = (
@@ -146,4 +146,3 @@ def main():
 
 if __name__ == "__main__":
     main()
-

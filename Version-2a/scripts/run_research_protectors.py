@@ -536,6 +536,8 @@ def main():
     )
     parser.add_argument("--config", default="config/research_protectors.yaml")
     parser.add_argument("--only", choices=list(RUNNERS))
+    parser.add_argument("--force", action="store_true",
+                        help="Allow replacement of existing protected artifacts and run manifest.")
     args = parser.parse_args()
 
     config_path = Path(args.config)
@@ -552,6 +554,43 @@ def main():
     if not selected:
         print("No protectors enabled in config. Existing Phase 7 outputs are preserved; nothing to run.")
         return
+
+    # Preflight every known output before running any protector. This prevents
+    # a partial run from replacing some existing artifacts before a later
+    # output conflict is discovered.
+    known_outputs = {
+        "text": [
+            OUT / "fasp_v3" / "candidate_review.csv",
+            OUT / "fasp_v3" / "transformation_audit.csv",
+            OUT / "fasp_v3" / "vulnerability_scores.csv",
+            OUT / "fasp_v3" / "linksocial_profiles_protected.parquet",
+            OUT / "fasp_v3" / "run_manifest.json",
+        ],
+        "metadata": [OUT / "metadata" / "metadata_v2_protected.csv"],
+        "temporal": [OUT / "temporal" / "xsitetraj_gru_temporal_protected.parquet"],
+        "behavioral": [OUT / "behavioral" / "xsitetraj_gru_behavioral_protected.parquet"],
+        "cross_platform": [
+            OUT / "cross_platform" / "linksocial_profiles_ic_protected.parquet",
+            OUT / "cross_platform" / "linksocial_pair_features_ic_protected.parquet",
+            OUT / "cross_platform" / "identity_compartmentalization_policy.json",
+        ],
+        "multimodal": [OUT / "multimodal" / "xsitetraj_multimodal_representations_protected.parquet"],
+    }
+    existing = sorted({
+        str(path.relative_to(ROOT))
+        for name in selected for path in known_outputs.get(name, [])
+        if path.exists()
+    })
+    manifest_path = OUT / "run_manifest.json"
+    if manifest_path.exists():
+        existing.append(str(manifest_path.relative_to(ROOT)))
+    if existing and not args.force:
+        raise SystemExit(
+            "Refusing to overwrite existing protector artifacts. Existing paths: "
+            + ", ".join(existing)
+            + ". Back them up and rerun with --force only if replacement is intended."
+        )
+
     manifest = {
         "created_at_utc": datetime.now(timezone.utc).isoformat(),
         "project_root": str(ROOT),

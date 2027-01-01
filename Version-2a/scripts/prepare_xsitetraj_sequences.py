@@ -3,16 +3,15 @@ from pathlib import Path
 
 import numpy as np
 import pandas as pd
+from data.dataset_registry import DATA_ROOT
 
 
-ROOT = Path(__file__).resolve().parents[1]
-
-RECORDS_PATH = (
-    ROOT / "data/source/RealWorldData/processed/records/"
+RRECORDS_PATH = (
+    DATA_ROOT / "source/RealWorldData/processed/records/"
     "xsitetraj_records.parquet"
 )
-PAIRS_PATH = ROOT / "data/cross_platform/xsitetraj_pairs.parquet"
-OUTPUT_DIR = ROOT / "data/sequences"
+PAIRS_PATH = DATA_ROOT / "cross_platform/xsitetraj_pairs.parquet"
+OUTPUT_DIR = DATA_ROOT / "sequences"
 
 EARTH_RADIUS_KM = 6371.0088
 
