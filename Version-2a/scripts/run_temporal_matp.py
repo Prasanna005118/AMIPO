@@ -49,17 +49,20 @@ PROFILES = {
     "mild": {
         "fidelity": 2.0,
         "transition_weight": 0.35,
-        "phase_days": 3.0,
+        "phase_days": 3,
+        "phase_hours": 1,
     },
     "moderate": {
         "fidelity": 1.2,
         "transition_weight": 0.70,
-        "phase_days": 7.0,
+        "phase_days": 7,
+        "phase_hours": 3,
     },
     "strong": {
         "fidelity": 0.7,
         "transition_weight": 1.00,
-        "phase_days": 14.0,
+        "phase_days": 14,
+        "phase_hours": 6,
     },
 }
 
@@ -321,9 +324,17 @@ def run_profile(frame, models, profile_name, seed):
             config["transition_weight"],
         )
 
-        # Independent phase shift per user-platform trajectory.
-        phase_limit = int(config["phase_days"] * 86400)
-        phase_seconds = int(rng.integers(-phase_limit, phase_limit + 1))
+        # Independent integer-day and intraday phase components.
+        # Whole-day shifts preserve hour-of-day exactly.
+        # Hour shifts alter hour-of-day and may cross a weekday boundary.
+        day_offset = int(rng.integers(
+            -config["phase_days"], config["phase_days"] + 1
+        ))
+        hour_limit_seconds = int(config["phase_hours"] * 3600)
+        hour_offset_seconds = int(rng.integers(
+            -hour_limit_seconds, hour_limit_seconds + 1
+        ))
+        phase_seconds = day_offset * 86400 + hour_offset_seconds
 
         protected_seconds = (
             original_ts.asi8.astype(np.float64) / 1e9

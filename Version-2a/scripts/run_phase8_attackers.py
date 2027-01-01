@@ -498,6 +498,7 @@ def run_ic_attacker(seed: int, iterations: int) -> dict[str, Any]:
 def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("--seed", type=int, default=42)
+    ap.add_argument("--output-root", type=Path, default=OUT)
     ap.add_argument("--gru-epochs", type=int, default=8)
     ap.add_argument("--gru-batch-size", type=int, default=64)
     ap.add_argument("--catboost-iterations", type=int, default=500)
