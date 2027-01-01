@@ -126,10 +126,11 @@ jobs:
 
           # Confirm that the copied manifest and every listed artifact exist.
           python - <<'PY'
+          import hashlib
           import json
-          from pathlib import Path
+          from pathlib import Path, PurePosixPath
 
-          root = Path("amipo-web/public/data/amipo")
+          root = Path("amipo-web/public/data/amipo").resolve()
           data = json.loads((root / "amipo-research.json").read_text(encoding="utf-8"))
           manifest = json.loads((root / "artifact-manifest.json").read_text(encoding="utf-8"))
 
@@ -138,10 +139,16 @@ jobs:
 
           for item in manifest.get("artifacts", []):
               rel = item.get("public_path")
-              if not rel or not (root / rel).is_file():
-                  raise SystemExit(f"Copied artifact is missing: {rel!r}")
+              if not rel:
+                  raise SystemExit("Manifest artifact has no public_path.")
+              path = (root / Path(*PurePosixPath(rel).parts)).resolve()
+              if root not in path.parents or not path.is_file():
+                  raise SystemExit(f"Copied artifact is missing or escapes bundle root: {rel!r}")
+              actual = hashlib.sha256(path.read_bytes()).hexdigest()
+              if actual != item.get("sha256"):
+                  raise SystemExit(f"SHA-256 mismatch for copied artifact: {rel}")
 
-          print(f"Website bundle contains {len(manifest.get('artifacts', []))} artifacts.")
+          print(f"Website bundle contains {len(manifest.get('artifacts', []))} checksum-verified artifacts.")
           PY
 
       - name: Commit and push AMIPO-Web data
