@@ -1,0 +1,122 @@
+protocol:
+  id: AMIPO-ACEP
+  version: "0.1"
+  mode: read_only
+  prohibit_training_or_protector_reruns: true
+  require_identity_disjoint_claim_verification: true
+
+defaults:
+  evidence_status: pending_artifact_check
+  utility_status: not_evaluated
+  test_selection_allowed: false
+  report_per_seed: true
+
+experiments:
+  temporal_matp_v3_gru:
+    family: temporal
+    track: A1_temporal_pair_verification
+    script: scripts/evaluate_temporal_matp_v3_gru.py
+    dataset: XSiteTraj
+    attacker: Siamese-GRU
+    protocols: [original_baseline, adaptive]
+    seeds: 5
+    seed_interpretation: repeated evaluation/protector seeds on the same dataset; not independent dataset replications
+    evaluation_unit: pair_rows
+    identity_disjointness: verified
+    utility:
+      status: not_evaluated
+
+  metadata_fa_ldp:
+    family: metadata
+    track: C_metadata_classification
+    script: scripts/evaluate_metadata_fa_ldp.py
+    attacker: multiple_saved_attacker_types
+    protocols: [original_baseline, protected_adaptive]
+    seeds: 5
+    seed_interpretation: perturbation/model seeds on the same dataset and split
+    evaluation_unit: identity_or_pair_rows
+    identity_disjointness: unverified
+    utility:
+      status: not_evaluated
+    notes:
+      - "Record the actual adjacency definition and privacy accountant separately from attack metrics."
+      - "Cluster-aware uncertainty is preferred if identities recur across pair rows."
+
+  behavioural_phase8:
+    family: behavioural
+    track: A2_behavioural_pair_classification
+    script: scripts/run_phase8_attackers.py
+    dataset: XSiteTraj
+    attacker: phase8_behavioural_attacker
+    protocols: [original_baseline, protected_adaptive]
+    seeds: 1
+    seed_interpretation: single-seed exploratory evidence
+    evaluation_unit: pair_rows
+    identity_disjointness: unverified
+    utility:
+      status: not_evaluated
+
+  multimodal_phase8:
+    family: multimodal
+    track: D_multimodal_classification
+    script: scripts/run_phase8_attackers.py
+    dataset: AMIPO_multimodal_dataset
+    attacker: CatBoost
+    protocols: [original_baseline, protected_adaptive]
+    seeds: 1
+    seed_interpretation: single-seed exploratory evidence
+    evaluation_unit: example_or_identity_rows
+    identity_disjointness: unverified
+    utility:
+      status: not_evaluated
+    notes:
+      - "Verify exact protected 32-dimensional representation and baseline/protected row identity alignment."
+
+  linksocial_ic:
+    family: cross_platform
+    track: B_linksocial_ic_pair_and_ranking
+    script: scripts/run_phase8_attackers.py
+    dataset: LINKSOCIAL
+    attacker: CatBoost
+    protocols: [original_baseline, protected_adaptive]
+    seeds: 1
+    seed_interpretation: single-seed exploratory evidence
+    evaluation_unit: pair_ids_and_query_candidate_groups
+    identity_disjointness: unverified
+    utility:
+      status: not_evaluated
+    notes:
+      - "Pair classification and candidate ranking are separate result types."
+      - "MAP and MRR may be identical when each query has one positive candidate."
+
+  stylometric_linksocial_bio_v2:
+    family: stylometric
+    track: A3_stylometric_bio_pair_classification
+    script: scripts/evaluate_stylometric_linkability_v2.py
+    wrapper: scripts/evaluate_stylometric_average_privacy.py
+    dataset: LINKSOCIAL
+    input_artifact: data/cross_platform/linksocial/profiles.parquet
+    protected_artifact: results/protectors/research/stylometric_average/linksocial_profiles_protected.parquet
+    pairs_artifact: data/cross_platform/linksocial/identity_pairs.parquet
+    attacker: CatBoost_on_text_similarity_and_stylometric_pair_features
+    protocols: [original_baseline, frozen, adaptive]
+    seeds: 1
+    seed_interpretation: wrapper default seed 42; one-seed evidence
+    evaluation_unit: pair_ids
+    identity_disjointness: unverified
+    utility:
+      status: not_evaluated
+    notes:
+      - "Vectorizers fit on training bios only."
+      - "Frozen uses original model/vectorizers/threshold; adaptive fits protected train and selects threshold on protected validation."
+      - "Do not merge with LINKSOCIAL IC numeric pair-feature evaluation."
+
+comparison_rules:
+  - id: same_task
+    require: [same_track, same_dataset_version, same_evaluation_unit, same_labels]
+  - id: paired_conditions
+    require: [same_test_pair_ids_or_query_candidate_sets, same_split_assignments]
+  - id: adaptive_attacker
+    require: [same_attacker_protocol_or_explicitly_labelled_difference]
+  - id: utility
+    require: [same_downstream_task, same_test_units, same_metric_definition]

@@ -1,0 +1,165 @@
+protocol:
+  id: AMIPO-ACEP
+  version: "0.1"
+  mode: read_only
+  prohibit_training_or_protector_reruns: true
+  require_identity_disjoint_claim_verification: true
+
+defaults:
+  evidence_status: pending_artifact_check
+  utility_status: not_evaluated
+  test_selection_allowed: false
+  report_per_seed: true
+  utility_scope: task_specific
+  utility_comparison_policy: "Only compare utility results across experiments when the downstream task, dataset version, evaluation units, labels, and metric definitions are equivalent."
+
+experiments:
+  temporal_matp_v3_gru:
+    family: temporal
+    track: A1_temporal_pair_verification
+    script: scripts/evaluate_temporal_matp_v3_gru.py
+    dataset: XSiteTraj
+    attacker: Siamese-GRU
+    protocols: [original_baseline, adaptive]
+    seeds: 5
+    seed_interpretation: repeated evaluation/protector seeds on the same dataset; not independent dataset replications
+    evaluation_unit: pair_rows
+    identity_disjointness: verified
+    utility:
+      status: evaluated
+      task: next_event_location_prediction
+      evaluation_script: scripts/evaluate_temporal_mobility_utility.py
+      artifacts:
+        json: results/evaluation/temporal_mobility_utility/next_location_utility.json
+        csv: results/evaluation/temporal_mobility_utility/next_location_utility.csv
+      evaluation_unit: next_event_location_prediction_window
+      history_events: 5
+      target: next_event_latitude_longitude
+      model: StandardScaler_plus_Ridge
+      ridge_alpha: 10.0
+      model_policy: independently_fitted_per_arm
+      distance_metric: haversine_km
+      test_windows_per_arm: 275525
+      test_identities: 2905
+      results:
+        baseline_mae_km: 1102.499660
+        mild_mae_km: 1102.571698
+        moderate_mae_km: 1102.523302
+        strong_mae_km: 1102.544951
+      limitations:
+        - "Newly defined utility task, not a pre-existing benchmark."
+        - "Measures next-location prediction, not all possible trajectory utility."
+        - "Results are conditional on this dataset and its existing split."
+        - "Persistence baseline has lower mean error than the Ridge model."
+        - "Models are independently fitted per arm; this is not a frozen-model evaluation."
+
+  metadata_fa_ldp:
+    family: metadata
+    track: C_metadata_classification
+    script: scripts/evaluate_metadata_fa_ldp.py
+    attacker: multiple_saved_attacker_types
+    protocols: [original_baseline, protected_adaptive]
+    seeds: 5
+    seed_interpretation: perturbation/model seeds on the same dataset and split
+    evaluation_unit: github_mastodon_account_pair
+    identity_disjointness: verified
+    utility:
+      status: not_evaluated
+    notes:
+      - "Record the actual adjacency definition and privacy accountant separately from attack metrics."
+      - "Uncertainty estimated using paired two-way GitHub/Mastodon account-cluster pigeonhole bootstrap (5000 replicates); exploratory due to only 10 GitHub and 9 Mastodon test clusters."
+
+  behavioural_phase8:
+    family: behavioural
+    track: A2_behavioural_pair_classification
+    script: scripts/run_phase8_attackers.py
+    dataset: XSiteTraj
+    attacker: phase8_behavioural_attacker
+    protocols: [original_baseline, protected_adaptive]
+    seeds: 1
+    seed_interpretation: single-seed exploratory evidence
+    evaluation_unit: pair_rows
+    identity_disjointness: verified
+    utility:
+      status: not_evaluated
+
+  multimodal_phase8:
+    family: multimodal
+    track: D_multimodal_classification
+    script: scripts/run_phase8_attackers.py
+    dataset: AMIPO_multimodal_dataset
+    attacker: CatBoost
+    protocols: [original_baseline, protected_adaptive]
+    seeds: 1
+    seed_interpretation: single-seed exploratory evidence
+    evaluation_unit: example_or_identity_rows
+    identity_disjointness: verified
+    utility:
+      status: diagnostics_evaluated
+      utility_type: intrinsic_representation_integrity
+      artifacts:
+        report: results/evaluation/final_amipo_utility/utility_report.json
+        summary: results/evaluation/phase8/phase8_utility_summary.csv
+      representation:
+        rows: 27607
+        dimensions: 32
+        finite_fraction: 1.0
+        zero_fraction: 0.0
+        dead_dimensions: 0
+      downstream_task_utility:
+        status: not_evaluated
+      limitations:
+        - Embedding integrity does not establish downstream task preservation.
+        - Phase 6 pair classification measures cross-platform identity linkability, not legitimate task utility.
+        - The reduction in attacker performance is privacy evidence, not utility evidence.
+    notes:
+      - "Verify exact protected 32-dimensional representation and baseline/protected row identity alignment."
+
+  linksocial_ic:
+    family: cross_platform
+    track: B_linksocial_ic_pair_and_ranking
+    script: scripts/run_phase8_attackers.py
+    dataset: LINKSOCIAL
+    attacker: CatBoost
+    protocols: [original_baseline, protected_adaptive]
+    seeds: 1
+    seed_interpretation: single-seed exploratory evidence
+    evaluation_unit: pair_ids_and_query_candidate_groups
+    identity_disjointness: verified
+    utility:
+      status: not_evaluated
+    notes:
+      - "Pair classification and candidate ranking are separate result types."
+      - "MAP and MRR may be identical when each query has one positive candidate."
+
+  stylometric_linksocial_bio_v2:
+    family: stylometric
+    track: A3_stylometric_bio_pair_classification
+    script: scripts/evaluate_stylometric_linkability_v2.py
+    wrapper: scripts/evaluate_stylometric_average_privacy.py
+    dataset: LINKSOCIAL
+    input_artifact: data/cross_platform/linksocial/profiles.parquet
+    protected_artifact: results/protectors/research/stylometric_average/linksocial_profiles_protected.parquet
+    pairs_artifact: data/cross_platform/linksocial/identity_pairs.parquet
+    attacker: CatBoost_on_text_similarity_and_stylometric_pair_features
+    protocols: [original_baseline, frozen, adaptive]
+    seeds: 1
+    seed_interpretation: wrapper default seed 42; one-seed evidence
+    evaluation_unit: pair_ids
+    identity_disjointness: verified
+    utility:
+      status: not_evaluated
+    notes:
+      - "Vectorizers fit on training bios only."
+      - "Frozen uses original model/vectorizers/threshold; adaptive fits protected train and selects threshold on protected validation."
+      - "Do not merge with LINKSOCIAL IC numeric pair-feature evaluation."
+
+comparison_rules:
+  - id: same_task
+    require: [same_track, same_dataset_version, same_evaluation_unit, same_labels]
+  - id: paired_conditions
+    require: [same_test_pair_ids_or_query_candidate_sets, same_split_assignments]
+  - id: adaptive_attacker
+    require: [same_attacker_protocol_or_explicitly_labelled_difference]
+  - id: utility
+    require: [same_downstream_task, same_test_units, same_metric_definition]

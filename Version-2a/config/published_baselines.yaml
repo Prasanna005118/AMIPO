@@ -1,0 +1,240 @@
+version: 1
+project: AMIPO
+review_date: 2026-12-31
+purpose: Published baseline registry for ACEP-aligned comparison
+comparison_policy:
+  classes:
+    direct_reproduction: Reproduce source method and source evaluation protocol; report separately from ACEP results.
+    matched_adaptation: Adapt a published method to AMIPO data and evaluate under the corresponding ACEP family
+      protocol; document every deviation.
+    contextual: Compare research objectives, assumptions and published findings only; no numerical superiority claim.
+  rules:
+  - Never compare numeric scores across different datasets, labels, evaluation units or metric definitions as if
+    they were head-to-head.
+  - Retain family-specific metrics; aggregate into ILI only if input scores are calibrated and compatible.
+  - Use identity-disjoint train/validation/test splits where applicable.
+  - Select parameters on training/validation only; do not tune on test data.
+  - Report frozen and adaptive attacker evaluations separately.
+  - Preserve the source paper's original-protocol results separately from ACEP matched results.
+  - Do not force a baseline onto a modality or threat model it was not designed for.
+framework_comparators:
+- id: cprs_alam_2025
+  title: Comprehensive Privacy Risk Assessment in Social Networks Using User Attributes, Social Graphs, and Text
+    Analysis
+  venue: ACM Hypertext 2025
+  doi: 10.1145/3720553.3746686
+  url: https://arxiv.org/abs/2507.15124
+  role: closest_framework_comparator
+  comparison_class: contextual
+  focus: Attribute-, graph- and content-based privacy risk scoring
+  distinction: Does not operationalize AMIPO's six specialized identity-attack families or a matched protector/adaptive-attacker
+    lifecycle; temporal and multimodal content are listed as future directions.
+  status: selected_for_related_work
+- id: sopribench_2026
+  title: 'What Your Posts Reveal: A Benchmark and Agentic Framework for User-Level Privacy Leakage on Social Media'
+  venue: arXiv 2026
+  identifier: arXiv:2606.06784
+  url: https://arxiv.org/abs/2606.06784
+  role: user_level_multimodal_privacy_benchmark
+  comparison_class: contextual
+  focus: Cumulative inference of private attributes from text, images, metadata and cross-post evidence
+  distinction: Primarily home/work/routine-style attribute exposure; no AMIPO-style six-family protector evaluation.
+  status: selected_for_related_work
+- id: multipriv_2026
+  title: 'MultiPriv: Benchmarking Individual-Level Privacy Reasoning in Vision-Language Models'
+  venue: ICML 2026, PMLR 306
+  url: https://proceedings.mlr.press/v306/sun26t.html
+  role: individual_level_multimodal_privacy_benchmark
+  comparison_class: contextual
+  focus: Attribute detection, cross-image re-identification and chained inference in VLMs
+  distinction: VLM/image-centric benchmark, not social-platform multi-family protection.
+  status: selected_for_related_work
+- id: maraj_profile_generalization_2026
+  title: Privacy-Preserving User Profiling Using MLP-Based Data Generalization
+  venue: Applied Sciences 16(2), 848 (2026)
+  doi: 10.3390/app16020848
+  url: https://doi.org/10.3390/app16020848
+  role: heterogeneous_profile_privacy_comparator
+  comparison_class: matched_adaptation
+  focus: Generalization of demographic, location, accessibility, preference and behaviour data
+  distinction: User-profile generalization, not six specialized identity attackers; paper notes small/curated-data
+    limitations.
+  status: selected_candidate
+- id: jia_social_signature_2025
+  title: Multidimensional social signature de-anonymizes low-sensitivity data
+  venue: Scientific Reports 15, 31916 (2025)
+  doi: 10.1038/s41598-025-16663-5
+  url: https://doi.org/10.1038/s41598-025-16663-5
+  role: behavioural_interaction_identity_attack_comparator
+  comparison_class: contextual
+  focus: User identification from multidimensional anonymous interaction traces
+  distinction: Attack/risk study, not a corresponding six-family protection framework.
+  status: selected_for_related_work
+baselines:
+  stylometric:
+  - id: alison_2024
+    title: 'ALISON: Fast and Effective Stylometric Authorship Obfuscation'
+    venue: AAAI 2024
+    doi: 10.1609/aaai.v38i17.29901
+    url: https://doi.org/10.1609/aaai.v38i17.29901
+    code: https://github.com/EricX003/ALISON
+    comparison_class: matched_adaptation_not_direct_reproduction
+    priority: P0
+    role: external_authorship_obfuscator
+    status: implementation_bundle_created_not_executed
+    feasibility: Public code/data; verify short-bio length and language compatibility.
+    implementation_script: baselines/published/stylometric/run_alison_adaptation.py
+  - id: keep_it_private_2024
+    title: 'Keep it Private: Unsupervised Privatization of Online Text'
+    venue: NAACL 2024
+    url: https://aclanthology.org/2024.naacl-long.480/
+    comparison_class: contextual
+    priority: P2
+    role: stronger_online_text_privatization_reference
+    status: contextual_only_pending_compute_and_data_review
+  metadata:
+  - id: maraj_mlp_generalization_2026
+    title: Privacy-Preserving User Profiling Using MLP-Based Data Generalization
+    venue: Applied Sciences 16(2), 848 (2026)
+    doi: 10.3390/app16020848
+    url: https://doi.org/10.3390/app16020848
+    comparison_class: matched_adaptation_not_direct_reproduction
+    priority: P1
+    role: profile_feature_generalization
+    status: implementation_bundle_created_not_executed
+    feasibility: Adapt MLP generalization to AMIPO metadata features; do not claim source-protocol reproduction.
+      Record small/curated-data limitations.
+    implementation_script: baselines/published/metadata/run_maraj_generalization.py
+  - id: attribute_inference_gong_liu_2018
+    title: Attribute inference attacks in online social networks
+    venue: ACM Transactions on Privacy and Security (2018)
+    url: https://research.ibm.com/publications/attribute-inference-attacks-in-online-social-networks
+    comparison_class: contextual
+    priority: P2
+    role: metadata_and_behavioural_threat_model
+    status: related_work_only
+  temporal:
+  - id: lpa_trajectory_2023
+    title: Privacy-Preserving Method for Trajectory Data Publication Based on Local Preferential Anonymity
+    venue: Information 14(3), 157 (2023)
+    doi: 10.3390/info14030157
+    url: https://doi.org/10.3390/info14030157
+    comparison_class: matched_adaptation_not_direct_reproduction
+    priority: P1
+    role: trajectory_suppression_splitting_dummy_baseline
+    status: implementation_bundle_created_not_executed
+    feasibility: Preserve source trajectory utility measures separately from AMIPO temporal prediction utility.
+    implementation_script: baselines/published/temporal/run_lpa_trajectory.py
+  behavioural:
+  - id: pensa_sequence_kanon_2008
+    title: Pattern-Preserving k-Anonymization of Sequences and its Application to Mobility Data Mining
+    venue: PiLBA 2008
+    url: https://kdd.isti.cnr.it/content/pattern-preserving-k-anonymization-sequences-and-its-application-to-mobility-data-mining
+    comparison_class: matched_adaptation_not_direct_reproduction
+    priority: P1
+    role: sequence_pattern_privacy_baseline
+    status: implementation_bundle_created_not_executed
+    feasibility: Use only if the semantics and units of AMIPO's behavioural sequences can be mapped defensibly.
+    implementation_script: baselines/published/behavioural/run_pensa_sequence_kanon.py
+  - id: jia_social_signature_2025
+    title: Multidimensional social signature de-anonymizes low-sensitivity data
+    venue: Scientific Reports 15, 31916 (2025)
+    doi: 10.1038/s41598-025-16663-5
+    url: https://doi.org/10.1038/s41598-025-16663-5
+    comparison_class: contextual
+    priority: P2
+    role: behavioural_identity_inference_threat_reference
+    status: related_work_only
+  cross_platform:
+  - id: shen_identity_linkage_defense_2014
+    title: Defending against User Identity Linkage Attack across Multiple Online Social Networks
+    venue: WWW 2014 Companion
+    doi: 10.1145/2567948.2577208
+    url: https://doi.org/10.1145/2567948.2577208
+    comparison_class: matched_adaptation_not_direct_reproduction
+    priority: P0
+    role: k_anonymity_profile_hiding_countermeasure
+    status: implementation_bundle_created_not_executed
+    feasibility: Match against LINKSOCIAL identity pairs; disclose differences from original OSN setting.
+    implementation_script: baselines/published/cross_platform/run_shen_rule_adaptation.py
+  - id: advugcg_2026
+    title: Adversarial multimodal user-generated contents generation for anti-user identity linkage
+    venue: Knowledge-Based Systems 333, 114978 (2026)
+    doi: 10.1016/j.knosys.2025.114978
+    url: https://doi.org/10.1016/j.knosys.2025.114978
+    comparison_class: contextual
+    priority: P2
+    role: text_image_content_generation_against_uil
+    status: contextual_only_pending_media_and_code_feasibility
+  multimodal:
+  - id: jaiswal_mower_provost_2020_adaptation
+    title: Privacy Enhanced Multimodal Neural Representations for Emotion Recognition
+    venue: AAAI 2020
+    url: https://doi.org/10.1609/AAAI.V34I05.6307
+    comparison_class: matched_adaptation_not_direct_reproduction
+    priority: P1
+    role: adversarial_multimodal_private_representation
+    status: implementation_bundle_created_not_executed
+    implementation_script: baselines/published/multimodal/run_jaiswal_adversarial_privacy.py
+    feasibility: Adapt adversarially suppressed gender information to identity and emotion utility to platform classification;
+      report as a methodological adaptation, not a reproduction.
+    doi: 10.1609/AAAI.V34I05.6307
+  - id: pamrl_2025
+    title: Hybrid Uncertainty Metrics-Based Privacy-Preserving Alternating Multimodal Representation Learning
+    venue: Applied Sciences 15(10), 5229 (2025)
+    doi: 10.3390/app15105229
+    url: https://doi.org/10.3390/app15105229
+    comparison_class: contextual
+    priority: P2
+    role: multimodal_representation_privacy_reference
+    status: contextual_only
+    feasibility: Evaluates membership inference on text-image/audio-visual tasks; not directly comparable to identity
+      attribution.
+  - id: sopribench_2026
+    title: 'What Your Posts Reveal: A Benchmark and Agentic Framework for User-Level Privacy Leakage on Social Media'
+    venue: arXiv 2026
+    identifier: arXiv:2606.06784
+    url: https://arxiv.org/abs/2606.06784
+    comparison_class: contextual
+    priority: P1
+    role: user_level_multimodal_risk_assessment_reference
+    status: related_work_only
+  - id: multipriv_2026
+    title: 'MultiPriv: Benchmarking Individual-Level Privacy Reasoning in Vision-Language Models'
+    venue: ICML 2026, PMLR 306
+    url: https://proceedings.mlr.press/v306/sun26t.html
+    comparison_class: contextual
+    priority: P2
+    role: multimodal_privacy_reasoning_benchmark
+    status: related_work_only
+implementation:
+  root: baselines/published
+  required_subdirectories:
+  - stylometric
+  - metadata
+  - temporal
+  - behavioural
+  - cross_platform
+  - multimodal
+  scripts:
+    stylometric: baselines/published/stylometric/run_alison_adaptation.py
+    metadata: baselines/published/metadata/run_maraj_generalization.py
+    temporal: baselines/published/temporal/run_lpa_trajectory.py
+    behavioural: baselines/published/behavioural/run_pensa_sequence_kanon.py
+    cross_platform: baselines/published/cross_platform/run_shen_rule_adaptation.py
+    multimodal: baselines/published/multimodal/run_jaiswal_adversarial_privacy.py
+  bundle_status: Scripts packaged; not executed on the user local datasets yet.
+  important: All six are matched adaptations with documented deviations; none should be reported as exact source-paper
+    reproduction.
+execution:
+  run_from_project_root: true
+  output_root: results/evaluation/published_baselines
+  commands:
+    stylometric: python -m baselines.published.stylometric.run_alison_adaptation
+    metadata: python -m baselines.published.metadata.run_maraj_generalization
+    temporal: python -m baselines.published.temporal.run_lpa_trajectory
+    behavioural: python -m baselines.published.behavioural.run_pensa_sequence_kanon
+    cross_platform: python -m baselines.published.cross_platform.run_shen_rule_adaptation
+    multimodal: python -m baselines.published.multimodal.run_jaiswal_adversarial_privacy
+  evaluation: After each script completes, evaluate the transformed artifact using the corresponding AMIPO ACEP
+    attacker. Preserve each family metric and do not aggregate incompatible tasks into ILI.
