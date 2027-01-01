@@ -1,0 +1,1727 @@
+{
+  "script": "run_statistical_validation_v2.py",
+  "input_root": "/home/primary-user/Desktop/AMIPO/Version-2a/results/statistical_validation/repeated_runs",
+  "expected_phase8_seeds": [
+    101,
+    202,
+    303,
+    404,
+    505
+  ],
+  "expected_balanced_ic_seeds": [
+    101,
+    202,
+    303,
+    404,
+    505
+  ],
+  "expected_metadata_seeds": [
+    11,
+    22,
+    33,
+    44,
+    55
+  ],
+  "extracted_rows": 1200,
+  "paired_effect_count": 192,
+  "bootstrap_replicates_existing_metadata": "Preserved from metadata_adaptive_paired_deltas.csv",
+  "method": "Paired seed-level differences; exact two-sided sign-flip permutation; t-based 95% confidence intervals; Holm correction across all reported paired tests.",
+  "interpretation_limit": "Phase 8 and Balanced IC reuse the fixed data split. Seed-level inference measures training-seed variability, not independent population or test-sample uncertainty.",
+  "coverage": {
+    "phase8_expected_comparisons": 15,
+    "phase8_comparisons_found": 15,
+    "balanced_ic_expected_seed_runs": 5,
+    "balanced_ic_runs_found": 5,
+    "phase8_behavioural_seed_coverage": {
+      "original:accuracy": [
+        101,
+        202,
+        303,
+        404,
+        505
+      ],
+      "protected:accuracy": [
+        101,
+        202,
+        303,
+        404,
+        505
+      ],
+      "original:average_precision": [
+        101,
+        202,
+        303,
+        404,
+        505
+      ],
+      "protected:average_precision": [
+        101,
+        202,
+        303,
+        404,
+        505
+      ],
+      "original:balanced_accuracy": [
+        101,
+        202,
+        303,
+        404,
+        505
+      ],
+      "protected:balanced_accuracy": [
+        101,
+        202,
+        303,
+        404,
+        505
+      ],
+      "original:f1": [
+        101,
+        202,
+        303,
+        404,
+        505
+      ],
+      "protected:f1": [
+        101,
+        202,
+        303,
+        404,
+        505
+      ],
+      "original:precision": [
+        101,
+        202,
+        303,
+        404,
+        505
+      ],
+      "protected:precision": [
+        101,
+        202,
+        303,
+        404,
+        505
+      ],
+      "original:recall": [
+        101,
+        202,
+        303,
+        404,
+        505
+      ],
+      "protected:recall": [
+        101,
+        202,
+        303,
+        404,
+        505
+      ],
+      "original:roc_auc": [
+        101,
+        202,
+        303,
+        404,
+        505
+      ],
+      "protected:roc_auc": [
+        101,
+        202,
+        303,
+        404,
+        505
+      ]
+    },
+    "phase8_multimodal_seed_coverage": {
+      "original:accuracy": [
+        101,
+        202,
+        303,
+        404,
+        505
+      ],
+      "protected:accuracy": [
+        101,
+        202,
+        303,
+        404,
+        505
+      ],
+      "original:average_precision": [
+        101,
+        202,
+        303,
+        404,
+        505
+      ],
+      "protected:average_precision": [
+        101,
+        202,
+        303,
+        404,
+        505
+      ],
+      "original:balanced_accuracy": [
+        101,
+        202,
+        303,
+        404,
+        505
+      ],
+      "protected:balanced_accuracy": [
+        101,
+        202,
+        303,
+        404,
+        505
+      ],
+      "original:f1": [
+        101,
+        202,
+        303,
+        404,
+        505
+      ],
+      "protected:f1": [
+        101,
+        202,
+        303,
+        404,
+        505
+      ],
+      "original:precision": [
+        101,
+        202,
+        303,
+        404,
+        505
+      ],
+      "protected:precision": [
+        101,
+        202,
+        303,
+        404,
+        505
+      ],
+      "original:recall": [
+        101,
+        202,
+        303,
+        404,
+        505
+      ],
+      "protected:recall": [
+        101,
+        202,
+        303,
+        404,
+        505
+      ],
+      "original:roc_auc": [
+        101,
+        202,
+        303,
+        404,
+        505
+      ],
+      "protected:roc_auc": [
+        101,
+        202,
+        303,
+        404,
+        505
+      ]
+    },
+    "phase8_unrestricted_ic_seed_coverage": {
+      "original:accuracy": [
+        101,
+        202,
+        303,
+        404,
+        505
+      ],
+      "protected:accuracy": [
+        101,
+        202,
+        303,
+        404,
+        505
+      ],
+      "original:average_precision": [
+        101,
+        202,
+        303,
+        404,
+        505
+      ],
+      "protected:average_precision": [
+        101,
+        202,
+        303,
+        404,
+        505
+      ],
+      "original:balanced_accuracy": [
+        101,
+        202,
+        303,
+        404,
+        505
+      ],
+      "protected:balanced_accuracy": [
+        101,
+        202,
+        303,
+        404,
+        505
+      ],
+      "original:f1": [
+        101,
+        202,
+        303,
+        404,
+        505
+      ],
+      "protected:f1": [
+        101,
+        202,
+        303,
+        404,
+        505
+      ],
+      "original:precision": [
+        101,
+        202,
+        303,
+        404,
+        505
+      ],
+      "protected:precision": [
+        101,
+        202,
+        303,
+        404,
+        505
+      ],
+      "original:ranking_map": [
+        101,
+        202,
+        303,
+        404,
+        505
+      ],
+      "protected:ranking_map": [
+        101,
+        202,
+        303,
+        404,
+        505
+      ],
+      "original:ranking_mrr": [
+        101,
+        202,
+        303,
+        404,
+        505
+      ],
+      "protected:ranking_mrr": [
+        101,
+        202,
+        303,
+        404,
+        505
+      ],
+      "original:ranking_precision_at_1": [
+        101,
+        202,
+        303,
+        404,
+        505
+      ],
+      "protected:ranking_precision_at_1": [
+        101,
+        202,
+        303,
+        404,
+        505
+      ],
+      "original:recall": [
+        101,
+        202,
+        303,
+        404,
+        505
+      ],
+      "protected:recall": [
+        101,
+        202,
+        303,
+        404,
+        505
+      ],
+      "original:roc_auc": [
+        101,
+        202,
+        303,
+        404,
+        505
+      ],
+      "protected:roc_auc": [
+        101,
+        202,
+        303,
+        404,
+        505
+      ]
+    },
+    "balanced_ic_seed_coverage": {
+      "Balanced_IC_1:adaptive_accuracy_at_0_5": [
+        101,
+        202,
+        303,
+        404,
+        505
+      ],
+      "Balanced_IC_2:adaptive_accuracy_at_0_5": [
+        101,
+        202,
+        303,
+        404,
+        505
+      ],
+      "Balanced_IC_3:adaptive_accuracy_at_0_5": [
+        101,
+        202,
+        303,
+        404,
+        505
+      ],
+      "Balanced_IC_4:adaptive_accuracy_at_0_5": [
+        101,
+        202,
+        303,
+        404,
+        505
+      ],
+      "Balanced_IC_5:adaptive_accuracy_at_0_5": [
+        101,
+        202,
+        303,
+        404,
+        505
+      ],
+      "Balanced_IC_6:adaptive_accuracy_at_0_5": [
+        101,
+        202,
+        303,
+        404,
+        505
+      ],
+      "Combined_control:adaptive_accuracy_at_0_5": [
+        101,
+        202,
+        303,
+        404,
+        505
+      ],
+      "Original_baseline:adaptive_accuracy_at_0_5": [
+        101,
+        202,
+        303,
+        404,
+        505
+      ],
+      "SAD_control:adaptive_accuracy_at_0_5": [
+        101,
+        202,
+        303,
+        404,
+        505
+      ],
+      "unrestricted_IC_control:adaptive_accuracy_at_0_5": [
+        101,
+        202,
+        303,
+        404,
+        505
+      ],
+      "Balanced_IC_1:adaptive_balanced_accuracy_at_0_5": [
+        101,
+        202,
+        303,
+        404,
+        505
+      ],
+      "Balanced_IC_2:adaptive_balanced_accuracy_at_0_5": [
+        101,
+        202,
+        303,
+        404,
+        505
+      ],
+      "Balanced_IC_3:adaptive_balanced_accuracy_at_0_5": [
+        101,
+        202,
+        303,
+        404,
+        505
+      ],
+      "Balanced_IC_4:adaptive_balanced_accuracy_at_0_5": [
+        101,
+        202,
+        303,
+        404,
+        505
+      ],
+      "Balanced_IC_5:adaptive_balanced_accuracy_at_0_5": [
+        101,
+        202,
+        303,
+        404,
+        505
+      ],
+      "Balanced_IC_6:adaptive_balanced_accuracy_at_0_5": [
+        101,
+        202,
+        303,
+        404,
+        505
+      ],
+      "Combined_control:adaptive_balanced_accuracy_at_0_5": [
+        101,
+        202,
+        303,
+        404,
+        505
+      ],
+      "Original_baseline:adaptive_balanced_accuracy_at_0_5": [
+        101,
+        202,
+        303,
+        404,
+        505
+      ],
+      "SAD_control:adaptive_balanced_accuracy_at_0_5": [
+        101,
+        202,
+        303,
+        404,
+        505
+      ],
+      "unrestricted_IC_control:adaptive_balanced_accuracy_at_0_5": [
+        101,
+        202,
+        303,
+        404,
+        505
+      ],
+      "Balanced_IC_1:adaptive_f1_at_0_5": [
+        101,
+        202,
+        303,
+        404,
+        505
+      ],
+      "Balanced_IC_2:adaptive_f1_at_0_5": [
+        101,
+        202,
+        303,
+        404,
+        505
+      ],
+      "Balanced_IC_3:adaptive_f1_at_0_5": [
+        101,
+        202,
+        303,
+        404,
+        505
+      ],
+      "Balanced_IC_4:adaptive_f1_at_0_5": [
+        101,
+        202,
+        303,
+        404,
+        505
+      ],
+      "Balanced_IC_5:adaptive_f1_at_0_5": [
+        101,
+        202,
+        303,
+        404,
+        505
+      ],
+      "Balanced_IC_6:adaptive_f1_at_0_5": [
+        101,
+        202,
+        303,
+        404,
+        505
+      ],
+      "Combined_control:adaptive_f1_at_0_5": [
+        101,
+        202,
+        303,
+        404,
+        505
+      ],
+      "Original_baseline:adaptive_f1_at_0_5": [
+        101,
+        202,
+        303,
+        404,
+        505
+      ],
+      "SAD_control:adaptive_f1_at_0_5": [
+        101,
+        202,
+        303,
+        404,
+        505
+      ],
+      "unrestricted_IC_control:adaptive_f1_at_0_5": [
+        101,
+        202,
+        303,
+        404,
+        505
+      ],
+      "Balanced_IC_1:adaptive_pr_auc_average_precision": [
+        101,
+        202,
+        303,
+        404,
+        505
+      ],
+      "Balanced_IC_2:adaptive_pr_auc_average_precision": [
+        101,
+        202,
+        303,
+        404,
+        505
+      ],
+      "Balanced_IC_3:adaptive_pr_auc_average_precision": [
+        101,
+        202,
+        303,
+        404,
+        505
+      ],
+      "Balanced_IC_4:adaptive_pr_auc_average_precision": [
+        101,
+        202,
+        303,
+        404,
+        505
+      ],
+      "Balanced_IC_5:adaptive_pr_auc_average_precision": [
+        101,
+        202,
+        303,
+        404,
+        505
+      ],
+      "Balanced_IC_6:adaptive_pr_auc_average_precision": [
+        101,
+        202,
+        303,
+        404,
+        505
+      ],
+      "Combined_control:adaptive_pr_auc_average_precision": [
+        101,
+        202,
+        303,
+        404,
+        505
+      ],
+      "Original_baseline:adaptive_pr_auc_average_precision": [
+        101,
+        202,
+        303,
+        404,
+        505
+      ],
+      "SAD_control:adaptive_pr_auc_average_precision": [
+        101,
+        202,
+        303,
+        404,
+        505
+      ],
+      "unrestricted_IC_control:adaptive_pr_auc_average_precision": [
+        101,
+        202,
+        303,
+        404,
+        505
+      ],
+      "Balanced_IC_1:adaptive_precision_at_0_5": [
+        101,
+        202,
+        303,
+        404,
+        505
+      ],
+      "Balanced_IC_2:adaptive_precision_at_0_5": [
+        101,
+        202,
+        303,
+        404,
+        505
+      ],
+      "Balanced_IC_3:adaptive_precision_at_0_5": [
+        101,
+        202,
+        303,
+        404,
+        505
+      ],
+      "Balanced_IC_4:adaptive_precision_at_0_5": [
+        101,
+        202,
+        303,
+        404,
+        505
+      ],
+      "Balanced_IC_5:adaptive_precision_at_0_5": [
+        101,
+        202,
+        303,
+        404,
+        505
+      ],
+      "Balanced_IC_6:adaptive_precision_at_0_5": [
+        101,
+        202,
+        303,
+        404,
+        505
+      ],
+      "Combined_control:adaptive_precision_at_0_5": [
+        101,
+        202,
+        303,
+        404,
+        505
+      ],
+      "Original_baseline:adaptive_precision_at_0_5": [
+        101,
+        202,
+        303,
+        404,
+        505
+      ],
+      "SAD_control:adaptive_precision_at_0_5": [
+        101,
+        202,
+        303,
+        404,
+        505
+      ],
+      "unrestricted_IC_control:adaptive_precision_at_0_5": [
+        101,
+        202,
+        303,
+        404,
+        505
+      ],
+      "Balanced_IC_1:adaptive_ranking_map": [
+        101,
+        202,
+        303,
+        404,
+        505
+      ],
+      "Balanced_IC_2:adaptive_ranking_map": [
+        101,
+        202,
+        303,
+        404,
+        505
+      ],
+      "Balanced_IC_3:adaptive_ranking_map": [
+        101,
+        202,
+        303,
+        404,
+        505
+      ],
+      "Balanced_IC_4:adaptive_ranking_map": [
+        101,
+        202,
+        303,
+        404,
+        505
+      ],
+      "Balanced_IC_5:adaptive_ranking_map": [
+        101,
+        202,
+        303,
+        404,
+        505
+      ],
+      "Balanced_IC_6:adaptive_ranking_map": [
+        101,
+        202,
+        303,
+        404,
+        505
+      ],
+      "Combined_control:adaptive_ranking_map": [
+        101,
+        202,
+        303,
+        404,
+        505
+      ],
+      "Original_baseline:adaptive_ranking_map": [
+        101,
+        202,
+        303,
+        404,
+        505
+      ],
+      "SAD_control:adaptive_ranking_map": [
+        101,
+        202,
+        303,
+        404,
+        505
+      ],
+      "unrestricted_IC_control:adaptive_ranking_map": [
+        101,
+        202,
+        303,
+        404,
+        505
+      ],
+      "Balanced_IC_1:adaptive_ranking_mean_true_rank": [
+        101,
+        202,
+        303,
+        404,
+        505
+      ],
+      "Balanced_IC_2:adaptive_ranking_mean_true_rank": [
+        101,
+        202,
+        303,
+        404,
+        505
+      ],
+      "Balanced_IC_3:adaptive_ranking_mean_true_rank": [
+        101,
+        202,
+        303,
+        404,
+        505
+      ],
+      "Balanced_IC_4:adaptive_ranking_mean_true_rank": [
+        101,
+        202,
+        303,
+        404,
+        505
+      ],
+      "Balanced_IC_5:adaptive_ranking_mean_true_rank": [
+        101,
+        202,
+        303,
+        404,
+        505
+      ],
+      "Balanced_IC_6:adaptive_ranking_mean_true_rank": [
+        101,
+        202,
+        303,
+        404,
+        505
+      ],
+      "Combined_control:adaptive_ranking_mean_true_rank": [
+        101,
+        202,
+        303,
+        404,
+        505
+      ],
+      "Original_baseline:adaptive_ranking_mean_true_rank": [
+        101,
+        202,
+        303,
+        404,
+        505
+      ],
+      "SAD_control:adaptive_ranking_mean_true_rank": [
+        101,
+        202,
+        303,
+        404,
+        505
+      ],
+      "unrestricted_IC_control:adaptive_ranking_mean_true_rank": [
+        101,
+        202,
+        303,
+        404,
+        505
+      ],
+      "Balanced_IC_1:adaptive_ranking_mrr": [
+        101,
+        202,
+        303,
+        404,
+        505
+      ],
+      "Balanced_IC_2:adaptive_ranking_mrr": [
+        101,
+        202,
+        303,
+        404,
+        505
+      ],
+      "Balanced_IC_3:adaptive_ranking_mrr": [
+        101,
+        202,
+        303,
+        404,
+        505
+      ],
+      "Balanced_IC_4:adaptive_ranking_mrr": [
+        101,
+        202,
+        303,
+        404,
+        505
+      ],
+      "Balanced_IC_5:adaptive_ranking_mrr": [
+        101,
+        202,
+        303,
+        404,
+        505
+      ],
+      "Balanced_IC_6:adaptive_ranking_mrr": [
+        101,
+        202,
+        303,
+        404,
+        505
+      ],
+      "Combined_control:adaptive_ranking_mrr": [
+        101,
+        202,
+        303,
+        404,
+        505
+      ],
+      "Original_baseline:adaptive_ranking_mrr": [
+        101,
+        202,
+        303,
+        404,
+        505
+      ],
+      "SAD_control:adaptive_ranking_mrr": [
+        101,
+        202,
+        303,
+        404,
+        505
+      ],
+      "unrestricted_IC_control:adaptive_ranking_mrr": [
+        101,
+        202,
+        303,
+        404,
+        505
+      ],
+      "Balanced_IC_1:adaptive_ranking_top1": [
+        101,
+        202,
+        303,
+        404,
+        505
+      ],
+      "Balanced_IC_2:adaptive_ranking_top1": [
+        101,
+        202,
+        303,
+        404,
+        505
+      ],
+      "Balanced_IC_3:adaptive_ranking_top1": [
+        101,
+        202,
+        303,
+        404,
+        505
+      ],
+      "Balanced_IC_4:adaptive_ranking_top1": [
+        101,
+        202,
+        303,
+        404,
+        505
+      ],
+      "Balanced_IC_5:adaptive_ranking_top1": [
+        101,
+        202,
+        303,
+        404,
+        505
+      ],
+      "Balanced_IC_6:adaptive_ranking_top1": [
+        101,
+        202,
+        303,
+        404,
+        505
+      ],
+      "Combined_control:adaptive_ranking_top1": [
+        101,
+        202,
+        303,
+        404,
+        505
+      ],
+      "Original_baseline:adaptive_ranking_top1": [
+        101,
+        202,
+        303,
+        404,
+        505
+      ],
+      "SAD_control:adaptive_ranking_top1": [
+        101,
+        202,
+        303,
+        404,
+        505
+      ],
+      "unrestricted_IC_control:adaptive_ranking_top1": [
+        101,
+        202,
+        303,
+        404,
+        505
+      ],
+      "Balanced_IC_1:adaptive_recall_at_0_5": [
+        101,
+        202,
+        303,
+        404,
+        505
+      ],
+      "Balanced_IC_2:adaptive_recall_at_0_5": [
+        101,
+        202,
+        303,
+        404,
+        505
+      ],
+      "Balanced_IC_3:adaptive_recall_at_0_5": [
+        101,
+        202,
+        303,
+        404,
+        505
+      ],
+      "Balanced_IC_4:adaptive_recall_at_0_5": [
+        101,
+        202,
+        303,
+        404,
+        505
+      ],
+      "Balanced_IC_5:adaptive_recall_at_0_5": [
+        101,
+        202,
+        303,
+        404,
+        505
+      ],
+      "Balanced_IC_6:adaptive_recall_at_0_5": [
+        101,
+        202,
+        303,
+        404,
+        505
+      ],
+      "Combined_control:adaptive_recall_at_0_5": [
+        101,
+        202,
+        303,
+        404,
+        505
+      ],
+      "Original_baseline:adaptive_recall_at_0_5": [
+        101,
+        202,
+        303,
+        404,
+        505
+      ],
+      "SAD_control:adaptive_recall_at_0_5": [
+        101,
+        202,
+        303,
+        404,
+        505
+      ],
+      "unrestricted_IC_control:adaptive_recall_at_0_5": [
+        101,
+        202,
+        303,
+        404,
+        505
+      ],
+      "Balanced_IC_1:adaptive_roc_auc": [
+        101,
+        202,
+        303,
+        404,
+        505
+      ],
+      "Balanced_IC_2:adaptive_roc_auc": [
+        101,
+        202,
+        303,
+        404,
+        505
+      ],
+      "Balanced_IC_3:adaptive_roc_auc": [
+        101,
+        202,
+        303,
+        404,
+        505
+      ],
+      "Balanced_IC_4:adaptive_roc_auc": [
+        101,
+        202,
+        303,
+        404,
+        505
+      ],
+      "Balanced_IC_5:adaptive_roc_auc": [
+        101,
+        202,
+        303,
+        404,
+        505
+      ],
+      "Balanced_IC_6:adaptive_roc_auc": [
+        101,
+        202,
+        303,
+        404,
+        505
+      ],
+      "Combined_control:adaptive_roc_auc": [
+        101,
+        202,
+        303,
+        404,
+        505
+      ],
+      "Original_baseline:adaptive_roc_auc": [
+        101,
+        202,
+        303,
+        404,
+        505
+      ],
+      "SAD_control:adaptive_roc_auc": [
+        101,
+        202,
+        303,
+        404,
+        505
+      ],
+      "unrestricted_IC_control:adaptive_roc_auc": [
+        101,
+        202,
+        303,
+        404,
+        505
+      ],
+      "Balanced_IC_1:disclosure_overlap": [
+        101,
+        202,
+        303,
+        404,
+        505
+      ],
+      "Balanced_IC_2:disclosure_overlap": [
+        101,
+        202,
+        303,
+        404,
+        505
+      ],
+      "Balanced_IC_3:disclosure_overlap": [
+        101,
+        202,
+        303,
+        404,
+        505
+      ],
+      "Balanced_IC_4:disclosure_overlap": [
+        101,
+        202,
+        303,
+        404,
+        505
+      ],
+      "Balanced_IC_5:disclosure_overlap": [
+        101,
+        202,
+        303,
+        404,
+        505
+      ],
+      "Balanced_IC_6:disclosure_overlap": [
+        101,
+        202,
+        303,
+        404,
+        505
+      ],
+      "Combined_control:disclosure_overlap": [
+        101,
+        202,
+        303,
+        404,
+        505
+      ],
+      "Original_baseline:disclosure_overlap": [
+        101,
+        202,
+        303,
+        404,
+        505
+      ],
+      "SAD_control:disclosure_overlap": [
+        101,
+        202,
+        303,
+        404,
+        505
+      ],
+      "unrestricted_IC_control:disclosure_overlap": [
+        101,
+        202,
+        303,
+        404,
+        505
+      ],
+      "Balanced_IC_1:pair_utility_retention.googleplus__instagram": [
+        101,
+        202,
+        303,
+        404,
+        505
+      ],
+      "Balanced_IC_2:pair_utility_retention.googleplus__instagram": [
+        101,
+        202,
+        303,
+        404,
+        505
+      ],
+      "Balanced_IC_3:pair_utility_retention.googleplus__instagram": [
+        101,
+        202,
+        303,
+        404,
+        505
+      ],
+      "Balanced_IC_4:pair_utility_retention.googleplus__instagram": [
+        101,
+        202,
+        303,
+        404,
+        505
+      ],
+      "Balanced_IC_5:pair_utility_retention.googleplus__instagram": [
+        101,
+        202,
+        303,
+        404,
+        505
+      ],
+      "Balanced_IC_6:pair_utility_retention.googleplus__instagram": [
+        101,
+        202,
+        303,
+        404,
+        505
+      ],
+      "Combined_control:pair_utility_retention.googleplus__instagram": [
+        101,
+        202,
+        303,
+        404,
+        505
+      ],
+      "Original_baseline:pair_utility_retention.googleplus__instagram": [
+        101,
+        202,
+        303,
+        404,
+        505
+      ],
+      "SAD_control:pair_utility_retention.googleplus__instagram": [
+        101,
+        202,
+        303,
+        404,
+        505
+      ],
+      "unrestricted_IC_control:pair_utility_retention.googleplus__instagram": [
+        101,
+        202,
+        303,
+        404,
+        505
+      ],
+      "Balanced_IC_1:pair_utility_retention.googleplus__twitter": [
+        101,
+        202,
+        303,
+        404,
+        505
+      ],
+      "Balanced_IC_2:pair_utility_retention.googleplus__twitter": [
+        101,
+        202,
+        303,
+        404,
+        505
+      ],
+      "Balanced_IC_3:pair_utility_retention.googleplus__twitter": [
+        101,
+        202,
+        303,
+        404,
+        505
+      ],
+      "Balanced_IC_4:pair_utility_retention.googleplus__twitter": [
+        101,
+        202,
+        303,
+        404,
+        505
+      ],
+      "Balanced_IC_5:pair_utility_retention.googleplus__twitter": [
+        101,
+        202,
+        303,
+        404,
+        505
+      ],
+      "Balanced_IC_6:pair_utility_retention.googleplus__twitter": [
+        101,
+        202,
+        303,
+        404,
+        505
+      ],
+      "Combined_control:pair_utility_retention.googleplus__twitter": [
+        101,
+        202,
+        303,
+        404,
+        505
+      ],
+      "Original_baseline:pair_utility_retention.googleplus__twitter": [
+        101,
+        202,
+        303,
+        404,
+        505
+      ],
+      "SAD_control:pair_utility_retention.googleplus__twitter": [
+        101,
+        202,
+        303,
+        404,
+        505
+      ],
+      "unrestricted_IC_control:pair_utility_retention.googleplus__twitter": [
+        101,
+        202,
+        303,
+        404,
+        505
+      ],
+      "Balanced_IC_1:pair_utility_retention.instagram__twitter": [
+        101,
+        202,
+        303,
+        404,
+        505
+      ],
+      "Balanced_IC_2:pair_utility_retention.instagram__twitter": [
+        101,
+        202,
+        303,
+        404,
+        505
+      ],
+      "Balanced_IC_3:pair_utility_retention.instagram__twitter": [
+        101,
+        202,
+        303,
+        404,
+        505
+      ],
+      "Balanced_IC_4:pair_utility_retention.instagram__twitter": [
+        101,
+        202,
+        303,
+        404,
+        505
+      ],
+      "Balanced_IC_5:pair_utility_retention.instagram__twitter": [
+        101,
+        202,
+        303,
+        404,
+        505
+      ],
+      "Balanced_IC_6:pair_utility_retention.instagram__twitter": [
+        101,
+        202,
+        303,
+        404,
+        505
+      ],
+      "Combined_control:pair_utility_retention.instagram__twitter": [
+        101,
+        202,
+        303,
+        404,
+        505
+      ],
+      "Original_baseline:pair_utility_retention.instagram__twitter": [
+        101,
+        202,
+        303,
+        404,
+        505
+      ],
+      "SAD_control:pair_utility_retention.instagram__twitter": [
+        101,
+        202,
+        303,
+        404,
+        505
+      ],
+      "unrestricted_IC_control:pair_utility_retention.instagram__twitter": [
+        101,
+        202,
+        303,
+        404,
+        505
+      ],
+      "Balanced_IC_1:utility_retention": [
+        101,
+        202,
+        303,
+        404,
+        505
+      ],
+      "Balanced_IC_2:utility_retention": [
+        101,
+        202,
+        303,
+        404,
+        505
+      ],
+      "Balanced_IC_3:utility_retention": [
+        101,
+        202,
+        303,
+        404,
+        505
+      ],
+      "Balanced_IC_4:utility_retention": [
+        101,
+        202,
+        303,
+        404,
+        505
+      ],
+      "Balanced_IC_5:utility_retention": [
+        101,
+        202,
+        303,
+        404,
+        505
+      ],
+      "Balanced_IC_6:utility_retention": [
+        101,
+        202,
+        303,
+        404,
+        505
+      ],
+      "Combined_control:utility_retention": [
+        101,
+        202,
+        303,
+        404,
+        505
+      ],
+      "Original_baseline:utility_retention": [
+        101,
+        202,
+        303,
+        404,
+        505
+      ],
+      "SAD_control:utility_retention": [
+        101,
+        202,
+        303,
+        404,
+        505
+      ],
+      "unrestricted_IC_control:utility_retention": [
+        101,
+        202,
+        303,
+        404,
+        505
+      ]
+    },
+    "metadata_seed_coverage": {
+      "fa_ldp_eps_0.5:test_accuracy": [
+        11,
+        22,
+        33,
+        44,
+        55
+      ],
+      "fa_ldp_eps_1:test_accuracy": [
+        11,
+        22,
+        33,
+        44,
+        55
+      ],
+      "fa_ldp_eps_2:test_accuracy": [
+        11,
+        22,
+        33,
+        44,
+        55
+      ],
+      "original_baseline:test_accuracy": [
+        11,
+        22,
+        33,
+        44,
+        55
+      ],
+      "fa_ldp_eps_0.5:test_binary_f1": [
+        11,
+        22,
+        33,
+        44,
+        55
+      ],
+      "fa_ldp_eps_1:test_binary_f1": [
+        11,
+        22,
+        33,
+        44,
+        55
+      ],
+      "fa_ldp_eps_2:test_binary_f1": [
+        11,
+        22,
+        33,
+        44,
+        55
+      ],
+      "original_baseline:test_binary_f1": [
+        11,
+        22,
+        33,
+        44,
+        55
+      ],
+      "fa_ldp_eps_0.5:test_macro_f1": [
+        11,
+        22,
+        33,
+        44,
+        55
+      ],
+      "fa_ldp_eps_1:test_macro_f1": [
+        11,
+        22,
+        33,
+        44,
+        55
+      ],
+      "fa_ldp_eps_2:test_macro_f1": [
+        11,
+        22,
+        33,
+        44,
+        55
+      ],
+      "original_baseline:test_macro_f1": [
+        11,
+        22,
+        33,
+        44,
+        55
+      ],
+      "fa_ldp_eps_0.5:test_normalized_leakage": [
+        11,
+        22,
+        33,
+        44,
+        55
+      ],
+      "fa_ldp_eps_1:test_normalized_leakage": [
+        11,
+        22,
+        33,
+        44,
+        55
+      ],
+      "fa_ldp_eps_2:test_normalized_leakage": [
+        11,
+        22,
+        33,
+        44,
+        55
+      ],
+      "original_baseline:test_normalized_leakage": [
+        11,
+        22,
+        33,
+        44,
+        55
+      ],
+      "fa_ldp_eps_0.5:test_precision": [
+        11,
+        22,
+        33,
+        44,
+        55
+      ],
+      "fa_ldp_eps_1:test_precision": [
+        11,
+        22,
+        33,
+        44,
+        55
+      ],
+      "fa_ldp_eps_2:test_precision": [
+        11,
+        22,
+        33,
+        44,
+        55
+      ],
+      "original_baseline:test_precision": [
+        11,
+        22,
+        33,
+        44,
+        55
+      ],
+      "fa_ldp_eps_0.5:test_prior_macro_f1": [
+        11,
+        22,
+        33,
+        44,
+        55
+      ],
+      "fa_ldp_eps_1:test_prior_macro_f1": [
+        11,
+        22,
+        33,
+        44,
+        55
+      ],
+      "fa_ldp_eps_2:test_prior_macro_f1": [
+        11,
+        22,
+        33,
+        44,
+        55
+      ],
+      "original_baseline:test_prior_macro_f1": [
+        11,
+        22,
+        33,
+        44,
+        55
+      ],
+      "fa_ldp_eps_0.5:test_recall": [
+        11,
+        22,
+        33,
+        44,
+        55
+      ],
+      "fa_ldp_eps_1:test_recall": [
+        11,
+        22,
+        33,
+        44,
+        55
+      ],
+      "fa_ldp_eps_2:test_recall": [
+        11,
+        22,
+        33,
+        44,
+        55
+      ],
+      "original_baseline:test_recall": [
+        11,
+        22,
+        33,
+        44,
+        55
+      ],
+      "fa_ldp_eps_0.5:validation_macro_f1": [
+        11,
+        22,
+        33,
+        44,
+        55
+      ],
+      "fa_ldp_eps_1:validation_macro_f1": [
+        11,
+        22,
+        33,
+        44,
+        55
+      ],
+      "fa_ldp_eps_2:validation_macro_f1": [
+        11,
+        22,
+        33,
+        44,
+        55
+      ],
+      "original_baseline:validation_macro_f1": [
+        11,
+        22,
+        33,
+        44,
+        55
+      ]
+    },
+    "issues": []
+  }
+}
