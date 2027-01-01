@@ -1,0 +1,75 @@
+{
+  "status": "implemented_all_six; evaluation_evidence_qualified",
+  "as_of": "2026-12-31",
+  "baselines": {
+    "ALISON": {
+      "tier": "evaluated_partial_coverage",
+      "coverage_profiles_transformed": 300,
+      "total_profiles": 23187,
+      "original_test_roc_auc": 0.8074618,
+      "frozen_test_roc_auc": 0.8065619,
+      "adaptive_test_roc_auc": 0.807182,
+      "original_f1": 0.6293646,
+      "frozen_f1": 0.6286533,
+      "adaptive_f1": 0.626038
+    },
+    "Maraj": {
+      "tier": "partially_evaluated",
+      "profiles": 23187,
+      "clusters": 64,
+      "overall_min_distinct_identities_per_group": 34,
+      "groups_below_k_overall": 0,
+      "test_groups_below_5": 1,
+      "validation_groups_below_5": 2,
+      "compatible_attacker_evaluation": false,
+      "profile_utility_distortion_measured": false
+    },
+    "LPA": {
+      "tier": "evaluated",
+      "trajectories": 26913,
+      "events": 2012556,
+      "events_generalized": 217008,
+      "generalization_fraction": 0.1078270617,
+      "original_test_f1": 0.8477,
+      "protected_test_f1": 0.8552,
+      "original_test_roc_auc": 0.9132,
+      "protected_test_roc_auc": 0.916,
+      "aligned_event_mae": 0.010249,
+      "aligned_event_rmse": 0.163861
+    },
+    "Pensa": {
+      "tier": "evaluated",
+      "trajectories": 26913,
+      "events": 2012556,
+      "events_replaced": 249359,
+      "replacement_fraction": 0.1239016455,
+      "original_test_f1": 0.8477,
+      "protected_test_f1": 0.848,
+      "original_test_roc_auc": 0.9132,
+      "protected_test_roc_auc": 0.9126,
+      "aligned_event_mae": 0.954216,
+      "aligned_event_rmse": 8.58652,
+      "sequence_lengths_preserved": true
+    },
+    "Shen": {
+      "tier": "evaluated",
+      "original_features": 38,
+      "retained_features": 5,
+      "masked_features": 33,
+      "original_test_roc_auc": 0.968634,
+      "masked_test_roc_auc": 0.4991831,
+      "original_test_f1": 0.9068612,
+      "masked_test_f1": 0.0,
+      "masked_test_candidate_coverage_k2": 0.98908046
+    },
+    "Jaiswal": {
+      "tier": "preliminary",
+      "embedding_dimensions": 32,
+      "platform_test_accuracy": 0.7380254,
+      "original_linkability_auc": 0.5428653,
+      "privacy_linkability_auc": 0.471077,
+      "training_instability": true
+    }
+  },
+  "comparability_warning": "Do not pool cross-family metrics; datasets, representations, attacker tasks and utility measures differ."
+}
